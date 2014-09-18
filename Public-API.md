@@ -1,4 +1,4 @@
-## Start study
+### Start study
 `GET     /publix/:studyId/start`
                            
 ## End study

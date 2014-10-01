@@ -2,8 +2,9 @@ The Mechanical Argentine (MechArg) greatly simplifies the setup of online studie
 
 - No hassle with the server side - this is what the MechArg is for
 - Complete control over the client side (browser) of your subject with HTML/JavaScript/CSS - no running your study within a providers website - you can write your own, tailor-made studies
-- Save storage of your data within a database
-- Target group: researchers with some IT skills like HTML/JavaScript/CSS but not enough skills or time to set up their own server 
+- Save storage of your data within a MySQL database
+- Target group: researchers with some IT skills like HTML/JavaScript/CSS but not enough skills or time to set up their own server
+
 - It's open source and free to use (published under Apache 2 licence)
 
 MechArg's GUI runs in a browser and provides straightforward methods to:

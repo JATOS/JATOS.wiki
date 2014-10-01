@@ -1,3 +1,5 @@
+Prerequisites: Installed Java >= 1.7 and MySQL >= 5.5
+
 1. [Download the latest release](https://github.com/kristian-lange/MechArg/releases)
 
 1. Unpack it into a directory of your choice on your server

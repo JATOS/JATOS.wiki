@@ -12,4 +12,10 @@
  * `dbpassword` - password to access your database
  * `port` - port MechArg should listen on (e.g. 80 or 8080)
  * `address` - IP address MechArg should listen on
+
+1. Start MechArg
+
+ Now you can run MechArg simply with `./start.sh` in your MechArg directory.
+
+MechArg doesn't need an extra HTTP server (like Apache) but can be used together with one as a proxy in front. 
  

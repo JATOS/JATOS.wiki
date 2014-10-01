@@ -5,18 +5,19 @@ The Mechanical Argentine (MechArg) greatly simplifies the setup of online studie
 - Save storage of your data within a database
 - Target group: researchers with some IT skills like HTML/JavaScript/CSS but not enough skills or time to set up their own server 
 
-How to start
-1. Install MechArg (for this an IT savvy guy is needed)
-1. Try an example study
-1. Run your study on MTurk
-
-Its GUI provides straightforward methods to: 
+MechArg's GUI runs in a browser and provides straightforward methods to:
 
 - Easy preview of your online studies
 - Flexibly navigate through different subtasks (components) in a study
 - Easily access the study's  results
 - Modify input such as stimuli and timing, with no need to modify the source code itself
 - Relate study results with MTurk confirmation codes for easy payment confirmation
+
+### How to start
+
+1. Install MechArg (for this an IT savvy guy is needed)
+1. Try an example study
+1. Run your study on MTurk
 
 HowTo
 - Install

@@ -1,10 +1,10 @@
-The Mechanical Argentine greatly simplifies the setup of on-line studies that use [Amazon Mechanical Turk](https://www.mturk.com) as a marketplace to recruit study subjects. Its GUI provides straightforward methods to: 
+The Mechanical Argentine (MechArg) greatly simplifies the setup of online studies that use [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) as a marketplace to recruit study subjects. Its GUI provides straightforward methods to: 
 
-- preview javascript-based online studies
-- flexibly navigate through different subtasks (components) in a study
-- easily access study results
-- modify input such as stimuli and timing, with no need to modify the source code itself
-- relate study results with MTurk confirmation codes for easy payment confirmation
+- Preview JavaScript-based online studies
+- Flexibly navigate through different subtasks (components) in a study
+- Easily access study results
+- Modify input such as stimuli and timing, with no need to modify the source code itself
+- Relate study results with MTurk confirmation codes for easy payment confirmation
 
 
 The Mechanical Argentine uses the [Play Framework](https://www.playframework.com/) together with Java.

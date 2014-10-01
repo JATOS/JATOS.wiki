@@ -18,8 +18,6 @@ Its GUI provides straightforward methods to:
 - Modify input such as stimuli and timing, with no need to modify the source code itself
 - Relate study results with MTurk confirmation codes for easy payment confirmation
 
-The MechArg uses the [Play Framework](https://www.playframework.com/). The MechArg is released under the [Apache 2 Licence](http://www.apache.org/licenses/LICENSE-2.0.html).
-
 HowTo
 - Install
 - Create sample study and components

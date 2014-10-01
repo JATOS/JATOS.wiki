@@ -9,8 +9,6 @@
 - Save storage of your result data.
 - It's open source and free to use (published under Apache 2 licence).
 
-Target group: researchers with some IT skills like HTML/JavaScript/CSS but not enough skills or time to set up their own server
-
 ### MechArg's GUI 
 
 - Runs in a browser

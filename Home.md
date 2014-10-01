@@ -4,11 +4,12 @@ Some features
 
 - MechArg cares for the server side and leaves the client side (browser) to you: No hassle with the server side.
 - You keep complete control over the client side of your participants with HTML/JavaScript/CSS - no running your study within a providers website - You can write your own, tailor-made studies.
-- Save storage of your result data.
 - Divide your studies into simple, reusable sub tasks (called components).
-- MechArg manages access to your studies, e. g. a participant can do each study only once. It provides the confirmation codes for MTurk. 
-- Target group: researchers with some IT skills like HTML/JavaScript/CSS but not enough skills or time to set up their own server
+- MechArg manages access to your studies, e. g. a participant can do each study only once. It provides the confirmation codes for MTurk.
+- Save storage of your result data.
 - It's open source and free to use (published under Apache 2 licence).
+
+Target group: researchers with some IT skills like HTML/JavaScript/CSS but not enough skills or time to set up their own server
 
 MechArg's GUI runs in a browser and provides straightforward methods to:
 

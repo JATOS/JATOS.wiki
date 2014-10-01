@@ -7,7 +7,7 @@ The Mechanical Argentine (MechArg) greatly simplifies the setup of online studie
 - Relate study results with MTurk confirmation codes for easy payment confirmation
 
 
-The Mechanical Argentine uses the [Play Framework](https://www.playframework.com/). It is released under the [Apache 2 Licence](http://www.apache.org/licenses/LICENSE-2.0.html).
+The MechArg uses the [Play Framework](https://www.playframework.com/). The MechArg is released under the [Apache 2 Licence](http://www.apache.org/licenses/LICENSE-2.0.html).
 
 HowTo
 - Install

@@ -18,9 +18,3 @@ MechArg's GUI runs in a browser and provides straightforward methods to:
 1. [Install MechArg](https://github.com/kristian-lange/MechArg/wiki/Installation) (for this an IT savvy guy is needed)
 1. [Try a sample study](https://github.com/kristian-lange/MechArg/wiki/Sample-experiments-and-Gui-use)
 1. [Run your study on MTurk](https://github.com/kristian-lange/MechArg/wiki/Connect-to-MTurk)
-
-HowTo
-- Install
-- Create sample study and components
-- Connect to MT and run in Sandbox
-- Public API

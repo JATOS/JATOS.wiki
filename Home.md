@@ -1,7 +1,7 @@
 The Mechanical Argentine (MechArg) greatly simplifies the setup of online studies that use [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) as a marketplace to recruit study subjects.
 
 - No hassle with the server side - this is what the MechArg is for
-- Complete control over the client side (browser) with HTML/JavaScript/CSS - no running your study within a providers website - you can write your own, tailor-made studies
+- Complete control over the client side (browser) of your subject with HTML/JavaScript/CSS - no running your study within a providers website - you can write your own, tailor-made studies
 - Save storage of your data within a database
 - Target group: researchers with some IT skills like HTML/JavaScript/CSS but not enough skills or time to set up their own server 
 

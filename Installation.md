@@ -1,1 +1,15 @@
-Add something
+1. [Download the latest release](https://github.com/kristian-lange/MechArg/releases)
+
+1. Unpack it into a directory of your choice on your server
+
+1. Setup a MySQL database with the name MechArg
+
+1. Setup MechArg
+
+ A start script for Linux servers is already provided. It's `start.sh` in your MechArg directory. Edit the script and change the parameter according to your setup:
+ * `studiespath` - path to your study's HTML, JavaScript, and CSS files
+ * `dbuser` - username to access your database
+ * `dbpassword` - password to access your database
+ * `port` - port MechArg should listen on (e.g. 80 or 8080)
+ * `address` - IP address MechArg should listen on
+ 

@@ -4,7 +4,7 @@ Prerequisites: Installed Java >= 1.7 and MySQL >= 5.5
 
 1. Unpack it into a directory of your choice on your server
 
-1. Setup a MySQL database with the name MechArg (e.g. like [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html))
+1. Setup a MySQL database with the name 'MechArg' (e.g. like [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html))
 
 1. Setup MechArg
 

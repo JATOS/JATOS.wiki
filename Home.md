@@ -18,7 +18,7 @@ And it's open source and free to use (published under Apache 2 licence).
 - Modify input parameters such as stimuli and timing from the GUI, with no need to modify the study scripts every time.
 - Flexibly (one-click) change the order of the components in a study.
 - Preview your entire study, or even its individual components.  
-- Easily access the study results
+- Easily access the study results.
 
 [[images/mecharg_study_screenshot.png]]
 

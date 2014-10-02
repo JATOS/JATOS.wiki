@@ -23,7 +23,7 @@ Hint: MechArg doesn't need an extra HTTP server (like Apache) but of course can 
 
 1. First Login
 
- Login with email 'admin' and password 'admin'. The first thing you should do, is to change the password of the admin account. In the Home page click on 'Admin, admin' in the User box.
+ Login with email 'admin' and password 'admin'. The first thing you should do, is to change the password of the admin account. In the Home page click on 'Admin, admin' in the User box and change it.
 
  The second thing is to create your own user. In the Home page, in the Manage box, click on 'New User' and create one. Your email address will be your username. 
 

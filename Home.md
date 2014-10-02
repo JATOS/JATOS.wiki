@@ -8,7 +8,7 @@ The Mechanical Argentine (MechArg) greatly simplifies the setup of online studie
 - Make sure that each participant does your study only once.
 - Connect to the MTurk by generating and storing payment confirmation codes. Each code is associated with its results, so payment can be confirmed based on performance criteria. 
 - Safely store of your result data.
-- It's open source and free to use (published under Apache 2 licence).
+- And it's open source and free to use (published under Apache 2 licence).
 - Modify input such as stimuli and timing, with no need to modify the source code itself
 
 ### MechArg's GUI 

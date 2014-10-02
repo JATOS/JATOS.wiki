@@ -5,7 +5,6 @@ The Mechanical Argentine (MechArg) greatly simplifies the setup of online studie
 - Run studies on your own server. This means that you keep complete control over the client side of your participants with your own, tailor-made studies, easily written in HTML/JavaScript/CSS.
 - Concentrate on the actual studies, as it will take care of the server side.
 - Divide your studies into simple, reusable sub tasks (called components). You can jump freely between components, and even loop between them.  
-- Modify input parameters such as stimuli and timing from the GUI, with no need to modify the study scripts themselves.
 - Make sure that each participant does your study only once.
 - Safely store of your result data.
 - Connect to the MTurk by generating and storing payment confirmation codes. Each code is associated with its study results, so payment can be confirmed based on participants' performance criteria. 
@@ -13,11 +12,14 @@ The Mechanical Argentine (MechArg) greatly simplifies the setup of online studie
 And it's open source and free to use (published under Apache 2 licence).
 
 
-### MechArg's GUI 
+### MechArg's GUI...
 
 - Runs in a browser
+- Modify input parameters such as stimuli and timing from the GUI, with no need to modify the study scripts themselves.
+- Flexibly (with one click) change the order of different components in a study
+
+
 - Easy preview of your online studies
-- Flexibly navigate through different subtasks (components) in a study
 - Easily access the study's  results
 - Modify input such as stimuli and timing, with no need to modify the source code itself
 - Relate study results with MTurk confirmation codes for easy payment confirmation

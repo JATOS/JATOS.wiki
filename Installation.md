@@ -19,5 +19,5 @@ Prerequisites: Installed Java >= 1.7 and MySQL >= 5.5
 
  Now you can run MechArg simply with `./start.sh` in your MechArg directory.
 
-MechArg doesn't need an extra HTTP server (like Apache) but can be used together with one as a proxy in front. 
+MechArg doesn't need an extra HTTP server (like Apache) but of course can be used together with one as a proxy in front. 
  

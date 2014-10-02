@@ -1,4 +1,5 @@
 Prerequisites: Installed Java >= 1.7 and MySQL >= 5.5
+
 Hint: MechArg doesn't need an extra HTTP server (like Apache) but of course can be used together with one as a proxy in front. 
 
 1. [Download the latest release](https://github.com/kristian-lange/MechArg/releases)
@@ -26,5 +27,6 @@ Hint: MechArg doesn't need an extra HTTP server (like Apache) but of course can 
 
  The second thing is to create your own user. In the Home page, in the Manage box, click on 'New User' and create one. Your email address will be your username. 
 
+Your installation of MechArg is now ready. From here you could go on and create a first study: [Hello World example study](Hello-World-example-study). 
 
  

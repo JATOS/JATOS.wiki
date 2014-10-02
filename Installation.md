@@ -1,4 +1,5 @@
 Prerequisites: Installed Java >= 1.7 and MySQL >= 5.5
+Hint: MechArg doesn't need an extra HTTP server (like Apache) but of course can be used together with one as a proxy in front. 
 
 1. [Download the latest release](https://github.com/kristian-lange/MechArg/releases)
 
@@ -19,5 +20,11 @@ Prerequisites: Installed Java >= 1.7 and MySQL >= 5.5
 
  Now you can run MechArg simply with `./start.sh` in your MechArg directory. Now the GUI should be visible in a browser under your specified address and port.
 
-MechArg doesn't need an extra HTTP server (like Apache) but of course can be used together with one as a proxy in front. 
+1. First Login
+
+ Login with email 'admin' and password 'admin'. The first thing you should do, is to change the password of the admin account. In the Home page click on 'Admin, admin' in the User box.
+
+ The second thing is to create your own user. In the Home page, in the Manage box, click on 'New User' and create one. Your email address will be your username. 
+
+
  

@@ -12,7 +12,7 @@ The Mechanical Argentine (MechArg) greatly simplifies the setup of online studie
 And it's open source and free to use (published under Apache 2 licence).
 
 
-### MechArg's *GUI* allows you to...
+### MechArg's **GUI** allows you to...
 
 - Do everything within a browser.
 - Modify input parameters such as stimuli and timing from the GUI, with no need to modify the study scripts themselves.

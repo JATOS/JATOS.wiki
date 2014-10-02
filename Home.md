@@ -18,6 +18,8 @@
 - Modify input such as stimuli and timing, with no need to modify the source code itself
 - Relate study results with MTurk confirmation codes for easy payment confirmation
 
+[[images/mecharg_study_screenshot.png]]
+
 ### How to start
 
 1. [Install MechArg](https://github.com/kristian-lange/MechArg/wiki/Installation) (for this an IT savvy guy is needed)

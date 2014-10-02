@@ -1,6 +1,6 @@
 The Mechanical Argentine (MechArg) greatly simplifies the setup of online studies that use [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) is a marketplace to recruit participants. The demands of scientific studies often exceed the possibilities offered by the MTurk alone. The MechArg acts as a middleware between the MTurk and your custom-made study, running as an external [HIT](https://www.mturk.com/mturk/help?helpPage=overview#what_is_hit). It’s a GUI-based, easy-to-use web application that manages and delivers your studies and provides easy access to the results.   
 
-### MechArg allows you to:
+### MechArg allows you to...
 
 - Run studies on your own server. This means that you keep complete control over the client side of your participants with your own, tailor-made studies, easily written in HTML/JavaScript/CSS.
 - Concentrate on the actual studies, as it will take care of the server side.

@@ -6,7 +6,7 @@ The Mechanical Argentine (MechArg) greatly simplifies the setup of online studie
 - Concentrate on the actual studies, as it will take care of the server side.
 - Divide your studies into simple, reusable sub tasks (called components). You can jump freely between components, and even loop between them.  
 - Make sure that each participant does your study only once.
-- Safely store of your result data.
+- Safely store your result data.
 - Connect to the MTurk by generating and storing payment confirmation codes. Each code is associated with its study results, so payment can be confirmed based on participants' performance criteria. 
 
 And it's open source and free to use (published under Apache 2 licence).

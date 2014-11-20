@@ -1,3 +1,5 @@
+The installation of JATOS is made to be easy. 
+
 Prerequisites: Installed Java >= 1.7 and MySQL >= 5.5
 
 Hint: MechArg doesn't need an extra HTTP server (like Apache) but of course can be used together with one as a proxy in front. 

@@ -20,7 +20,7 @@ And it's open source and free to use (published under Apache 2 licence).
 - Preview your entire study, or even its individual components.  
 - Easily access the study results.
 
-[[images/Screenshot from 2014-11-19 14:27:13.png]]
+[[images/Screenshot\ from\ 2014-11-19\ 14:27:13.png]]
 
 ### How to start
 

@@ -12,7 +12,7 @@ The JATOS (Just Another Tool for Online Studies) greatly simplifies the setup of
 And it's open source and free to use (published under Apache 2 licence).
 
 
-### JATOS's *GUI* allows you to...
+### JATOS' *GUI* allows you to...
 
 - Do everything within your browser.
 - Modify input parameters such as stimuli and timing from the GUI, with no need to modify the study scripts every time.

@@ -24,6 +24,6 @@ And it's open source and free to use (published under Apache 2 licence).
 
 ### How to start
 
-1. [Install MechArg](https://github.com/kristian-lange/MechArg/wiki/Installation) (for this an IT savvy guy is needed)
+1. [Install JATOS](https://github.com/kristian-lange/MechArg/wiki/Installation)
 1. [Try a sample study](https://github.com/kristian-lange/MechArg/wiki/Sample-experiments-and-Gui-use)
 1. [Run your study on MTurk](https://github.com/kristian-lange/MechArg/wiki/Connect-to-MTurk)

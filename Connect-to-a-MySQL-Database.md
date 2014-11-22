@@ -2,7 +2,7 @@
 
 The installation of a MySQL database isn't the objective of this wiki and is explained in countless sites on the internet (e.g. like [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
 
-## Requisite MySQL >= 5.5
+**Requisite MySQL >= 5.5**
 
 After you installed a MySQL database configure JOTAS.
 

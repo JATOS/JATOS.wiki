@@ -23,7 +23,7 @@ Now go to the browser of your choice and open [http://localhost:9000](http://loc
 
 ## Where to go on from here
 
-* [Download and import the sample study to see how JATOS is working](Example-Study)
+* [Download and import the sample study to see how JATOS works](Example-Study)
 * [Configure the folder where you store all your studies files (like HTML, CSS, JavaScript, images)](Setup-Studies-folder)
 * [Configure JATOS to connect with a MySQL database](Connect-to-a-MySQL-Database)
 * [Install JATOS on a server](JATOS-on-a-server)

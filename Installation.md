@@ -15,11 +15,11 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 1. Change into the unzipped JATOS folder
 1. Run start.sh (You might have to change permission of this file to make it executable)
 
+JATOS is running in the background now. If you want to stop it again, just use the 'kill' command in your terminal.
+
 ## Check it out
 
 Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen. Login with username 'admin' and password 'admin'.
-
-JATOS is running in the background now. If you want to stop it, just use the 'kill' command in your terminal.
 
 ## Where to go on from here
 

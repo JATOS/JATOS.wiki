@@ -17,7 +17,7 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 
 ## Check it out
 
-Now go to the browser of your choice and open http://localhost:9000. You should see the login screen. Login with username 'admin' and password 'admin'.
+Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen. Login with username 'admin' and password 'admin'.
 
 ## Where to go on from here
 

@@ -1,6 +1,6 @@
 # Easy installation on your local computer
 
-The installation of JATOS is made to be easy. If you just want to try out JATOS download it to your local computer, unzip it, and run the start script. For an initial installation you don't have to setup anything else. However since initially JATOS is using an in-memory database all changes you do within JATOS will be lost when you stop the application. Therefore if you decide to keep on using JATOS it's recommended to connect it to a MySQL database that also shouldn't be too difficult to install. Furthermore if you want to publish your study on Mechanical Turk you should install JATOS on a server.
+The installation of JATOS is made to be easy. If you just want to try out JATOS download it to your local computer, unzip it, and run the start script. For an initial installation you don't have to setup anything else. However since initially JATOS is using an in-memory database all changes you do within JATOS will be lost when you stop the application. Therefore if you decide to keep on using JATOS it's recommended to [connect it to a MySQL database](Connect-to-a-MySQL-Database) that also shouldn't be too difficult to install. Furthermore if you want to publish your study on Mechanical Turk you should install [JATOS on a server](JATOS-on-a-server).
 
 **Prerequisites: installed Java >= 1.7**
 
@@ -8,7 +8,7 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 
 ## Installation
 
-1. Download the latest JATOS release
+1. Download the [latest JATOS release](JATOS/JATOS/releases)
 1. Unzip the downloaded file
 1. Change into the unzipped JATOS folder
 1. run start.sh (You might have to change permission of this file to make it executable.)

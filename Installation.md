@@ -30,13 +30,13 @@ After you installed a MySQL database configure JOTAS.
 1. In the JOTAS folder open conf/production.conf in an editor
 1. Look for 'Database configuration'
 
-> # Database configuration - MySQL database
-> # ~~~~~
-> #db.default.url="jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull"
-#db.default.user=myusername
-#db.default.password=mypassword
-#db.default.driver=com.mysql.jdbc.Driver
-#jpa.default=mysqlPersistenceUnit
+> \# Database configuration - MySQL database
+> \# ~~~~~
+> \#db.default.url="jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull"
+\#db.default.user=myusername
+\#db.default.password=mypassword
+\#db.default.driver=com.mysql.jdbc.Driver
+\#jpa.default=mysqlPersistenceUnit
 
 # Installation on a Server
 

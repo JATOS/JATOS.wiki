@@ -4,7 +4,7 @@ The installation of JATOS is made to be easy. If you just want to try out JATOS 
 
 **Prerequisites: installed Java >= 1.7**
 
-JATOS is programmed in Java. So before you can use it you have to install [Java](https://java.com). 
+JATOS is programmed in Java. So before you can use it you need an installation of [Java](https://java.com). 
 
 ## Installation
 

@@ -1,4 +1,4 @@
-# Easy Evaluation Installation on Your Local Computer
+> # Easy Evaluation Installation on Your Local Computer
 
 The installation of JATOS is made to be easy. If you just want to try out JATOS download it to your local computer, unzip it, and run the start script. For an initial installation you don't have to setup anything else. However since initially JATOS is using an in-memory database all changes you do within JATOS will be lost when you stop the application. Therefore if you decide to keep on using JATOS it's recommended to connect it to a MySQL database that also shouldn't be too difficult to install. Furthermore if you want to publish your study on Mechanical Turk you should install JATOS on a server.
 
@@ -30,13 +30,13 @@ After you installed a MySQL database configure JOTAS.
 1. In the JOTAS folder open conf/production.conf in an editor
 1. Look for 'Database configuration'
 
-`# Database configuration - MySQL database
-# ~~~~~
-#db.default.url="jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull"
+> # Database configuration - MySQL database
+> # ~~~~~
+> #db.default.url="jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull"
 #db.default.user=myusername
 #db.default.password=mypassword
 #db.default.driver=com.mysql.jdbc.Driver
-#jpa.default=mysqlPersistenceUnit`
+#jpa.default=mysqlPersistenceUnit
 
 # Installation on a Server
 

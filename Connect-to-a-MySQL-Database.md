@@ -24,4 +24,5 @@ After you installed a MySQL database configure JOTAS to connect to this database
 1. Change 'myusername' and 'mypassword' to your databases users username and password
 1. Leave the rest unchanged and restart JATOS
 
-To check whether the connection to your MySQL database works well, open the log file 'logs/application.log'. You should find something like 'play - database [default] connected at jdbc:mysql://localhost/MechArg?characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull'.
+To check whether the connection to your MySQL database works well, open the log file `logs/application.log`. You should find something like 
+>play - database [default] connected at jdbc:mysql://localhost/MechArg?characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull

@@ -13,7 +13,7 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
 1. Unzip the downloaded file
 1. Change into the unzipped JATOS folder
-1. run start.sh (You might have to change permission of this file to make it executable)
+1. Run start.sh (You might have to change permission of this file to make it executable)
 
 ## Check it out
 

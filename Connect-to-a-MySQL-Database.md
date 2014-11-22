@@ -19,7 +19,7 @@ After you installed a MySQL database configure JOTAS to connect to this database
     #jpa.default=mysqlPersistenceUnit
     ```
 
-1. Uncomment all lines that start with 'db' or 'jpa' (yes, all in this paragraph)
+1. Uncomment all lines that start with 'db' or 'jpa' (yes, remove '#' from all lines in this paragraph)
 1. Change 'MyDatabase' to the name of your database
 1. Change 'myusername' and 'mypassword' to your databases users username and password
 1. Leave the rest unchanged and restart JATOS

@@ -19,6 +19,8 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 
 Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen. Login with username 'admin' and password 'admin'.
 
+JATOS is running in the background now. If you want to stop it, just use the 'kill' command in your terminal.
+
 ## Where to go on from here
 
 * [Download and import the sample study to see how JATOS is working](Example-Study)

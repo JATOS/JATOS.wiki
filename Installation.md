@@ -21,9 +21,9 @@ Now go to the browser of your choice and open http://localhost:9000. You should 
 
 ## Where to go on from here
 
-* [Download and import the sample study to see how JATOS is working]()
+* [Download and import the sample study to see how JATOS is working](Example-Study)
 * [Setup JATOS with a MySQL database](Connect-to-a-MySQL-Database)
-* [Install JATOS on a server]()
+* [Install JATOS on a server](JATOS-on-a-server)
 
 
 

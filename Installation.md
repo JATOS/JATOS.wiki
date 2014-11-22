@@ -4,7 +4,7 @@ The installation of JATOS is made to be easy. If you just want to try out JATOS 
 
 **Prerequisites: installed Java >= 1.7**
 
-**Right now JATOS works on LINUX and MacOS X (MS Windows is planned)**
+**Right now JATOS works on Linux and MacOS X (MS Windows is planned)**
 
 JATOS is programmed in Java. So before you can use it you need an installation of [Java](https://java.com). 
 

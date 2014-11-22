@@ -11,13 +11,13 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 1. Download the latest JATOS release
 1. Unzip the downloaded file
 1. Change into the unzipped JATOS folder
-1. run start.sh (You might have to change permission of this file so it's executable.)
+1. run start.sh (You might have to change permission of this file to make it executable.)
 
 ## Check it out
 
 Now go to the browser of your choice and open http://localhost:9000. You should see the login screen. Login with username 'admin' and password 'admin'.
 
-## What to do now
+## Where to go on from here
 
 * [Download and import the sample study to see how JATOS is working]()
 * [Setup JATOS with a MySQL database](Connect-to-a-MySQL-Database)

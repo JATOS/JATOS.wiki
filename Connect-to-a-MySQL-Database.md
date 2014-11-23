@@ -1,4 +1,4 @@
-# Setup a MySQL Database
+# Configure the connection to a MySQL Database
 
 The installation of a MySQL database is beyond the aim of this wiki. Many sites show how to do this (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
 

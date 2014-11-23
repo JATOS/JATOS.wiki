@@ -10,13 +10,11 @@ You might want to for whatever reasons choose a different path. You can choose a
 
 1. In the JATOS folder open `conf/production.conf` in an editor
 1. Look for 'JATOS' study folder path'
-
     ```
     # JATOS' study folder path
     # ~~~~~
     #jatos.studiesRootPath="~/jatos_studies"
     ```
-
 1. Uncomment the line that starts with jatos.studiesRootPath (remove # in front)
 1. Exchange `~/jatos_studies` with the full path to your studies folder. Don't forget to put quotes around your path.
 1. Save the configuration file

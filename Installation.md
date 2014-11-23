@@ -4,7 +4,7 @@
 
 There are two possible ways to install JATOS: locally or on a server. 
 
-A local installation is straightforward, can be done on a computer and requires no internet connection to run. This should be good enough to get started. However, all changes (including results collected) will be lost when you stop the application.  
+A local installation is straightforward, can be done on a computer and requires no internet connection to run. This should be good enough to get started and try out JATOS. However, all changes (including results collected) will be lost when you stop the application.  
 
 Therefore if you decide to keep on using JATOS, we strongly recommend to [connect it to a MySQL database](Connect-to-a-MySQL-Database). This will allow you to store changes and data permanently. 
 

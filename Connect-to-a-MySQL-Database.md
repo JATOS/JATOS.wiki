@@ -1,6 +1,6 @@
 # Configure the connection to a MySQL Database
 
-The installation of a MySQL database is beyond the aim of this wiki. Many sites show how to do this (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
+The installation of a MySQL database is beyond the aim of this wiki and is explained in countless sites on the internet (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
 
 **JATOS requires MySQL >= 5.5**
 

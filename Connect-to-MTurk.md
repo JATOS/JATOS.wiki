@@ -1,12 +1,16 @@
-Connecting your MechArg study to the Mturk is easy, although a fair amount of clicking is required. 
+Connecting your JATOS study to the Mturk is easy, although a fair amount of clicking is required. 
 
 You will need:
 - A requester Mturk account
-- Your study running on the MechArg
-- A description of the study (field in MechArg..)
+- Your study running on JATOS
+- A description of the study (this can be the same as the one you included in the study description within JATOS)
 
-The steps to create a project are part of the MTurk interface. They're relatively straightforward. Do the following: 
-Create --> New Project --> Other --> Create Project
+The steps to create a project are part of the MTurk interface. 
+1. Create --> New Project --> Other --> Create Project
+1. Complete the 'Enter Properties' tab
+1. Click on the 'Design layout' button in the bottom of the page. 
+1. Click on the 'Source' button. You'll see some text in an editable window, corresponding to an html file. Delete the entire text in this field. 
+1. In JATOS, go to Study view ---> More ---> MT Source code. This will display some text, again corresponding to an html file. 
+1. Copy paste this segment of text from JATOS to the MTurk source section. 
+1. Click on the 'Source' button again, and continue setting up your study in MTurk.  
 
-You will find yourself in the Design Layout page. 
-Once you have completed the "Enter properties" tab, go to the "Design layout" tab. 

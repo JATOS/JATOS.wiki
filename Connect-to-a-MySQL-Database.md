@@ -1,10 +1,10 @@
 # Setup a MySQL Database
 
-The installation of a MySQL database isn't the objective of this wiki and is explained in countless sites on the internet (e.g. like [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
+The installation of a MySQL database is beyond the aim of this wiki. May sites will show how to install one (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
 
 **JATOS requires MySQL >= 5.5**
 
-After you installed a MySQL database configure JATOS to connect to this database.
+After you installed a MySQL database, you'll need to configure JATOS to connect to this database.
 
 1. In the JATOS folder open `conf/production.conf` in an editor
 1. Look for 'Database configuration'
@@ -21,8 +21,8 @@ After you installed a MySQL database configure JATOS to connect to this database
 
 1. Uncomment all lines that start with 'db' or 'jpa' (yes, remove '#' from all lines in this paragraph)
 1. Change 'MyDatabase' to the name of your database
-1. Change 'myusername' and 'mypassword' to your databases users username and password
+1. Change 'myusername' and 'mypassword' to your database's user's username and password
 1. Leave the rest unchanged and restart JATOS
 
-To check whether the connection to your MySQL database works well, open JATOS' log file `logs/application.log`. You should find something like 
+To check whether the connection to your MySQL database is working properly, open JATOS' log file `logs/application.log`. You should find something like 
 >play - database [default] connected at jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull

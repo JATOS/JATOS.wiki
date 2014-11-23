@@ -1,4 +1,4 @@
-# Installation on a Server
+# Installation on a server
 
 Coming soon ...
 

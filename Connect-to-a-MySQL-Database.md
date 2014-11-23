@@ -6,7 +6,7 @@ The installation of a MySQL database isn't the objective of this wiki and is exp
 
 After you installed a MySQL database configure JATOS to connect to this database.
 
-1. In the JATOS folder open conf/production.conf in an editor
+1. In the JATOS folder open `conf/production.conf` in an editor
 1. Look for 'Database configuration'
 
     ```

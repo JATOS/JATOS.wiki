@@ -24,6 +24,3 @@ After you installed a MySQL database, you'll need to configure JATOS to connect 
 1. Change 'myusername' and 'mypassword' to your database's user's username and password
 1. Leave the rest unchanged and save the configuration file
 1. Restart JATOS
-
-To check whether the connection to your MySQL database is working properly, open JATOS' log file `logs/application.log`. You should find something like 
->play - database [default] connected at jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull

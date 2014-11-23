@@ -6,6 +6,7 @@ You will need:
 * A description of the study (this can be the same as the one you included in the study description within JATOS)
 
 The steps to create a project are part of the MTurk interface. 
+
 1. Create --> New Project --> Other --> Create Project
 
 1. Complete the 'Enter Properties' tab

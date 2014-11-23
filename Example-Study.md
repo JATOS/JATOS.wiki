@@ -8,5 +8,5 @@ After you finished the study, check the results of the whole study with the 'Res
 
 Maybe you want to play around and change things.
 * Each component has two little arrows to change it's position within the order of the study.
-* Each component has and 'Edit' button. The data in the field 'JSON data' can be asked for by the component.
+* Each component has an 'Edit' button. The data in the field 'JSON data' can be asked for by the component.
 * The actual HTML (including JavaScript) and CSS files will be in your studies folder, in 'example_study'.

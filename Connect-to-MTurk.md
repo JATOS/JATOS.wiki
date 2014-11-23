@@ -6,8 +6,8 @@ You will need:
 * A description of the study (this can be the same as the one you included in the study description within JATOS)
 
 The steps to create a project are part of the MTurk interface. 
-1. Create --> New Project --> Other --> Create Project
-1. Complete the 'Enter Properties' tab
+1. 1. Create --> New Project --> Other --> Create Project
+1. 1. Complete the 'Enter Properties' tab
 1. Click on the 'Design layout' button in the bottom of the page. 
 1. Click on the 'Source' button. You'll see some text in an editable window, corresponding to an html file. Delete the entire text in this field. 
 1. In JATOS, go to Study view ---> More ---> MT Source code. This will display some text, again corresponding to an html file. 

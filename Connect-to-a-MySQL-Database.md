@@ -1,6 +1,6 @@
 # Setup a MySQL Database
 
-The installation of a MySQL database is beyond the aim of this wiki. May sites will show how to install one (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
+The installation of a MySQL database is beyond the aim of this wiki. Many sites show how to do this (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
 
 **JATOS requires MySQL >= 5.5**
 

@@ -1,8 +1,14 @@
 # Easy installation on your local computer
 
-**Right now JATOS works on Linux and MacOS X (MS Windows is planned)**
+**JATOS is available for Linux and MacOS X (MS Windows coming soon)**
 
-The installation of JATOS is made to be easy. If you just want to try out JATOS download it to your local computer, unzip it, and run the start script. For an initial installation you don't have to setup anything else. However since initially JATOS is using an in-memory database all changes you do within JATOS will be lost when you stop the application. Therefore if you decide to keep on using JATOS it's recommended to [connect it to a MySQL database](Connect-to-a-MySQL-Database) that also shouldn't be too difficult to install. Furthermore if you want to publish your study on Mechanical Turk you should install [JATOS on a server](JATOS-on-a-server).
+There are two possible ways to install JATOS: locally or on a server. 
+
+A local installation is straightforward, can be done on a computer and requires no internet connection to run. This should be good enough to get started. However, all changes (including results collected) will be lost when you stop the application.  
+
+Therefore if you decide to keep on using JATOS, we strongly recommend to [connect it to a MySQL database](Connect-to-a-MySQL-Database). This will allow you to store changes and data permanently. 
+
+Furthermore, if you want to publish your study on Mechanical Turk (or make it accessible through the internet in any other way) you should install [JATOS on a server](JATOS-on-a-server).
 
 **Prerequisites: installed Java >= 1.7**
 
@@ -12,8 +18,8 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 
 1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
 1. Unzip the downloaded file
-1. Change into the unzipped JATOS folder
-1. Run `start.sh` (You might have to change permission of this file to make it executable)
+1. In your terminal window, cd into the unzipped JATOS folder
+1. Run the shell script `start.sh` (You might have to change permission of this file to make it executable)
 
 JATOS is running in the background now. If you want to stop it again, just use the 'kill' command in your terminal.
 

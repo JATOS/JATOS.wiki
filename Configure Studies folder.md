@@ -21,6 +21,3 @@ You might want to for whatever reasons choose a different path. You can choose a
 1. Exchange `~/jatos_studies` with the full path to your studies folder. Don't forget to put quotes around your path.
 1. Save the configuration file
 1. Restart JATOS 
-
-To check whether JATOS is using the new studies folders, open JATOS' log file `logs/application.log`. You should find something like 
->ExternalAssets: Path to studies is /my_jatos_studies_folder_path

@@ -1,9 +1,9 @@
 Connecting your JATOS study to the Mturk is easy, although a fair amount of clicking is required. 
 
 You will need:
-- A requester Mturk account
-- Your study running on JATOS
-- A description of the study (this can be the same as the one you included in the study description within JATOS)
+* A requester Mturk account
+* Your study running on JATOS
+* A description of the study (this can be the same as the one you included in the study description within JATOS)
 
 The steps to create a project are part of the MTurk interface. 
 1. Create --> New Project --> Other --> Create Project

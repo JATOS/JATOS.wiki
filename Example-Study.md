@@ -4,7 +4,7 @@ JATOS makes it easy to import and export studies. To get started, you can downlo
 
 1. Import the zip file into JATOS. To do this, go to the home page (click on JATOS in the upper-left corner) and then 'Import Study'. Simply navigate to and select the .zip file you just downloaded.
 
-Hint: If you try to import a study for which a subfolder within the studies folder exists, JATOS will show an error message. All you have to do is to delete the subfolder for this specific study from the studies folder (but check that you really don't need it any more). You should then be able to import the new study.
+**Hint**: If you try to import a study for which a subfolder within the studies folder exists, JATOS will show an error message. All you have to do is to delete the subfolder for this specific study from the studies folder (but check that you really don't need it any more). You should then be able to import the new study.
 
 At this point you can explore JATOS and its features. 
 
@@ -17,4 +17,4 @@ If you finished running through one or all components of the study, you can chec
 Maybe you want to play around and change things:
 * Each component has two little arrows on the left. You can use them to change the relative position of the component within the study. 
 * Each component has an 'Edit' button. The component's HTML file may read the data in the field 'JSON data'. This is a way to make changes in the details of the code (wording of instructions, stimuli, timing, number of trials, etc) without having to hard-code them into JavaScript. 
-* The actual HTML (including JavaScript) and CSS files will be in the path: `/path/to/JATOS/studies/example_study`
+* The actual HTML (including JavaScript) and CSS files will be in the path: `/path_to_JATOS/studies/example_study`

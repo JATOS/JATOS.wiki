@@ -1,3 +1,5 @@
+# Comming soon ... 
+
 1. Click **New Study** in the Home page's Manage box
 
 1. In **Title** field enter '_Hello World Example Study_'. In the **Description** field '_This is a sample study from the MechArg._'. Leave the **JSON data** field empty and click on **Create**.

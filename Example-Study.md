@@ -4,6 +4,8 @@ JATOS makes it easy to import and export studies. To get started, you can downlo
 
 1. Import the zip file into JATOS. To do this, go to the home page (click on JATOS in the upper-left corner) and then 'Import Study'. Simply navigate to and select the .zip file you just downloaded.
 
+Hint: If you try to import a study for which a subfolder within the studies folder exists, JATOS will show an error message. All you have to do is to delete the subfolder for this specific study from the studies folder (but check that you really don't need it any more). You should then be able to import the new study.
+
 At this point you can explore JATOS and its features. 
 
 In the sidebar click on 'Example Study' to get into the study's page. 

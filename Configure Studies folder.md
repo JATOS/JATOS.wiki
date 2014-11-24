@@ -1,8 +1,5 @@
 # Configure the studies folder
-
-In the studies folder JATOS will store all files like HTML, JavaScript and CSS files or images - all files that belong to your studies. Each study of yours gets its own subfolder there.
-
-Initially this studies folder is located within JATOS folder and called 'studies'. It only appears if you have at least created or imported one study.
+JATOS stores all the files that specify your studies (including HTML, JavaScript and CSS files and images) in the `/Path/to/JATOS/studies` folder. Each study that you create or import gets its own subfolder there. If you did not create or import any studies, the folder will not be there. 
 
 You might want to for whatever reasons choose a different path. You can choose any path you like. The only constraint is that the user who is running the JATOS application is allowed to read, write and execute this folder. 
 

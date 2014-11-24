@@ -6,6 +6,8 @@ JATOS makes it easy to import and export studies. To get started, you can downlo
 
 **Hint**: If you try to import a study for which a subfolder within the studies folder exists, JATOS will show an error message. All you have to do is to delete the subfolder for this specific study from the studies folder (but check that you really don't need it any more). You should then be able to import the new study.
 
+## Explore JATOS
+
 At this point you can explore JATOS and its features. 
 
 In the sidebar click on 'Example Study' to get into the study's page. 
@@ -13,6 +15,8 @@ In the sidebar click on 'Example Study' to get into the study's page.
 To do a test run of the entire study, click on 'Show'.
 
 If you finished running through one or all components of the study, you can check the results. To see whole-study results, click on the 'Results' button in the top of the page. To see results from individual components, click on the 'Results' buttons in each component's row.
+
+## Play around
 
 Maybe you want to play around and change things:
 * Each component has two little arrows on the left. You can use them to change the relative position of the component within the study. 

@@ -1,4 +1,4 @@
-# Easy installation on your local computer
+## Easy installation on your local computer
 
 **JATOS is available for Linux and MacOS X (MS Windows coming soon)**
 

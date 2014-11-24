@@ -14,5 +14,5 @@ If you finished running through one or all components of the study, you can chec
 
 Maybe you want to play around and change things:
 * Each component has two little arrows on the left. You can use them to change the relative position of the component within the study. 
-* Each component has an 'Edit' button. The component's html file will read the data in the field 'JSON data'. This   is a way to make changes in the details of the code (wording of instructions, stimuli, timing, number of trials, etc) without having to hard-code them into a JavaScript. 
+* Each component has an 'Edit' button. The component's HTML file may read the data in the field 'JSON data'. This is a way to make changes in the details of the code (wording of instructions, stimuli, timing, number of trials, etc) without having to hard-code them into JavaScript. 
 * The actual HTML (including JavaScript) and CSS files will be in the path: `/Path/to/JATOS/studies/example_study`

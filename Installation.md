@@ -1,4 +1,4 @@
-# Easy installation on your local computer
+## Easy installation on your local computer
 
 **JATOS is available for Linux and MacOS X (MS Windows coming soon)**
 
@@ -19,9 +19,9 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
 1. Unzip the downloaded file
 1. In your terminal window, cd into the unzipped JATOS folder
-1. Run the shell script `start.sh` (You might have to change permission of this file with `chmod u+x start.sh` to make it executable)
+1. Run the shell script with `./start.sh` (You might have to change permission of this file with `chmod u+x start.sh` to make it executable)
 
-JATOS is running in the background now. If you want to stop it again, just use the 'kill' command in your terminal.
+JATOS is running in the background now. If you want to stop it, just use the 'kill' command in your terminal to terminate the appropriate process.
 
 ## Check it out
 
@@ -29,9 +29,9 @@ Now go to the browser of your choice and open [http://localhost:9000](http://loc
 
 ## Where to go on from here
 
-* [Download and import the sample study to see how JATOS works](Example-Study)
-* [Configure the folder where you store all your studies files (like HTML, CSS, JavaScript, images)](Configure-Studies-folder)
-* [Configure JATOS to connect with a MySQL database](Connect-to-a-MySQL-Database)
+* [Download and import the basic example study to see how JATOS works](Basic-Example-Study)
+* [Configure the folder where you store all your studies files (like HTML, CSS, JavaScript, images)](Configure-the-studies-folder)
+* [Configure JATOS to connect with a MySQL database](Configure-the-connection-to-a-MySQL-Database)
 * [Install JATOS on a server](JATOS-on-a-server)
 
 

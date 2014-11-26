@@ -12,5 +12,5 @@ In `loader.sh` change the values of 'address' and 'port' accordingly. By default
 ## Restart after restart
 Don't forget to automatically (re-)start JATOS after your server rebooted.
 
-TODO
-* encryption
+## Encryption
+Coming soon...

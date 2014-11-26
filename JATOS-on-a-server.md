@@ -1,8 +1,16 @@
-Coming soon ...
+To run studies online, e.g. with the Mechanical Turk, JATOS has to be installed on a server. For this JATOS has to be configured in a slightly different way then if it runs locally. This text aims at admins who have to setup this server.
+
+## Change admin's password
+Every JATOS installation has the same default admin password 'admin'. It's necessary to change it before the server goes live.
+
+## HTTP server
+JATOS doesn't need an HTTP server (like Nginx or Apache) - it's its own HTTP server - but can be used in combination with one (e.g. as a proxy or for encryption). Actually JATOS is built with the [Play Framework](https://www.playframework.com/) which in turn uses a Netty HTTP server.
+
+## Address and port
+In `loader.sh` change the values of 'address' and 'port' accordingly. By default the address is 127.0.0.1 and the port is 9000.
+
+## Restart after restart
+Don't forget to automatically (re-)start JATOS after your server rebooted.
 
 TODO
-* change admin's password
-* JATOS doesn't need an HTTP server (like Nginx or Apache) - it's its own HTTP server - but can be used together with one (maybe as a proxy or for encryption). 
-* `port` - port JATOS should listen on (e.g. 80 or 8080)
-* `address` - IP address JATOS should listen on
-
+* encryption

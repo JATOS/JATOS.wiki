@@ -1,5 +1,7 @@
 To run studies online, e.g. with the Mechanical Turk, JATOS has to be installed on a server. For this JATOS has to be configured in a slightly different way then if it runs locally. This text aims at admins who setup this server.
 
+[Configure your MySQL connection](Configure-the-connection-to-a-MySQL-Database)
+
 ## Change admin's password
 Every JATOS installation has the same default admin password 'admin'. It's necessary to change it before the server goes live.
 

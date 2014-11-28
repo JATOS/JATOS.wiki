@@ -1,5 +1,8 @@
 jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' public API](Public-API). Ideally you don't have to use the public API at all.
 
+The jatos.js library should be included in the head of your component's HTML file.
+`<script src="/assets/javascripts/jatos.js"></script>`
+
 ### IDs
 
 * `jatos.studyId`

@@ -3,17 +3,17 @@ jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' 
 ### IDs and data
 
 **jatos.js provides easy access to IDs**
-* jatos.studyId;
-* jatos.componentId;
-* jatos.workerId;
-* jatos.studyResultId;
-* jatos.componentResultId;
+* `jatos.studyId`
+* `jatos.componentId`
+* `jatos.workerId`
+* `jatos.studyResultId`
+* `jatos.componentResultId`
 
 **jatos.js provides easy access to your study's data or your component's data inclusive their JSON data**
-* jatos.studyData
-* jatos.studyJsonData
-* jatos.componentData
-* jatos.componentJsonData
+* `jatos.studyData`
+* `jatos.studyJsonData`
+* `jatos.componentData`
+* `jatos.componentJsonData`
 
 ### Functions
 

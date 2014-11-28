@@ -44,7 +44,7 @@ Starts the component with the given ID. You can pass on information to the next 
 
 ***
 
-**`jatos.startComponentByPos`**
+**`jatos.startComponentByPos(nextComponentPos, queryString)`**
 
 Starts the component with the given position (# of component within study). You can pass on information to the next component by adding a query string.
 * param {Object} nextComponentPos - Position of the component to start
@@ -61,26 +61,56 @@ Starts the next component of this study. The next component is the one with posi
 
 **`jatos.endComponent(successful, errorMsg, success, error)`**
 
+Finishes component. Usually this is not necessary because the last component is automatically finished if the new component is started. Nevertheless it's useful to explicitly tell about a FAIL and submit an error message. Finishing the component doesn't finish the study.
+* param {optional Boolean} successful - 'true' if study should finish successful and the participant should get the confirmation code - 'false' otherwise.
+* param {optional String} errorMsg - Error message that should be logged.
+* param {optional Function} success - Function to be called in case of successful submit
+* param {optional Function} error - Function to be called in case of error
+
 ***
 
 **`jatos.abortStudyAjax(message, success, error)`**
+
+Aborts study. All previously submitted data will be deleted.
+* param {optional String} message - Message that should be logged
+* param {optional Function} success - Function to be called in case of successful submit
+* param {optional Function} error - Function to be called in case of error
 
 ***
 
 **`jatos.abortStudy(message)`**
 
+Aborts study. All previously submitted data will be deleted.
+* param {optional String} message - Message that should be logged
+
 ***
 
 **`jatos.endStudyAjax(successful, errorMsg, success, error)`**
+
+Ends study with an Ajax call.
+* param {optional Boolean} successful - 'true' if study should finish successful and the participant should get the confirmation code - 'false' otherwise.
+* param {optional String} errorMsg - Error message that should be logged.
+* param {optional Function} success - Function to be called in case of successful submit
+* param {optional Function} error - Function to be called in case of error
 
 ***
 
 **`jatos.endStudy(successful, errorMsg)`**
 
+Ends study.
+* param {optional Boolean} successful - 'true' if study should finish successful and the participant should get the confirmation code - 'false' otherwise.
+* param {optional String} errorMsg - Error message that should be logged.
+
 ***
 
 **`jatos.logError(logErrorMsg)`**
 
+Logs an error within the JATOS.
+* param {String} logErrorMsg - The messages to be logged
+
 ***
 
 **`jatos.addJatosIds(obj)`**
+
+Convenience function that adds all JATOS IDs (study ID, component ID, worker ID, study result ID, component result ID) to the given object.
+* param {Object} obj - Object to which the IDs will be added

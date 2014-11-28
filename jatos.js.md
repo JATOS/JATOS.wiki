@@ -1,4 +1,4 @@
-jatos.js is a small JavaScript library that mostly wraps calls to [JATOS' public API](Public-API). Ideally you don't have to use the public API at all.
+jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' public API](Public-API). Ideally you don't have to use the public API at all.
 
 **jatos.js provides easy access to IDs**
 * jatos.studyId;
@@ -13,9 +13,12 @@ jatos.js is a small JavaScript library that mostly wraps calls to [JATOS' public
 * jatos.componentData
 * jatos.componentJsonData
 
-jatos.onLoad(callback)
+## Functions
 
-jatos.onError(callback)
+**`jatos.onLoad(callback)`**
+Defines callback function that is to be called when jatos.js is finished its initialisation.
+
+**`jatos.onError(callback)`**
 
 jatos.submitResultData(resultData, success, error)
 

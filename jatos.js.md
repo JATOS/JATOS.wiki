@@ -1,15 +1,15 @@
 jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' public API](Public-API). Ideally you don't have to use the public API at all.
 
-### IDs and data
+### IDs
 
-**jatos.js provides easy access to IDs**
 * `jatos.studyId`
 * `jatos.componentId`
 * `jatos.workerId`
 * `jatos.studyResultId`
 * `jatos.componentResultId`
 
-**jatos.js provides easy access to your study's data or your component's data inclusive their JSON data**
+### Study's and component's Data
+
 * `jatos.studyData`
 * `jatos.studyJsonData`
 * `jatos.componentData`

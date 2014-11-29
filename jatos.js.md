@@ -11,7 +11,7 @@ The jatos.js library should be included in the head of your component's HTML fil
 * `jatos.studyResultId`
 * `jatos.componentResultId`
 
-### Study's and component's Data
+### Study's and component's data
 
 * `jatos.studyData`
 * `jatos.studyJsonData`

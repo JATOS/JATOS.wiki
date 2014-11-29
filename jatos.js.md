@@ -39,18 +39,18 @@ Posts resultData back to the JATOS server.
 
 ***
 
-**`jatos.startComponent(nextComponentId, queryString)`**
+**`jatos.startComponent(componentId, queryString)`**
 
 Starts the component with the given ID. You can pass on information to the next component by adding a query string.
-* param {Object} nextComponentId - ID of the component to start
+* param {Object} componentId - ID of the component to start
 * param {optional Object} queryString - Query string without the initial '?' that should be added to the URL
 
 ***
 
-**`jatos.startComponentByPos(nextComponentPos, queryString)`**
+**`jatos.startComponentByPos(componentPos, queryString)`**
 
 Starts the component with the given position (# of component within study). You can pass on information to the next component by adding a query string.
-* param {Object} nextComponentPos - Position of the component to start
+* param {Object} componentPos - Position of the component to start
 * param {optional Object} queryString - Query string without the initial '?' that should be added to the URL
 
 ***

@@ -22,7 +22,7 @@ The jatos.js library should be included in the head of your component's HTML fil
 
 **`jatos.onLoad(callback)`**
 
-Defines callback function that is to be called when jatos.js is finished its initialisation.
+Defines callback function that is to be called when jatos.js has finished its initialisation.
 ***
 
 **`jatos.onError(callback)`**

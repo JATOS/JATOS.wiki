@@ -19,9 +19,9 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
 1. Unzip the downloaded file
 1. In your terminal window, cd into the unzipped JATOS folder
-1. Run the shell script with `./start.sh` (You might have to change permission of this file with `chmod u+x start.sh` to make it executable)
+1. Run the loader shell script with `./loader.sh start` (You might have to change permission of this file with `chmod u+x loader.sh` to make it executable)
 
-JATOS is running in the background now. If you want to stop it, just use the 'kill' command in your terminal to terminate the appropriate process.
+JATOS is running in the background now. If you want to stop it, just use `./loader.sh stop` command in your terminal.
 
 ## Check it out
 

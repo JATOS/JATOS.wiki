@@ -1,10 +1,10 @@
-JATOS stores all the files that belong to your studies (including HTML, JavaScript and CSS files and images) in a folder. Initially after installation this folder is `/path_to_JATOS/studies`. Each study you create or import gets its own subfolder there. If you've never created or imported a study, the folder will not be there. 
+JATOS stores all study files (including HTML, JavaScript and CSS files and images) in the same 'studies' folder, which is created when you import or create your first study. By default, this folder is `/path_to_JATOS/studies`. Each study you create or import will get its own subfolder there. 
 
-You might want to for whatever reasons choose a different path. You can choose any path you like. The only constraint is that the user who is running the JATOS application is allowed to read, write and execute this folder. 
+You can change the path to the studies folder, and it can be any path you like. The only constraint is that the user running JATOS should be allowed to read, write and execute all files in this folder. 
 
 ## How to change the studies folder
 
-1. In the JATOS folder open `conf/production.conf` in an editor
+1. In the JATOS folder open `conf/production.conf` in any text editor
 1. Look for 'JATOS' study folder path'
 
     ```
@@ -14,6 +14,6 @@ You might want to for whatever reasons choose a different path. You can choose a
     ```
 
 1. Uncomment the line that starts with jatos.studiesRootPath (remove # in front)
-1. Exchange `~/jatos_studies` with the full path to your studies folder. Don't forget to put quotes around your path.
+1. Exchange `~/jatos_studies` with the full path to your studies folder. Don't forget to keep the double quotes around your path.
 1. Save the configuration file
 1. Restart JATOS with `./loader.sh restart`

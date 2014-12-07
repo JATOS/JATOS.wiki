@@ -4,9 +4,9 @@
 
 There are two possible ways to install JATOS: locally or on a server. 
 
-A local installation is straightforward, can be done on a computer and requires no internet connection to run. This should be good enough to get started and try out JATOS. However, all changes (including results collected) will be lost when you stop the application.  
+A local installation is straightforward, can be done on any computer and requires no internet connection to run. This should be good enough to get you started and try out JATOS.   
 
-Therefore if you decide to keep on using JATOS, we strongly recommend to [connect it to a MySQL database](Connect-to-a-MySQL-Database). This will allow you to store changes and data permanently. 
+However, if you decide to use JATOS for your online studies, we strongly recommend to [connect it to a MySQL database](Connect-to-a-MySQL-Database). This will allow you to store changes and data permanently. 
 
 Furthermore, if you want to publish your study on Mechanical Turk (or make it accessible through the internet in any other way) you should install [JATOS on a server](JATOS-on-a-server).
 

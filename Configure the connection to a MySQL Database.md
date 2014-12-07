@@ -1,8 +1,11 @@
-The installation of a MySQL database is beyond the aim of this wiki and is explained in countless sites on the internet (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
+Note: This page is only revelant if you're installing JATOS on a server. 
+It's not necessary if you just want to run JATOS locally! 
+
+The installation of a MySQL database is beyond the aim of this wiki and is explained in many sites on the internet (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
 
 **JATOS requires MySQL >= 5.5**
 
-After you installed a MySQL database, you'll need to configure JATOS to connect to this database.
+After you installed your MySQL database, you'll need to configure JATOS to connect to it:
 
 1. In the JATOS folder open `conf/production.conf` in an editor
 1. Look for 'Database configuration'

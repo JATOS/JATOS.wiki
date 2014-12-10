@@ -5,7 +5,7 @@ You can change the path to the studies folder, and it can be any path you like. 
 ## How to change the studies folder
 
 1. In the JATOS folder open `conf/production.conf` in any text editor
-1. Look for 'JATOS' study folder path'
+1. Look for `JATOS' study folder path`
 
     ```
     # JATOS' study folder path

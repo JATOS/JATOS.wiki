@@ -13,7 +13,7 @@ You can change the path to the studies folder, and it can be any path you like. 
     #jatos.studiesRootPath="~/jatos_studies"
     ```
 
-1. Uncomment the line that starts with jatos.studiesRootPath (remove # in front)
+1. Uncomment the line that starts with `jatos.studiesRootPath` (remove # in front)
 1. Exchange `~/jatos_studies` with the full path to your studies folder. Don't forget to keep the double quotes around your path.
 1. Save the configuration file
 1. Restart JATOS with `./loader.sh restart`

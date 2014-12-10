@@ -1,6 +1,6 @@
 ## Easy installation on your local computer
 
-**JATOS is available for Linux and MacOS X (MS Windows coming soon)**
+**JATOS runs on MacOS X, MS Windows and Linux**
 
 There are two possible ways to install JATOS: locally or on a server. 
 

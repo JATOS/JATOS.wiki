@@ -9,7 +9,7 @@ Every JATOS installation has the same default admin password 'admin'. It's neces
 JATOS doesn't need an HTTP server (like Nginx or Apache) - it's its own HTTP server - but can be used in combination with one (e.g. as a proxy or for encryption). Actually JATOS is built with the [Play Framework](https://www.playframework.com/) which in turn uses a Netty HTTP server.
 
 ## Address and port
-In `loader.sh` change the values of 'address' and 'port' accordingly. By default the address is 127.0.0.1 and the port is 9000.
+In `loader.sh` change the values of 'address' and 'port' accordingly. By default the address is 127.0.0.1 and the port 9000.
 
 ## Restart after restart
 Don't forget to automatically (re-)start JATOS after your server rebooted.

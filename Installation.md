@@ -18,7 +18,7 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 1. Unzip the downloaded file
 1. In the File Explorer move to the unzipped JATOS folder and double-click on `loader.bat`
 
-A command window opens and runs JATOS. To finish JATOS close this window again.
+A command window opens and runs JATOS. To finish JATOS close this window.
 
 ## Installation MacOS X and Linux
 1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)

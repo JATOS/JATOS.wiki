@@ -1,7 +1,7 @@
 Note: This page is only revelant if you're installing JATOS on a server. 
 It's not necessary if you just want to run JATOS locally! 
 
-If you install JATOS on a server you might want to use a MySQL database instead of the default H2 one, although this is not necessary.
+Although JATOS' default database H2 works perfectly fine in a server installation, for whatever reason, you might want to use a MySQL database instead of the default H2 one.
 
 The installation of a MySQL database is beyond the aim of this wiki and is explained in many sites on the internet (e.g. [here](http://dev.mysql.com/doc/refman/5.5/en/creating-database.html)).
 

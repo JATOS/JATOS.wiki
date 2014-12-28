@@ -3,6 +3,8 @@ jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' 
 The jatos.js library should be included in the head of your component's HTML file.
 `<script src="/assets/javascripts/jatos.js"></script>`
 
+All variables or calls to jatos.js start with `jatos.`, e.g. if you need the study's ID you can use `jatos.studyId` or if you want to submit some result data of your component back to your JATOS server you can call `jatos.submitResultData(resultData)`.
+
 ### IDs
 
 * `jatos.studyId`
@@ -12,6 +14,8 @@ The jatos.js library should be included in the head of your component's HTML fil
 * `jatos.componentResultId`
 
 ### Study's and component's data
+
+Access to your study's and component's data defined in their properties.
 
 * `jatos.studyData`
 * `jatos.studyJsonData`

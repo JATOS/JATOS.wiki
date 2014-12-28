@@ -26,9 +26,9 @@ All set! Now go to the browser of your choice and open [http://localhost:9000](h
 1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
 1. Unzip the downloaded file
 1. In your terminal window, cd into the unzipped JATOS folder
-1. Run the loader shell script with `./loader.sh start` (You might have to change permission of this file with `chmod u+x loader.sh` to make it executable)
+1. Run the loader shell script with the command `$ ./loader.sh start` (You might have to change permission of this file with the command `$ chmod u+x loader.sh` to make it executable)
 
-Your local JATOS installation will run in the background. If you want to stop it, just type `./loader.sh stop` in your terminal window.
+Your local JATOS installation will run in the background. If you want to stop it, just type `$ ./loader.sh stop` in your terminal window.
 
 All set! Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen. Login with username 'admin' and password 'admin'.
 

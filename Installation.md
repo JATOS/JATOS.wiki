@@ -20,6 +20,8 @@ JATOS is programmed in Java. So before you can use it you need an installation o
 
 A command window opens and runs JATOS. To finish JATOS close this window.
 
+1. All set! Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen. Login with username 'admin' and password 'admin'.
+
 ## Installation MacOS X and Linux
 1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
 1. Unzip the downloaded file
@@ -28,9 +30,8 @@ A command window opens and runs JATOS. To finish JATOS close this window.
 
 JATOS is running in the background now. If you want to stop it, just use `./loader.sh stop` command in your terminal.
 
-## Check it out
+1. All set! Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen. Login with username 'admin' and password 'admin'.
 
-Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen. Login with username 'admin' and password 'admin'.
 
 ## Where to go on from here
 

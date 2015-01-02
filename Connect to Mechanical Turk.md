@@ -23,5 +23,3 @@ The steps to create a project are part of the MTurk interface.
 1. Click on the 'Source' button again, and continue setting up your study in MTurk.  
 ![](images/Screen Shot 2014-09-26 at 17.06.17.png)
 
-
-![](images/Screenshot_from_2014-11-19.png)

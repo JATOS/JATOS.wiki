@@ -26,4 +26,5 @@ Maybe you want to play around and change things a little bit:
 ## Other example studies
 
 * [jsPsych Example Study](examples/jspsych_example.zip)
+
 We used the excellent JavaScripts written using the jsPsych library (available <a href="http://www.jspsych.org/">here</a>)  to build a JATOS study. This illustrates the compatibility between JATOS (who takes care of setting the server side) and other useful toolboxes like jsPsych (who helps with the client side).

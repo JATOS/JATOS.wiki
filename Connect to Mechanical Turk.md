@@ -14,14 +14,14 @@ The steps to create a project are part of the MTurk interface.
 1. Click on the 'Design layout' button in the bottom of the page. 
 
 1. Click on the 'Source' button. You'll see some text in an editable window, corresponding to an html file. Delete the entire text in this field. 
+![](images/Screen Shot 2014-09-26 at 17.31.00.png)
 
 1. In JATOS, go to Study view ---> More ---> MT Source code. This will display some text, again corresponding to an html file. 
 
 1. Copy paste this segment of text from JATOS to the MTurk source section. 
 
 1. Click on the 'Source' button again, and continue setting up your study in MTurk.  
-
-
 ![](images/Screen Shot 2014-09-26 at 17.06.17.png)
-![](images/Screen Shot 2014-09-26 at 17.31.00.png)
+
+
 ![](images/Screenshot_from_2014-11-19.png)

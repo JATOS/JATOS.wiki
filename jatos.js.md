@@ -22,6 +22,12 @@ Access to your study's and component's data defined in their properties.
 * `jatos.componentData`
 * `jatos.componentJsonData`
 
+### Study's session data
+
+The session data can be accessed and modified by every component of a study. So it's a convenient way to share data between different components. Remember that the session data will be deleted after the study is finished. 
+
+* `jatos.studySessionData`
+
 ### Functions
 
 **`jatos.onLoad(callback)`**

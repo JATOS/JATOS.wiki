@@ -13,6 +13,8 @@ All variables or calls to jatos.js start with `jatos.`, e.g. if you need the stu
 * `jatos.studyResultId`
 * `jatos.componentResultId`
 
+There's a convenient function that adds all these Ids to a given object. See function `jatos.addJatosIds` below.
+
 ### Study's and component's data
 
 Access to your study's and component's data defined in their properties.

@@ -17,7 +17,7 @@ There's a convenient function that adds all these IDs to a given object. See fun
 
 ### Study's and component's data
 
-Access to your study's and component's properties. The JSON input of your study or component are in separate variables called studyJsonInput and componentJsonInput.
+Access to your study's and component's properties. The JSON input of your study or component are in separate variables called `studyJsonInput` and `componentJsonInput`.
 
 * `jatos.studyProperties`
 * `jatos.studyJsonInput`

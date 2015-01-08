@@ -17,12 +17,12 @@ There's a convenient function that adds all these IDs to a given object. See fun
 
 ### Study's and component's data
 
-Access to your study's and component's data defined in their properties.
+Access to your study's and component's properties. The JSON input of your study or component are in separate variables called studyJsonInput and componentJsonInput.
 
-* `jatos.studyData`
-* `jatos.studyJsonData`
-* `jatos.componentData`
-* `jatos.componentJsonData`
+* `jatos.studyProperties`
+* `jatos.studyJsonInput`
+* `jatos.componentProperties`
+* `jatos.componentJsonInput`
 
 ### Study's session data
 
@@ -48,6 +48,14 @@ Posts resultData back to the JATOS server.
 * param {Object} resultData - String to be submitted
 * param {optional Function} success - Function to be called in case of successful submit
 * param {optional Function} error - Function to be called in case of error
+
+***
+
+**`jatos.setStudySessionData(sessionData, complete)`**
+
+Posts study session data back to the JATOS server. This function is called by all functions that start a new component, so it shouldn't be necessary to call it manually.
+ * param {Object} sessionData - Object to be submitted
+ * param {optional Function} complete - Function to be called after this function is finished
 
 ***
 

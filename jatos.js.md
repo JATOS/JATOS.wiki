@@ -53,7 +53,7 @@ Posts resultData back to the JATOS server.
 
 **`jatos.setStudySessionData(sessionData, complete)`**
 
-Posts study session data back to the JATOS server. This function is called by all functions that start a new component, so it shouldn't be necessary to call it manually.
+Posts study session data back to the JATOS server. This function is called automatically by all functions that start a new component, so it shouldn't be necessary to call it manually.
  * param {Object} sessionData - Object to be submitted
  * param {optional Function} complete - Function to be called after this function is finished
 

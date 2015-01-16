@@ -35,9 +35,9 @@ All set! Now go to the browser of your choice and open [http://localhost:9000](h
 
 ## Where to go on from here
 
+The easiest way to start with JATOS is to download one of the example studies and play around with them. 
 * [Download and import the basic example study to see how JATOS works](Basic-Example-Study)
-* [Configure the folder where you store all your studies files (like HTML, CSS, JavaScript, images)](Configure-the-studies-folder)
-* [Install JATOS on a server](JATOS-on-a-server)
+
 
 
 

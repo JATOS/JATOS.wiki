@@ -33,10 +33,9 @@ Your local JATOS installation will run in the background. If you want to stop it
 All set! Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen. Login with username 'admin' and password 'admin'.
 
 
-## Where to go on from here
+## How to go on from here
 
-The easiest way to start with JATOS is to download one of the example studies and play around with them. 
-* [Download and import the basic example study to see how JATOS works](Basic-Example-Study)
+The easiest way to start with JATOS is to [download and import one of the example studies and play around with them](Basic-Example-Study).
 
 
 

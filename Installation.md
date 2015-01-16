@@ -35,7 +35,7 @@ All set! Now go to the browser of your choice and open [http://localhost:9000](h
 
 ## How to go on from here
 
-The easiest way to start with JATOS is to [download and import one of the example studies and play around with it](Basic-Example-Study).
+The easiest way to start with JATOS is to [download and import one of the example studies and play around with it](Example-Studies).
 
 
 

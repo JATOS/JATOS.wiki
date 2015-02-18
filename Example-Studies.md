@@ -24,8 +24,8 @@ Maybe you want to play around and change things a little bit:
 * Each component has an 'Properties' button. The component's HTML file may read the data in the field 'JSON data'. This is a way to make changes in the details of the code (wording of instructions, stimuli, timing, number of trials, etc) without having to hard-code them into JavaScript. 
 * The actual HTML (including JavaScript) and CSS files will be in the path: `/path_to_JATOS/studies/example_study`
 
-## Other example studies
+## jsPsych Example Study
 
-We used the excellent JavaScripts written using the jsPsych library (available <a href="http://www.jspsych.org/">here</a>)  to build a JATOS study. This illustrates the compatibility between JATOS (who takes care of setting the server side) and other useful toolboxes like jsPsych (who helps with the client side). You can download the combined jsPsych-JATOS example study here:
-* [jsPsych Example Study](examples/jspsych_example.zip)
+We used the excellent jsPsych library ([www.jspsych.org](http://www.jspsych.org/) to build a JATOS study. This illustrates the compatibility between JATOS (who takes care of setting the server side) and other useful toolboxes like jsPsych (who helps with the client side).
+* [Download jsPsych Example Study](examples/jspsych_example.zip)
 

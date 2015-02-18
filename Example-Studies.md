@@ -1,6 +1,6 @@
 JATOS makes it easy to import and export studies. To get started, you can download and import our basic example study. 
 
-1. Download the [Basic example study](examples/example_study.zip). Don't unzip this file. 
+1. Download the [Basic example study](examples/basic_example_study.zip). Don't unzip this file. 
 
 1. Import the zip file into JATOS. To do this, go to JATOS in your browser and click on 'Import Study' in the header. Simply navigate to and select the .zip file you just downloaded.
 

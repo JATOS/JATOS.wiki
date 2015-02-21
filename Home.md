@@ -8,7 +8,8 @@ The JATOS (Just Another Tool for Online Studies) greatly simplifies the setup of
 * Make sure that each participant does your study only once.
 * Safely store your result data.
 * Connect to MTurk.
-* Export/Import of studies and single components
+* Export/Import of studies and single components.
+* It's open-source and free to use.
 
 **Screenshot of JATOS' GUI**
 

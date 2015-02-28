@@ -1,6 +1,6 @@
-[[Home]]
+**[[Home]]**
 
-[[Installation]]
+**[[Installation]]**
 
 [[Example Studies]]
 

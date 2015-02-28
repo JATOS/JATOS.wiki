@@ -2,18 +2,18 @@
 
 **[[Installation]]**
 
-[[Example Studies]]
+**[[Example Studies]]**
 
-[[Connect to Mechanical Turk]]
+**[[Connect to Mechanical Turk]]**
 
-[[Update JATOS]]
+**[[Update JATOS]]**
 
-[[jatos.js]]
+**[[jatos.js]]**
 
 ***
 
-[[JATOS on a server]]
+**[[JATOS on a server]]**
 
-[[Configure the assets root folder]]
+**[[Configure the assets root folder]]**
 
-[[Configure the connection to a MySQL Database]]
+**[[Configure the connection to a MySQL Database]]**

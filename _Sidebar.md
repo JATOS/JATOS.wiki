@@ -6,7 +6,7 @@
 
 [[Connect to Mechanical Turk]]
 
-[[Update-JATOS]]
+[[Update JATOS]]
 
 [[jatos.js]]
 

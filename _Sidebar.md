@@ -2,7 +2,7 @@
 
 [[Installation]]
 
-[[Example-Studies]]
+[[Example Studies]]
 
 [[Connect to Mechanical Turk]]
 

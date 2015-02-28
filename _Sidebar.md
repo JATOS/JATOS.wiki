@@ -14,4 +14,4 @@
 
 [[Configure the connection to a MySQL Database]]
 
-[[JATOS-on-a-server]]
+[[JATOS on a server]]

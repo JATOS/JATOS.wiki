@@ -6,5 +6,5 @@ But if you want to keep your data (e.g. studies and results) you have to move th
 
 1. The second solution involves the file system.
   * Stop all JATOS.
-  * Go to the JATOS folder of your old installation and copy the your study assets root folder (by default it's named `study_assets_root`) and the folder `database` to the new one.
+  * Go to the JATOS folder of your old installation and copy the your assets root folder (by default it's named `study_assets_root`) and the folder `database` to the new one.
   * Start the new JATOS.

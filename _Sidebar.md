@@ -10,8 +10,10 @@
 
 [[jatos.js]]
 
+***
+
+[[JATOS on a server]]
+
 [[Configure the assets root folder]]
 
 [[Configure the connection to a MySQL Database]]
-
-[[JATOS on a server]]

@@ -14,6 +14,6 @@ However, if you do want to keep your data (i.e. studies and results) you'll have
   * Stop all JATOS.
   * Go to the JATOS folder of your old installation and copy the your assets root folder (by default it's named `study_assets_root`) and the folder `database` to the new one.
   * Start the new JATOS.
-  * If you changed the `conf/production.conf` file in your old JATOS installation (for example to set a custom location for your `study_assets_root` folder, you'll have to do this again in the new JATOS version. We recommend re-editing the new versin of the file, rather than just overwriting the new with the old version, in case anything in the `production.conf` file has changed.   
+  * If you changed the `conf/production.conf` file in your old JATOS installation (for example to set a custom location for your `study_assets_root` folder) you'll have to do this again in the new JATOS version. We recommend re-editing the new version of the file, rather than just overwriting the new with the old version, in case anything in the `production.conf` file has changed.   
 
 

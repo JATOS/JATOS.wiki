@@ -6,7 +6,7 @@ There are multiple ways to update your local JATOS installation:
  
 If you don't care about the data stored in your JATOS, you can just install the new version and delete the old one.
 
-However, if you do want to keep your data (i.e. studies and results) you have to move them to the new JATOS. There are two ways to do this:
+However, if you do want to keep your data (i.e. studies and results) you'll have to move them to the new JATOS. There are two ways to do this:
 
 1. You could also just export all your studies and import them into the new JATOS. The disadvantage of this is that all your results will be lost. Although if you don't care for the results (which is often the case for local installations) this is easy and fine.
 

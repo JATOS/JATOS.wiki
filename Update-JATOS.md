@@ -1,6 +1,6 @@
 We'll periodically update JATOS with new features and bug fixes. We recommend you try to stay up to date with the latest release!
 
-Updating jatos is really simple. We'll describe here how to do the update on the <b>local</b> installation. Updating the serve installation is equivalent, but make sure that you know what you're doing. Especially if you have paired JATOS with a MySQL database. 
+Updating jatos is really simple. We'll describe here how to do the update on the <b>local</b> installation. Updating the server installation is equivalent, but make sure that you know what you're doing. Especially if you have paired JATOS with a MySQL database. 
 
 There are multiple ways to update your local JATOS installation:
  

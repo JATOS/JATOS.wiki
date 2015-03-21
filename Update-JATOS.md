@@ -4,9 +4,9 @@ Updating jatos is really simple. We'll describe here how to do the update on the
 
 There are multiple ways to update your local JATOS installation:
  
-1. If you don't care about the data stored in your JATOS, you can just install the new version and delete the old one.
+If you don't care about the data stored in your JATOS, you can just install the new version and delete the old one.
 
-But if you want to keep your data (e.g. studies and results) you have to move them to the new JATOS. There are two ways to do this:
+However, if you do want to keep your data (i.e. studies and results) you have to move them to the new JATOS. There are two ways to do this:
 
 1. You could also just export all your studies and import them into the new JATOS. The disadvantage of this is that all your results will be lost. Although if you don't care for the results (which is often the case for local installations) this is easy and fine.
 

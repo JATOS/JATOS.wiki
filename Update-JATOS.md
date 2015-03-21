@@ -8,7 +8,7 @@ If you don't care about the data stored in your JATOS, you can just install the 
 
 However, if you do want to keep your data (i.e. studies and results) you'll have to move them to the new JATOS. There are two ways to do this:
 
-1. You could also just export all your studies and import them into the new JATOS. The disadvantage of this is that all your results will be lost. Although if you don't care for the results (which is often the case for local installations) this is easy and fine.
+1. You could just export all your studies and import them into the new JATOS. The disadvantage of this is that all your results will be lost. Although if you don't care for the results (which is often the case for local installations) this is easy and fine.
 
 1. The second solution involves the file system.
   * Stop all JATOS.

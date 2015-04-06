@@ -10,11 +10,8 @@ JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and ru
 * Export/Import of studies and single components to facilitate exchange with other researchers.
 * It's open-source and free to use.
 * It's very easy to [Get started](https://github.com/JATOS/JATOS/wiki/Get-started)!
+* <b>JATOS won't write JavaScripts for you.</b> You will need some scripting skills to modify existing experiments, or run your own.  
 
-### JATOS does NOT:
-
-* JATOS won't write JavaScripts for you. You will need some scripting skills to modify existing experiments, or run your own.  
-
-**Screenshot of JATOS' GUI**
+**Once you installed JATOS, you will be able to manage your studies and results via our intuitive GUI**
 
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screenshot_from_2014-11-19.png)

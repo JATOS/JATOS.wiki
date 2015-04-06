@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[Get Started]]**
+
 **[[Installation]]**
 
 **[[Example Studies]]**

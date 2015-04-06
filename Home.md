@@ -2,7 +2,7 @@ The JATOS (Just Another Tool for Online Studies) greatly simplifies the setup of
 
 ### JATOS at a glance:
 
-* Run studies on your own server. This means that you keep complete control over the client side of your participants and your data.
+* Run studies on your own server. This means that you keep complete control over both what your participants see and who can access your data.
 * The demands of scientific studies often exceed the possibilities offered by the online survey software like MTurk, Qualtrics etc. alone. While JATOS cares for the server-side you can concentrate on writing your own, tailor-made studies, easily written in HTML/JavaScript/CSS.
 * Divide your studies into simple, reusable sub tasks (called components). You can jump freely between components, and even loop between them.
 * Make sure that each participant does your study only once.

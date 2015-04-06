@@ -11,7 +11,7 @@ However, if you do want to keep your data (i.e. studies and results) you'll have
 1. You could just export all your studies and import them into the new JATOS. The disadvantage of this is that all your results will be lost. Although if you don't care for the results (which is often the case for local installations) this is easy and fine.
 
 1. The second solution involves the file system.
-  * Stop all JATOS.
+  * Stop JATOS (on Unix systems, type `$ ./loader.sh stop` on the terminal. On Windows MS, close your command window)
   * Go to the JATOS folder of your old installation and copy the your assets root folder (by default it's named `study_assets_root`) and the folder `database` to the new one.
   * Start the new JATOS.
   * If you changed the `conf/production.conf` file in your old JATOS installation (for example to set a custom location for your `study_assets_root` folder) you'll have to do this again in the new JATOS version. We recommend re-editing the new version of the file, rather than just overwriting the new with the old version, in case anything in the `production.conf` file has changed.   

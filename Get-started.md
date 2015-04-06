@@ -1,4 +1,4 @@
-Getting started with JATOS' is very easy. YOu could start working on your own studies in no time!
+Getting started with JATOS' is very easy. You could start working on your own studies in no time!
 
 To get started in 3 steps, we recommend that you:
 

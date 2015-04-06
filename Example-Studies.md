@@ -15,12 +15,12 @@ In the sidebar click on 'Basic Example Study' to get into the study's page.
 
 To do a test run of the entire study, click on 'Show'.
 
-If you finished running through one or all components of the study, you can check the results. To see whole-study results, click on the 'Results' button in the top of the page. To see results from individual components, click on the 'Results' buttons in each component's row.
+If you finished running through one or all components of the study, you can check the results. To see whole-study results, click on the 'Results' button on the top of the page. To see results from individual components, click on the 'Results' buttons on each component's row.
 
 ## Play around
 
 Maybe you want to play around and change things a little bit:
-* Each component has two little arrows on the left. You can use them to change the relative position of the component within the study. 
+* You can click on any component's row and drag it to a new position within the study. 
 * Each component has an 'Properties' button. The component's HTML file may read the data in the field 'JSON data'. This is a way to make changes in the details of the code (wording of instructions, stimuli, timing, number of trials, etc) without having to hard-code them into JavaScript. 
 * The actual HTML (including JavaScript) and CSS files will be in the path: `/path_to_JATOS/study_assets_root/basic_example_study`
 

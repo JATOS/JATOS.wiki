@@ -12,6 +12,8 @@
 
 **[[jatos.js]]**
 
+**[[Contact us]]**
+
 ***
 
 **[[JATOS on a server]]**

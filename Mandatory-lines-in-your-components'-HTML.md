@@ -19,15 +19,14 @@ Here are the absolute basics that any component HTML file MUST have in order to 
     </script>   
     ```
 
-* The code above is valid, but your component will do nothing after being loaded, which is probably not what you want. Typically, you would define the function that would get your JavaScript going after component load. Something like this, for example:
+The code above is valid, but your component will do nothing after being loaded, which is probably not what you want. Typically, you would define the function that would get your JavaScript going after component load. Something like this, for example, will show an alert box:
 
     ```
     <script>
      jatos.onLoad(function() {
-      startComponent();
+      alert("I am an alert box!");
      });
     </script> 
     ```
 
-Where `startComponent()` is a function that you defined somewhere in your JavaScript and displays the stimuli that you want to show. 
 

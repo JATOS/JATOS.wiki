@@ -9,7 +9,7 @@ JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and ru
 * Connect to MTurk.
 * Export/Import of studies and single components to facilitate exchange with other researchers.
 * It's open-source and free to use.
-* It's very easy to ![Get started!](https://github.com/JATOS/JATOS/wiki/Get-started)!
+* It's very easy to [Get started](https://github.com/JATOS/JATOS/wiki/Get-started)!
 
 **Screenshot of JATOS' GUI**
 

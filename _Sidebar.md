@@ -12,7 +12,7 @@
 
 **[[jatos.js]]**
 
-**[[Mandatory lines in your HTMLs]]**
+**[[Mandatory lines in your components' HTML]]**
 
 **[[Contact us]]**
 

@@ -1,12 +1,18 @@
-jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' public API](Public-API). Ideally you don't have to use the public API at all.
+jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' public API](Public-API). Ideally you won't have to use the public API at all.
 
-The jatos.js library should be included in the head of your component's HTML file.
+You should include the jatos.js library in the head of each of your component's HTML file, by adding the following line:
 `<script src="/assets/javascripts/jatos.js"></script>`
 
-All variables or calls to jatos.js start with `jatos.`, e.g. if you need the study's ID you can use `jatos.studyId`, or if you want to submit some result data of your component back to your JATOS server you can call `jatos.submitResultData(resultData)`, where resultData is an JavaScript data object.
+All variables or calls to jatos.js start with `jatos.`. For example, if you want to get the study's ID you can use `jatos.studyId`. If you want to submit some result data of your component back to your JATOS server you can call `jatos.submitResultData(resultData)`, where resultData is a JavaScript data object.
+
+Below we list and describe some of the variables and functions included in the jatos.js library:
+
+## Variables
 
 ### IDs
 
+You can call any of these variables below at any point in your HTML file. JATOS automatically sets these variables with the corresponding values if you included the `jatos.onLoad()`callback function at the beginning of your JavaScript.
+  
 * `jatos.studyId`
 * `jatos.componentId`
 * `jatos.workerId`
@@ -26,11 +32,11 @@ Access to your study's and component's properties. The JSON input of your study 
 
 ### Study's session data
 
-The session data can be accessed and modified by every component of a study. So it's a convenient way to share data between different components. Remember that the session data will be deleted after the study is finished. 
+The session data can be accessed and modified by every component of a study. It's a very convenient way to share data between different components. However, remember that the session data will be deleted after the study is finished!. 
 
 * `jatos.studySessionData`
 
-### Functions
+## Functions
 
 **`jatos.onLoad(callback)`**
 

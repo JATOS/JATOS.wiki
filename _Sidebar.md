@@ -12,6 +12,8 @@
 
 **[[jatos.js]]**
 
+**[[Mandatory lines in your HTMLs]]**
+
 **[[Contact us]]**
 
 ***

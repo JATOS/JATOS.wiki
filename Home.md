@@ -1,4 +1,4 @@
-The JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and running of online studies. It’s a GUI-based, easy-to-use web application that manages and delivers your studies and provides easy access to the results. It also is able to use [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) as a marketplace to recruit participants.
+JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and running of online studies. It’s a GUI-based, easy-to-use web application that manages and delivers your studies and provides easy access to the results. It also is able to use [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) as a marketplace to recruit participants.
 
 ### JATOS at a glance:
 

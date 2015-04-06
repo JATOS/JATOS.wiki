@@ -1,7 +1,9 @@
 jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' public API](Public-API). Ideally you won't have to use the public API at all.
 
-You should include the jatos.js library in the head of each of your component's HTML file, by adding the following line:
+
+Two [bits of code](https://github.com/JATOS/JATOS/wiki/Mandatory-lines-in-your-HTMLs) are mandatory in all your components' HTML files. One of them is the following line:
 `<script src="/assets/javascripts/jatos.js"></script>`
+which includes the jatos.js library into your HTML file. 
 
 All variables or calls to jatos.js start with `jatos.`. For example, if you want to get the study's ID you can use `jatos.studyId`. If you want to submit some result data of your component back to your JATOS server you can call `jatos.submitResultData(resultData)`, where resultData is a JavaScript data object.
 

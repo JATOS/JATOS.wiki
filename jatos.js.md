@@ -1,7 +1,7 @@
 jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' public API](Public-API). Ideally you won't have to use the public API at all.
 
 
-Two [bits of code](https://github.com/JATOS/JATOS/wiki/Mandatory-lines-in-your-HTMLs) are mandatory in all your components' HTML files. One of them is the following line:
+Two [bits of code](https://github.com/JATOS/JATOS/wiki/Mandatory-lines-in-your-components%27-HTML) are mandatory in all your components' HTML files. One of them is the following line in the head section:
 `<script src="/assets/javascripts/jatos.js"></script>`
 which includes the jatos.js library into your HTML file. 
 

@@ -4,4 +4,5 @@ Here are the absolute basics that any component HTML file MUST have in order to 
 
 * A link to the jatos.js library in the head section:
 
-`<html>\n<head>\n<script src="/assets/javascripts/jatos.js"></script>\n</head>`   
+`<html>
+<head>\n<script src="/assets/javascripts/jatos.js"></script>\n</head>`   

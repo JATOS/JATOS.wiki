@@ -6,9 +6,9 @@ Here are the absolute basics that any component HTML file MUST have in order to 
 
     ```
     <html>
-    <head>
-    <script src="/assets/javascripts/jatos.js"></script>
-    </head>
+     <head>
+      <script src="/assets/javascripts/jatos.js"></script>
+     </head>
     </html>   
     ```
 * A callback function that will execute after a component has finished loading

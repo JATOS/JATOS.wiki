@@ -11,7 +11,7 @@ JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and ru
 * It's open-source and free to use.
 * It's very easy to [Get started](https://github.com/JATOS/JATOS/wiki/Get-started)!
 
-## JATOS does NOT:
+### JATOS does NOT:
 
 * JATOS won't write JavaScripts for you. You will need some scripting skills to modify existing experiments, or run your own.  
 

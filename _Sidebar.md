@@ -8,6 +8,8 @@
 
 **[[Connect to Mechanical Turk]]**
 
+**[[Data Privacy]]**
+
 **[[Update JATOS]]**
 
 **[[jatos.js]]**

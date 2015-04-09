@@ -1,5 +1,4 @@
-jatos.js is a small JavaScript library that conveniently wraps calls to [JATOS' public API](Public-API). Ideally you won't have to use the public API at all.
-
+jatos.js is a small JavaScript library that helps you communicating with your JATOS server (in more technical terms: it conveniently wraps calls to JATOS' public API).
 
 Two [bits of code](https://github.com/JATOS/JATOS/wiki/Mandatory-lines-in-your-components%27-HTML) are mandatory in all your components' HTML files. One of them is the following line in the head section:
 `<script src="/assets/javascripts/jatos.js"></script>`

@@ -2,15 +2,15 @@ JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and ru
 
 ### JATOS at a glance:
 
-* Run studies on your own server. This means that you keep complete control over who can access your result data.
-* Run your own, tailor-made studies, easily written in HTML/JavaScript/CSS. This way, your studies won't be limited by the possibilities offered by online survey software like MTurk, Qualtrics etc. alone. 
-* Divide your studies into simple, reusable sub tasks (called components). You can jump freely between components, and even loop between them.
+* Run studies on your **own server**. This means that you keep complete control over who can access your result data.
+* Run your own, tailor-made studies, easily written in **HTML / JavaScript / CSS**. This way, your studies won't be limited by the possibilities offered by online survey software like MTurk, Qualtrics etc. alone. 
+* Divide your studies into simple, reusable sub tasks (called **components**). You can jump freely between components, and even loop between them.
 * Make sure that each participant does your study only once.
 * Connect to MTurk.
-* Export/Import of studies and single components to facilitate exchange with other researchers.
-* It's open-source and free to use.
+* **Export/Import** of studies and single components to facilitate exchange with other researchers.
+* It's open-source and **free** to use.
 * It's very easy to [Get started](https://github.com/JATOS/JATOS/wiki/Get-started)!
-* <b>JATOS won't write JavaScripts for you.</b> You will need some scripting skills to modify existing experiments, or run your own.  
+* **JATOS won't write JavaScripts for you.** You will need some scripting skills to modify existing experiments, or run your own.  
 
 **Once you installed JATOS, you will be able to manage your studies and results via our intuitive GUI**
 

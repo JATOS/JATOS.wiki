@@ -12,6 +12,6 @@ JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and ru
 * It's very easy to [Get started](https://github.com/JATOS/JATOS/wiki/Get-started)!
 * **JATOS won't write JavaScripts for you.** You will need some scripting skills to modify existing experiments, or run your own.  
 
-**Once you installed JATOS, you will be able to manage your studies and results via our intuitive GUI**
+**Once you installed JATOS, you will be able to manage your studies and results via JATOS' intuitive GUI**
 
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screenshot_from_2014-11-19.png)

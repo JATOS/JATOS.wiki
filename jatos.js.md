@@ -22,7 +22,7 @@ You can call any of these variables below at any point in your HTML file. JATOS 
 
 There's a convenient function that adds all these IDs to a given object. See function `jatos.addJatosIds(obj)` below.
 
-### Study's and component's data
+### Study's and component's properties
 
 Access to your study's and component's properties. The JSON input of your study or component are in separate variables called `studyJsonInput` and `componentJsonInput`.
 

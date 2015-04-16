@@ -4,5 +4,5 @@ If you have a question about JATOS, write us (and the user community) an email t
 
 If you would like to report a bug or suggest a new feature that could improve JATOS, you could write a [GitHub issue](https://github.com/JATOS/JATOS/issues).
 
-
+Or, if you prefer email, write to either jane.jatos@gmail.com or jonny.jatos@gmail.com.
 

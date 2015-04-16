@@ -1,8 +1,14 @@
-JATOS is under active development, so please do get in touch to ask questions, suggest enhancements and report bugs. 
+JATOS is under active development, so please do get in touch to ask questions, suggest enhancements and report bugs. We really appreciate any contributions.
+
+### Google Group
 
 If you have a question about JATOS, write us (and the user community) an email through our [Google Group](https://groups.google.com/forum/#!forum/jatos).
 
+### GitHub issues
+
 If you would like to report a bug or suggest a new feature that could improve JATOS, you could write a [GitHub issue](https://github.com/JATOS/JATOS/issues).
+
+### Email
 
 Or, if you prefer email, write to either jane.jatos@gmail.com or jonny.jatos@gmail.com.
 

@@ -1,2 +1,5 @@
-JATOS is open-source and released under the [Apache 2 Licence](http://www.apache.org/licenses/LICENSE-2.0.html). JATOS uses (amongst others) the [Play Framework](https://www.playframework.com/), [jQuery](http://jquery.com/), [DataTables](http://www.datatables.net/), and [Bootstrap](http://getbootstrap.com/).
-Get in touch through our [Google Group](https://groups.google.com/forum/#!forum/jatos).
+JATOS is open-source and released under the [Apache 2 Licence](http://www.apache.org/licenses/LICENSE-2.0.html).
+
+***
+
+[Contact us](https://github.com/JATOS/JATOS/wiki/Contact-us)

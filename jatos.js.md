@@ -12,7 +12,7 @@ Below we list and describe some of the variables and functions included in the j
 
 ### IDs
 
-You can call any of these variables below at any point in your HTML file. JATOS automatically sets these variables with the corresponding values if you included the `jatos.onLoad()`callback function at the beginning of your JavaScript.
+You can call any of these variables below at any point in your HTML file after `jatos.onload()` is done. JATOS automatically sets these variables with the corresponding values if you included the `jatos.onLoad()` callback function at the beginning of your JavaScript.
   
 * `jatos.studyId`
 * `jatos.componentId`

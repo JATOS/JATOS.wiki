@@ -11,7 +11,7 @@ JATOS doesn't need an HTTP server (like Nginx or Apache) - it's its own HTTP ser
 ## Address and port
 In `loader.sh` change the values of 'address' and 'port' accordingly. By default the address is 127.0.0.1 and the port 9000.
 
-## Restart after restart
+## Restart JATOS after server restart
 Don't forget to automatically (re-)start JATOS after your server rebooted.
 
 ## Encryption and HTTPS

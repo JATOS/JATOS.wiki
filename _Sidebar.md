@@ -16,6 +16,8 @@
 
 **[[Mandatory lines in your components' HTML]]**
 
+**[[Tips-&-Tricks]]**
+
 **[[Contact us]]**
 
 ***

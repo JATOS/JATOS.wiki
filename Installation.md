@@ -10,7 +10,7 @@ Furthermore, if you want to publish your study on Mechanical Turk (or make it ac
 
 **Prerequisites: installed Java >= 1.7**
 
-JATOS is programmed in Java. So before you can use it you need an installation of [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html). A Java JRE installation is enough, although a JDK one works fine as well. You can check your local Java installation with `java -version` in your terminal (MacOS X / Linux) or command window (MS Windows).
+JATOS is programmed in Java. So before you can use it you need to install [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) in your computer (although chances are, you already have it installed). A Java JRE installation is enough, although a JDK one works fine as well. You can check your local Java installation with `java -version` in your terminal (MacOS X / Linux) or command window (MS Windows).
 
 ## Installation MS Windows 
 

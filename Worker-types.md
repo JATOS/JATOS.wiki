@@ -11,19 +11,19 @@ Jatos workers can run any study as many times as they want.
 MTurk workers access a study through Amazon's Mechanical Turk. They each have an associated JATOS ID, which is in turn associated with an MTurk Worker ID. The MTurk Worker ID is always the same for the same person, so if the same worker does two of your studies, the results in the two studies will be associated with the same MTurk ID, and therefore with the same JATOS worker ID. This means that you could in principle put together data from different studies, without your workers being aware of this. For this reason, we recommend that you delete your data from your database as soon as you finish a study. This way, if the same MTurk worker takes part in a different study, they will get a new JATOS worker ID, and you will not be able to automatically link their data between different studies. See our [[Data privacy]] page for more details on this. 
 MTurk workers can access a study only once. 
 
-### Personal with Multiple Access
-These are external workers that access a study by following a 'Personal Multiple Run' link (you can create this link by clicking on the 'External Runs' button on the Study toolbar).
+### Personal with Multiple Access workers
+These are external workers that access a study by following a 'Personal Multiple run' link (you can create this link by clicking on the 'External Runs' button on the Study toolbar).
 You would typically use these links to distribute amongst your pilot workers. Each link is personalized, i.e., you provide an ID (some pseudonym or ID) when creating it. This ID will be associed with the JATOS Worker ID and this worker's results.
 Personal Multiple workers can run a study as many times as they want. 
 
-### Personal with Single Access
-These are external workers that access a study by following a 'Personal Single Run' link (you can create this link by clicking on the 'External Runs' button on the Study toolbar).
+### Personal with Single Access workers
+These are external workers that access a study by following a 'Personal Single run' link (you can create this link by clicking on the 'External Runs' button on the Study toolbar).
 You would typically use these links to distribute amongst workers that you contact individually. Each link is personalized, i.e., you provide an ID (some pseudonym or ID) when creating it. This ID will be associed with the JATOS Worker ID and this worker's results. 
 Personalized links with single access are useful in small studies, where it's feasible to contact each worker individually, and (e.g.) you want to be able to pair up multiple results (either from the same or different studies) in a longitudinal design.
 Personal Single workers can run a study only once.    
 
-### General with Multiple Access
-These are external workers that access a study by following a 'General Single Run' link (you can create this link by clicking on the 'External Runs' button on the Study toolbar).
+### General with Multiple Access workers
+These are external workers that access a study by following a 'General Single run' link (you can create this link by clicking on the 'External Runs' button on the Study toolbar).
 You would typically use these links to distribute in a mailing list or posting it in a public website. It is essentially useful for cases where you want to collect data from a large numbers of workers. Each new worker accessing the study will be assigned a new JATOS Worker ID. 
 Keep in mind, however, that JATOS checks the browser's cookies to decides whether a worker has already accessed a study. If a worker uses a different computer, a new browser, or simply deletes their browser's cookies, then JATOS will assume that it's a new worker.  
 General Multiple workers can run a study only once. 

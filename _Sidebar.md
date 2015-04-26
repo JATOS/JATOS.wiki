@@ -16,9 +16,11 @@
 
 **[[Mandatory lines in your components' HTML]]**
 
+**[[Worker types]]**
+
 **[[Tips-&-Tricks]]**
 
-**[[Worker types]]**
+**[[Troubleshooting]]**
 
 **[[Contact us]]**
 

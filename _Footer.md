@@ -1,1 +1,3 @@
-JATOS is open-source and released under the [Apache 2 Licence](http://www.apache.org/licenses/LICENSE-2.0.html). [[Contact us]] if you have any questions. 
+JATOS is open-source and released under the [Apache 2 Licence](http://www.apache.org/licenses/LICENSE-2.0.html). 
+
+[[Contact us]] if you have any questions. 

@@ -1,10 +1,14 @@
 Following Amazon Mechanical Turk’s terminology, a worker in JATOS is a person who runs some or all of the components of a study. This includes not only study participants (external workers) but also the researchers setting up the study, if they run the study (or any of its components) internally from within JATOS. Different worker types access a study in different ways. For example, some workers can access the same study multiple times, whereas others can do it only once. 
 
+_Here's where you would generate the links to each worker (described below):_
 <img style="border:3px solid black;" src="https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-24 at 13.07.33.png" width="550">
+
+
 
 For convenience and security reasons, you can define for each study (in its Properties) which worker types are allowed to run the study. Make sure that you have enabled the appropriate worker types before sending out links to your study, or posting it in MTurk! 
 By default, new studies allow Jatos workers, Personal workers with multiple runs (Personal Multiple) and General workers with single runs (General Single). 
 
+_In the very bottom of this image you'll see the tickboxes where you can set the worker types allowed for your study:_
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.22.47.png)
 
 ### Jatos workers
@@ -20,9 +24,13 @@ These are external workers that access a study by following a 'Personal Multiple
 You would typically use these links to distribute amongst your pilot workers. Each link is personalized, i.e., you provide an ID (some pseudonym or ID) when creating it. This ID will be associed with the JATOS Worker ID and this worker's results.  
 Personal Multiple workers can run a study as many times as they want. 
 
+
+_Here's how creating a personalized link looks like:_
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.24.17.png)
 
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.24.28.png)
+
+
 
 
 ### Personal with Single Access workers

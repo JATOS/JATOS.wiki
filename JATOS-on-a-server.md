@@ -1,6 +1,6 @@
 To run studies online, e.g. with the Mechanical Turk, JATOS has to be installed on a server. For this JATOS has to be configured in a slightly different way than if it runs locally. This text aims at admins who setup this server.
 
-The actual JATOS installation on a server isn't that different from a local one. Mostly you have to configure JATOS in which IP address and port it should use and maybe change the database. But there are other topics you have to consider that come with a server, topics like automatic, regular backups of your data, automatic restart of JATOS after a reboot, encryption, additional HTTP server etc. This text's purpose is not to teach you how to set up a server, it just covers those topics where JATOS is somehow involved.
+The actual JATOS installation on a server isn't that different from a local one. Mostly you have to configure JATOS for which IP address and port it should use and maybe change the database. But there are other topics you have to consider that come with a server, topics like automatic, regular backups of your data, automatic restart of JATOS after a reboot, encryption, additional HTTP server etc. This text's purpose is not to teach you how to set up a server, it just covers those topics where JATOS is somehow involved.
 
 ### Java
 It's probably best unless not necessary to install JATOS without a bundled Java JRE. This way it's easier to upgrade to a newer version of Java.

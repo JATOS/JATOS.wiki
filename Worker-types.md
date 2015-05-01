@@ -1,7 +1,11 @@
 Following Amazon Mechanical Turk’s terminology, a worker in JATOS is a person who runs some or all of the components of a study. This includes not only study participants (external workers) but also the researchers setting up the study, if they run the study (or any of its components) internally from within JATOS. Different worker types access a study in different ways. For example, some workers can access the same study multiple times, whereas others can do it only once. 
 
+![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-24 at 13.07.33.png)
+
 For convenience and security reasons, you can define for each study (in its Properties) which worker types are allowed to run the study. Make sure that you have enabled the appropriate worker types before sending out links to your study, or posting it in MTurk! 
 By default, new studies allow Jatos workers, Personal workers with multiple runs (Personal Multiple) and General workers with single runs (General Single). 
+
+![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.22.47.png)
 
 ### Jatos workers
 If you run a study (or any of its components individually) by clicking on the 'Run' buttons from within JATOS, you will be assigned a Jatos worker ID. Jatos workers are typically researchers that are setting up trying out their studies. Each JATOS user (i.e., anybody with a JATOS login) will be assigned their own Jatos worker ID, and all  their results will be associated with the same ID.  
@@ -15,6 +19,11 @@ MTurk workers can access a study only once.
 These are external workers that access a study by following a 'Personal Multiple run' link (you can create this link by clicking on the 'External Runs' button on the Study toolbar).
 You would typically use these links to distribute amongst your pilot workers. Each link is personalized, i.e., you provide an ID (some pseudonym or ID) when creating it. This ID will be associed with the JATOS Worker ID and this worker's results.  
 Personal Multiple workers can run a study as many times as they want. 
+
+![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.24.17.png)
+
+![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.24.28.png)
+
 
 ### Personal with Single Access workers
 These are external workers that access a study by following a 'Personal Single run' link (you can create this link by clicking on the 'External Runs' button on the Study toolbar).

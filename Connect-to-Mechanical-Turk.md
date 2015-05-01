@@ -16,7 +16,10 @@ The steps to create a project are part of the MTurk interface.
 1. Click on the 'Source' button. You'll see some text in an editable window, corresponding to an html file. Delete the entire text in this field. 
 ![MTurk Schreenshot](images/Screen Shot 2014-09-26 at 17.31.00.png)
 
-1. In JATOS, go to Study view ---> More ---> MT Source code. This will display some text, again corresponding to an html file. 
+1. In JATOS, go to the Study Toolbar ---> More ---> MT Source code.
+<img src="https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.24.44.png" width="400">
+
+1. You'll see a box with a page of HTML code, shown here below:
 ![JATOS GUI screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.25.31.png)
 
 1. Copy paste this segment of text from JATOS to the MTurk source section. 

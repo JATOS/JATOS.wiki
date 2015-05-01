@@ -3,7 +3,7 @@ To run studies online, e.g. with the Mechanical Turk, JATOS has to be installed 
 You might want to [configure your MySQL connection](Configure-the-connection-to-a-MySQL-Database) before going on.
 
 ## Change admin's password
-Every JATOS installation has the same default admin password 'admin'. It's necessary to change it before the server goes live.
+Every JATOS installation has the same default admin password 'admin'. You must change it before the server goes live.
 
 ## HTTP server
 JATOS doesn't need an HTTP server (like Nginx or Apache) - it's its own HTTP server - but can be used in combination with one (e.g. as a proxy or for encryption). Actually JATOS is built with the [Play Framework](https://www.playframework.com/) which in turn uses a Netty HTTP server.

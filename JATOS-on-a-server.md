@@ -13,7 +13,7 @@ You should set up a regular backup of your data from JATOS. These are 1. the dat
 
 1. If you use the default H2 database you can just backup the folder `my-jatos-path/database`. In case you want to restore an older version from the backup just exchange the current version of the folder with the backup version. If you use a MySQL database you might want to look into the `mysqldump` shell command, e.g. with `mysqldump -u myusername -p mydbname > mysql_bkp.out` one can backup the whole data into a single file. Afterwards the database can be restored with `mysql -u myusername -p mydbname < mysql_bkp.out`.
 
-1. You can just make a backup of your study asset folder and copy it back in case you want to switch to the backup version.
+1. You can just make a backup of your study asset folder. If you want to return to a prior version exchange the current folder with the backup version.
 
 ### Change admin's password
 Every JATOS installation has the same default admin password 'admin'. You must change it before the server goes live.

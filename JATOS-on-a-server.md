@@ -5,7 +5,7 @@ The actual JATOS installation on a server isn't that different from a local one.
 ### Java
 It's probably best unless not necessary to install JATOS without a bundled Java JRE. This way it's easier to upgrade to a newer version of Java.
 
-## Database
+### Database
 If you intend to use MySQL instead of the default H2 database, you might want to [configure your MySQL connection](Configure-the-connection-to-a-MySQL-Database) before going on.
 
 ### Change admin's password

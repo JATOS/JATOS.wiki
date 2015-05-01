@@ -28,4 +28,4 @@ In `loader.sh` (on a Linux server) change the values of 'address' and 'port' acc
 Don't forget to set up your server to automatically (re-)start JATOS after it rebooted.
 
 ### Encryption and HTTPS
-Since JATOS is build with the Play Framework you can easily setup encryption following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.2.x/ConfiguringHttps). Another way is to use another HTTP server in front of JATOS which manages the encryption.
+Since JATOS is build with the Play Framework you can easily setup encryption following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.2.x/ConfiguringHttps). Another way is to use an additional HTTP server in front of JATOS that manages the encryption.

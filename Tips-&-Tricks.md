@@ -13,3 +13,10 @@ To run the study with the ID 4 on a local JATOS use `http://localhost:9000/publi
 To imitate a run from **MTurk's Sandbox**, use any arbitrary values in the query strings `workerId` and `assignmentId`. (In this example, `workerId = 12345` and `assignmentId = abcdef`). Also, set `turkSubmitTo` to the value 'sandbox'. 
 
 `http://localhost:9000/publix/4/start?workerId=123456&assignmentId=abcdef&turkSubmitTo=sandbox`
+
+
+### Lock your studies before running them
+
+Each Study bar has a button that toggles between the  'Unlocked' and 'Locked' states. Locking a study prevents changes to its (or any of its components') properties, change the order of components, etc. 
+
+![GUI screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.25.55.png)

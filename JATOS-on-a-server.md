@@ -9,11 +9,11 @@ We've produced multiple versions of JATOS. The simplest version is JATOS alone, 
 If you intend to use MySQL instead of the default H2 database, you might want to [configure your MySQL connection](Configure-the-connection-to-a-MySQL-Database) before going on.
 
 ### Backup
-You should set up a regular backup of your data from JATOS. These include (1.) the data stored in the database and (2.) your studies assets folder.
+You should set up a regular backup of your data from JATOS. These include (1.) the data stored in the database and (2.) your study assets folder.
 
 1. If you use the default H2 database you can just backup the folder `my-jatos-path/database`. In case you want to restore an older version from the backup just replace the current version of the folder with the backed-up version. If you use a MySQL database you might want to look into the `mysqldump` shell command. E.g., with `mysqldump -u myusername -p mydbname > mysql_bkp.out` you can backup the whole data into a single file. Restore the database with `mysql -u myusername -p mydbname < mysql_bkp.out`.
 
-1. You can just make a backup of your study assets folder. If you want to return to a prior version replace the current folder with the backup version.
+1. You can just make a backup of your study assets folder. If you want to return to a prior version replace the current folder with the backed-up version.
 
 ### Change admin's password
 Every JATOS installation has the same default admin password 'admin'. You must change it before the server goes live.

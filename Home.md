@@ -14,4 +14,4 @@ JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and ru
 
 **Once you installed JATOS, you will be able to manage your studies and results via JATOS' intuitive GUI**
 
-![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screenshot_from_2014-11-19.png)
+![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.16.09.png)

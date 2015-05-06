@@ -1,3 +1,11 @@
+### JATOS failed to update the GUI automatically?
+
+Try reloading the browser. 
+
+### JATOS fails to start in Windows?
+
+Try closing any open command prompt windows. Then look into your JATOS folder, and check if there's a file called 'RUNNING_PID'. Delete this file and try to start JATOS again. 
+
 ### Read log file in the browser
 
 In a perfect world, JATOS always works smoothly and, when it doesn't, it describes the error in an error message. Unfortunately we aren't in a perfect world: every now and then something will go wrong and you might not get any clear error messages, or no message at all. In these (rare) cases, you can look into JATOS' log file to try to find what the problem might be.  

@@ -1,5 +1,7 @@
 JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and running of online studies. It’s a GUI-based, easy-to-use web application that manages and delivers your studies and provides easy access to the results. It also is able to use [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) as a marketplace to recruit participants.
 
+![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.16.09.png)
+
 ### JATOS at a glance:
 
 * Run studies on your **own server**. This means that you keep complete control over who can access your result data.
@@ -12,6 +14,4 @@ JATOS (Just Another Tool for Online Studies) greatly simplifies the setup and ru
 * It's very easy to [Get started](https://github.com/JATOS/JATOS/wiki/Get-started)!
 * **JATOS won't write JavaScripts for you.** You will need some scripting skills to modify existing experiments, or run your own.  
 
-**Once you installed JATOS, you will be able to manage your studies and results via JATOS' intuitive GUI**
 
-![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.16.09.png)

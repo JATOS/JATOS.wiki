@@ -31,3 +31,5 @@
 **[[Configure the assets root folder]]**
 
 **[[Configure the connection to a MySQL Database]]**
+
+**[[Run JATOS on a cloud service]]**

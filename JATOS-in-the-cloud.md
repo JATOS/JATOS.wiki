@@ -12,7 +12,7 @@ A short notice about the **cost**. Of course no PaaS is for free. In particular 
 
 So you still want to go on? Then follow the list:
 
-1. Get an account on [Heroku account](https://signup.heroku.com/www-header) (they need a credit card)
+1. Get an [Heroku account](https://signup.heroku.com/www-header) (they need a credit card)
 
 1. Press the button
 

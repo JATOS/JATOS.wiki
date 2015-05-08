@@ -6,11 +6,13 @@ There are three possible ways to install JATOS: locally,  on a server, or in the
 
 A local installation is straightforward, can be done on any computer and requires no internet connection to run. This should be good enough to get you started and try out JATOS.   
 
-Furthermore, if you want to publish your study on Mechanical Turk (or make it accessible through the internet in any other way) you should install [JATOS on a server](JATOS-on-a-server) or [in the cloud](JATOS-in-the-cloud).
+However, if you want to publish your study on Mechanical Turk (or make it accessible through the internet in any other way) you should install [JATOS on a server](JATOS-on-a-server) or [in the cloud](JATOS-in-the-cloud).
 
 **For convenience JATOS is available in a variant bundled with Java.**
 
-JATOS is programmed in Java. So to run it you need a working Java installation (to be precise a Java Runtime Environment or JRE) in your computer. Chances are, you already have Java installed. You can check your local Java installation with `java -version` in your terminal (MacOS X / Linux) or command window (MS Windows). If you don't have one you can [install Java by yourself](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - or just install JATOS conveniently bundled with Java.
+To run JATOS, you need Java installed and running on your computer (to be precise, you need a Java Runtime Environment, aka JRE). Chances are, you already have Java installed. To check whether Java is installed on your system, type `java -version` in your terminal (MacOS X / Linux) or command window (MS Windows). 
+If you don't have Java installed, you can either [download and install it directly](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or download and install JATOS bundled with Java, according to your operating system. 
+
 
 ## Installation MS Windows 
 
@@ -18,7 +20,7 @@ JATOS is programmed in Java. So to run it you need a working Java installation (
  * Without Java: *jatos-x.x.x-beta.zip*
  * Bundled with Java: *jatos-x.x.x-beta_win.zip*
 1. Unzip the downloaded file
-1. In the File Explorer move to the unzipped JATOS folder and double-click on `loader.bat`. A command window will open and run your local JATOS installation. Simply close this window if you want to stop JATOS.
+1. In the File Explorer move to the unzipped JATOS folder and double-click on `loader.bat`. (Or `loader` alone, if your filename extensions are hidden). A command window will open and run your local JATOS installation. Simply close this window if you want to stop JATOS.
 1. All set! Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen (wait a moment and reload the page if you don't). Login with username 'admin' and password 'admin'.
 
 ## Installation MacOS X and Linux

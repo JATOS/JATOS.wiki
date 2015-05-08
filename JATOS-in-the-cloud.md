@@ -18,7 +18,7 @@ So you still want to go on? Then follow the list:
 
     [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/tree/master)
 
-    (The button tells Heroku to deploy the latest JATOS release on GitHub to your Heroku account.)
+    (The button tells Heroku to deploy the latest JATOS release on GitHub to your Heroku account. Follow Heroku's instructions.)
 
 1. Wait until the installation is finished. This can take several minutes.
 

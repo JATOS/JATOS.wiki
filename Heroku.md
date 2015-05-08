@@ -1,6 +1,6 @@
 [Heroku](https://www.heroku.com/home) is a cloud application platform aka platform as a service (PaaS) – a way of building and deploying web apps.
 
-[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/tree/v1.1.9-beta)
+[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/tree/master)
 
 - Deploy button
 - Your data are in the cloud -> Privacy gone

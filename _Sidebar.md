@@ -28,6 +28,8 @@
 
 **[[JATOS on a server]]**
 
+**[[JATOS-in-the-cloud]]**
+
 **[[Configure the assets root folder]]**
 
 **[[Configure the connection to a MySQL Database]]**

@@ -2,7 +2,7 @@ To publish your studies you have to make JATOS accessible from the Internet. For
 
 [Heroku](https://www.heroku.com/home) is a cloud application platform aka platform as a service (PaaS) – a way of deploying web apps. JATOS should in principle work on other PaaS (like Clever Cloud or Amazon) too but we've just had enough time to test it with Heroku.
 
-*** Deploy to Heroku
+### Deploy to Heroku
 
 Deploying JATOS to Heroku is a simple as pressing a button (yes the button in the bottom of this page) but wait and read on before you do so, because things can get expensive otherwise.
 

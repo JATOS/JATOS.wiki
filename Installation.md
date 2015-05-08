@@ -14,7 +14,7 @@ JATOS is programmed in Java. So to run it you need a working Java installation (
 
 ## Installation MS Windows 
 
-1. [Download the latest release of JATOS](https://github.com/JATOS/JATOS/releases/latest) (exchange 'x' with the current version)
+1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases/latest) (exchange 'x' with the current version)
  * Without Java: *jatos-x.x.x-beta.zip*
  * Bundled with Java: *jatos-x.x.x-beta_win.zip*
 1. Unzip the downloaded file
@@ -23,7 +23,7 @@ JATOS is programmed in Java. So to run it you need a working Java installation (
 
 ## Installation MacOS X and Linux
 
-1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
+1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases/latest)
    * Without Java: *jatos-x.x.x-beta.zip*
    * For MacOS bundled with Java: *jatos-x.x.x-beta_mac.zip*
    * For Linux bundled with Java: *jatos-x.x.x-beta_linux.zip*
@@ -34,13 +34,6 @@ JATOS is programmed in Java. So to run it you need a working Java installation (
 
 Your local JATOS installation will run in the background. If you want to stop it, just type `$ ./loader.sh stop` in your terminal window.
 
-
-
 ## How to go on from here
 
 The easiest way to start with JATOS is to [download and import one of the example studies and play around with it](Example-Studies).
-
-
-
-
- 

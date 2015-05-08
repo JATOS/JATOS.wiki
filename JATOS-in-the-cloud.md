@@ -22,5 +22,7 @@ So you still want to go on? Then follow the list:
 
 1. Wait until the installation is finished. This can take several minutes.
 
+1. Enjoy JATOS accessible from everywhere with Internet access
+
 1. You definitely should **change JATOS' admin password** after the installation is complete.
 

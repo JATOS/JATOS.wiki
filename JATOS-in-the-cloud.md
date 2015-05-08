@@ -14,11 +14,13 @@ So you still want to go on? Then follow the list:
 
 1. Get an account on [Heroku account](https://signup.heroku.com/www-header) (they need a credit card)
 
-2. Press the button
+1. Press the button
 
     [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/tree/master)
 
     (The button tells Heroku to deploy the latest JATOS release on GitHub to your Heroku account.)
 
-3. You definitely should **change JATOS' admin password**
+1. Wait until the installation is finished. This can take several minutes.
+
+1. You definitely should **change JATOS' admin password** after installation is complete.
 

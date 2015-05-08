@@ -8,13 +8,15 @@ A local installation is straightforward, can be done on any computer and require
 
 Furthermore, if you want to publish your study on Mechanical Turk (or make it accessible through the internet in any other way) you should install [JATOS on a server](JATOS-on-a-server) or [in the cloud](JATOS-in-the-cloud).
 
-**Prerequisites: installed Java >= 1.8**
+**For convenience JATOS is available in a variant bundled with Java.**
 
-JATOS is programmed in Java. So before you can use it you need to install [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) in your computer (although chances are, you already have it installed). A Java JRE installation is enough, although a JDK one works fine as well. You can check your local Java installation with `java -version` in your terminal (MacOS X / Linux) or command window (MS Windows).
+JATOS is programmed in Java. So to run it you need a working Java installation (to be precise a Java Runtime Environment or JRE) in your computer. Chances are, you already have Java installed. You can check your local Java installation with `java -version` in your terminal (MacOS X / Linux) or command window (MS Windows). If you don't have one you can [install Java by yourself](http://www.oracle.com/technetwork/java/javase/downloads/index.html) - or just install JATOS bundled with Java.
 
 ## Installation MS Windows 
 
-1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
+1. [Download the latest release of JATOS](https://github.com/JATOS/JATOS/releases/latest)
+   * Bundled with Java: jatos-*.*.*_win.zip
+   * Without Java: jatos-*.*.*.zip
 1. Unzip the downloaded file
 1. In the File Explorer move to the unzipped JATOS folder and double-click on `loader.bat`. A command window will open and run your local JATOS installation. Simply close this window if you want to stop JATOS.
 1. All set! Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen (wait a moment and reload the page if you don't). Login with username 'admin' and password 'admin'.

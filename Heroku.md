@@ -14,7 +14,7 @@ So you still want to go on? Then follow the list:
 
 2. Press the button
 
-[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/tree/master)
+    [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/tree/master)
 
 3. You definitely should **change JATOS' admin password**
 

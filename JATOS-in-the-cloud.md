@@ -16,7 +16,7 @@ So you still want to go on? Then follow the list:
 
 1. Press the button
 
-    [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/tree/master)
+    [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/tree/master){:target="_blank"}
 
     (The button tells Heroku to deploy the latest JATOS release on GitHub to your Heroku account. Follow Heroku's instructions.)
 
@@ -25,4 +25,3 @@ So you still want to go on? Then follow the list:
 1. Enjoy JATOS accessible from everywhere with Internet access
 
 1. You definitely should **change JATOS' admin password** after the installation is complete.
-

@@ -28,7 +28,7 @@
 
 **[[JATOS on a server]]**
 
-**[[JATOS-in-the-cloud]]**
+**[[JATOS in the cloud]]**
 
 **[[Configure the assets root folder]]**
 

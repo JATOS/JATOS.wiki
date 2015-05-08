@@ -16,7 +16,7 @@ JATOS is programmed in Java. So to run it you need a working Java installation (
 
 1. [Download the latest release of JATOS](https://github.com/JATOS/JATOS/releases/latest) (exchange 'x' with the current version)
  * Without Java: *jatos-x.x.x-beta.zip*
- * Bundled with Java: *jatos-x.x.x-beta_win.zip`*
+ * Bundled with Java: *jatos-x.x.x-beta_win.zip*
 1. Unzip the downloaded file
 1. In the File Explorer move to the unzipped JATOS folder and double-click on `loader.bat`. A command window will open and run your local JATOS installation. Simply close this window if you want to stop JATOS.
 1. All set! Now go to the browser of your choice and open [http://localhost:9000](http://localhost:9000). You should see the login screen (wait a moment and reload the page if you don't). Login with username 'admin' and password 'admin'.
@@ -25,8 +25,8 @@ JATOS is programmed in Java. So to run it you need a working Java installation (
 
 1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases)
    * Without Java: *jatos-x.x.x-beta.zip*
-   * For MacOS bundled with Java: *jatos-x.x.x-beta_mac.zip`*
-   * For Linux bundled with Java: *jatos-x.x.x-beta_linux.zip`*
+   * For MacOS bundled with Java: *jatos-x.x.x-beta_mac.zip*
+   * For Linux bundled with Java: *jatos-x.x.x-beta_linux.zip*
 1. Unzip the downloaded file
 1. In your terminal window, cd into the unzipped JATOS folder
 1. Run the loader shell script with the command `$ ./loader.sh start` (You might have to change the file's permissions with the command `$ chmod u+x loader.sh` to make it executable)

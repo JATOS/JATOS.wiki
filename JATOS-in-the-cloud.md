@@ -4,7 +4,7 @@ To publish your studies you have to make JATOS accessible from the Internet. For
 
 ### Deploy to Heroku
 
-Deploying JATOS to Heroku is a simple as pressing a button (yes the button in the bottom of this page) but wait and read on before you do so, because things can get expensive otherwise.
+Deploying JATOS to Heroku is as simple as pressing a button (yes the button in the bottom of this page) but wait and read on before you do so, because things can get expensive otherwise.
 
 First you should be aware of the major difference between JATOS installed on your own server and an installation on a PaaS. On your own server you have complete control - on a PaaS not so much. This is especially important when it comes to **privacy** of your stored data. Many study's ethics demand that your data are stored in a secure place. But with a PaaS your data are stored on a private company's servers, potentially in a different country. The chances are high your ethics doesn't allow this. On the other side if it is allowed then deploying JATOS to a PaaS a very easy way to bring your study to the Internet.
 

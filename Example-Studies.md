@@ -33,12 +33,13 @@ _Here's a screenshot of a component's properties view:_
 ![GUI screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.27.05.png)
 
 
-## jsPsych Example Study)
+## jsPsych Example Study
 
 We used the excellent jsPsych library ([www.jspsych.org](http://www.jspsych.org/)) to build a JATOS study. This illustrates the compatibility between JATOS (who takes care of setting up the server side) and other useful toolboxes like jsPsych (who help with the client side).
 * [Download jsPsych Example Study](examples/jspsych_example.zip)
 
-## Other examples
+## jQuery UI Example Study
+
+With [jQuery UI](https://jqueryui.com/) it's quite simple to add a couple of user interface elements (e.g. date picker, sortable list) to your study. To show some of its possibilities we did an [jQuery UI Example Study](examples/jquery_ui_example_study.zip).
 
 * [Hello World Example Study](examples/hello_world.zip)
-

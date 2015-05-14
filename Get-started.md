@@ -16,9 +16,7 @@ To get started in 4 steps, we recommend that you:
 
   **Hint**: JATOS will not allow you to import a study if its filename matches the name of a subfolder already included in the assets root folder. All you have to do is delete or rename one of your studies to prevent the name conflict. (Be careful with study renaming though!) You should then be able to import the new study.
 
-1. **Run the example study and try out the GUI.**
-
-  At this point you can explore JATOS and its features. 
+1. **Explore the GUI.**
 
   In the sidebar click on 'Basic Example Study' to get into the study's page. 
 

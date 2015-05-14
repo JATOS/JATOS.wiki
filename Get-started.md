@@ -18,4 +18,18 @@ To get started in 4 steps, we recommend that you:
 
 1. Run the example study and try out the GUI.
 
+  At this point you can explore JATOS and its features. 
+
+  In the sidebar click on 'Basic Example Study' to get into the study's page. 
+
+  To do a test run of the entire study, click on 'Show'.
+
+  If you finished running through one or all components of the study, you can check the results. To see whole-study results, click on the 'Results' button on the top of the page. To see results from individual components, click on the 'Results' buttons on each component's row.
+
+  _Here's a screenshot of a study's results view:_
+
+![GUI screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.19.27.png)
+
+
+
  

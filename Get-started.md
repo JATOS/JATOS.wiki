@@ -12,7 +12,7 @@ To get started in 4 steps, we recommend that you:
 
   1. Download the [Basic Example Study](examples/basic_example_study.zip). Don't unzip this file. 
 
-  1. Import the zip file into JATOS. To do this, go to JATOS in your browser and click on 'Import Study' in the header. Simply navigate to and select the .zip file you just downloaded.
+  1. Import the zip file into JATOS. To do this, go to JATOS in your browser and click on **Import Study** in the header. Simply navigate to and select the .zip file you just downloaded.
 
   **Hint**: JATOS will not allow you to import a study if its filename matches the name of a subfolder already included in the assets root folder. All you have to do is delete or rename one of your studies to prevent the name conflict. (Be careful with study renaming though!) You should then be able to import the new study.
 

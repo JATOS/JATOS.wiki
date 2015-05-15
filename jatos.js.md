@@ -26,10 +26,11 @@ There's a convenient function that adds all these IDs to a given object. See fun
 
 Access to your study's and component's properties. The JSON input of your study or component are in separate variables called `studyJsonInput` and `componentJsonInput`.
 
-* `jatos.studyProperties`
-* `jatos.studyJsonInput`
-* `jatos.componentProperties`
-* `jatos.componentJsonInput`
+* `jatos.studyProperties` - All the properties you entered for this study.
+* `jatos.studyJsonInput` - The JSON input you entered in the study's properties. 
+* `jatos.componentProperties` - All the properties you entered for this component.
+* `jatos.componentJsonInput` - The JSON input you entered in the component's properties.
+* `jatos.componentList` -  A minimal list of all components of this study. For each component it has the title, ID, is it active, is it reloadable. 
 
 ### Study's session data
 

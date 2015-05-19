@@ -28,7 +28,7 @@ Updating the server instance is equivalent to doing it locally, but make sure th
 
 1. Stop JATOS using `./loader.sh stop` 
 
-1. Copy the latest jatos version to your server's home directory. You could use scp, like this: `scp /Local/path/to/JATOS/jatos-x.x.x-beta.zip yourUsername@your.ip.address:.`
+1. Copy the latest jatos version to the folder on your server where you store JATOS. You could use scp, like this: `scp /Local/path/to/JATOS/jatos-x.x.x-beta.zip yourUsername@your.ip.address:.`
 
 1. Log on to the server
 

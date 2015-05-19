@@ -25,6 +25,7 @@ B. This solution involves the file system.
 
 ## Updating a JATOS server instance 
 Updating the server instance is equivalent to doing it locally, but make sure that you know what you're doing; especially if you have paired JATOS with a MySQL database.
+
 1. Stop JATOS using `./loader.sh stop` 
 
 1. Copy the latest jatos version to your server's home directory. You could use scp, like this: `scp /Local/path/to/JATOS/jatos-x.x.x-beta.zip yourUsername@your.ip.address:.`

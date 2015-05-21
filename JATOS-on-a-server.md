@@ -29,3 +29,6 @@ Don't forget to set up your server to automatically (re-)start JATOS after it re
 
 ### Encryption and HTTPS
 Since JATOS is built with the Play Framework you can easily setup encryption following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.2.x/ConfiguringHttps). Another way is to use an additional HTTP server in front of JATOS that manages the encryption.
+
+### JVM Memory
+If your JATOS instance has a high worker load, you might have to increase the 

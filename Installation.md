@@ -10,7 +10,7 @@ However, if you want to publish your study on Mechanical Turk (or make it access
 
 **For convenience JATOS is available in a variant bundled with Java.**
 
-To run JATOS, you need Java installed and running on your computer (to be precise, you need a Java Runtime Environment, aka JRE). Chances are, you already have Java installed. To check whether Java is installed on your system, type `java -version` in your terminal (MacOS X / Linux) or command window (MS Windows). 
+To run JATOS, you need Java installed on your computer (to be precise, you need a Java Runtime Environment, aka JRE). Chances are, you already have Java installed. To check whether Java is installed on your system, type `java -version` in your terminal (MacOS X / Linux) or command window (MS Windows). 
 If you don't have Java installed, you can either [download and install it directly](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or download and install JATOS bundled with Java, according to your operating system. 
 
 

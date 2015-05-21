@@ -25,7 +25,7 @@
 **[[Contact us]]**
 
 ***
-**For Admins**
+For Admins
 
 **[[JATOS on a server]]**
 

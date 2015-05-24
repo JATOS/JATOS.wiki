@@ -18,6 +18,6 @@ We used the excellent jsPsych library ([www.jspsych.org](http://www.jspsych.org/
 
 ## jQuery UI Example
 
-With [jQuery UI](https://jqueryui.com/) it's quite simple to add common GUI elements to your study, elements like a date picker, a sortable list or a slider.
+The Basic example study has simple text and is visually not very attractive. With [jQuery UI](https://jqueryui.com/) it's quite simple to add common (and pretty!) GUI elements to your study, (like a date picker, a sortable list or a slider).
 
 [Download jQuery UI Example Study](examples/jquery_ui_example_study.zip)

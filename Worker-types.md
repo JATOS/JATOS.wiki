@@ -37,4 +37,4 @@ Personal Single Workers can run a study only once.
 These are external workers that access a study by following a _General Single Run_ link (you can create this link by clicking on the _External Runs_ button on the Study toolbar).
 You would typically use these links to distribute in a mailing list or posting it in a public website. It is essentially useful for cases where you want to collect data from a large numbers of workers. Each new worker accessing the study will be assigned a new JATOS Worker ID. 
 Keep in mind, however, that JATOS checks the browser's cookies to decide whether a worker has already accessed a study. If a worker uses a different computer, a new browser, or simply deletes their browser's cookies, then JATOS will assume that it's a new worker.  
-General Single workers can run a study only once. 
+General Single Workers can run a study only once. 

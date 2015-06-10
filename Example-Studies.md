@@ -21,3 +21,9 @@ We used the excellent jsPsych library ([www.jspsych.org](http://www.jspsych.org/
 The Basic example study has simple text and is visually not very attractive. With [jQuery UI](https://jqueryui.com/) it's quite simple to add common (and pretty!) GUI elements to your study, like a date picker, a sortable list or a slider.
 
 [Download jQuery UI Example Study](examples/jquery_ui_example_study.zip)
+
+## Video Example
+
+Shows how to embedded a video with HTML 5 by using the browsers video player or the [video.js](http://www.videojs.com/) JavaScript library.
+
+[Download Video Example Study](examples/video_example_study.zip)

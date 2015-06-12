@@ -26,6 +26,4 @@ The Basic example study has simple text and is visually not very attractive. Wit
 
 Shows how to embedded a video with HTML 5 by using the browsers video player or the [video.js](http://www.videojs.com/) JavaScript library.
 
-**Requires JATOS v1.1.11**
-
 [Download Video Example Study](examples/video_example_study.zip)

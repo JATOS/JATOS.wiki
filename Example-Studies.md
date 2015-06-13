@@ -30,6 +30,6 @@ Shows how to embed a video with HTML 5 by using the browsers video player, YouTu
 
 ## 2048 Game
 
-This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer. The original game is published under the MIT licence. The source code can be found in (https://github.com/gabrielecirulli/2048)[GitHub]. 
+This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer. The original game is published under the MIT licence. The source code can be found in [GitHub](https://github.com/gabrielecirulli/2048). 
 
 [Download 2048](examples/2048.zip)

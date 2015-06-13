@@ -24,6 +24,12 @@ The Basic example study has simple text and is visually not very attractive. Wit
 
 ## Video Example
 
-Shows how to embedded a video with HTML 5 by using the browsers video player or the [video.js](http://www.videojs.com/) JavaScript library.
+Shows how to embed a video with HTML 5 by using the browsers video player, YouTube, or the [video.js](http://www.videojs.com/) JavaScript library.
 
 [Download Video Example Study](examples/video_example_study.zip)
+
+## 2048 Game
+
+This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer. The original game is published under the MIT licence. The source code can be found in (https://github.com/gabrielecirulli/2048)[GitHub]. 
+
+[Download 2048](examples/2048.zip)

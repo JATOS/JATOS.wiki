@@ -22,8 +22,3 @@ Each Study bar has a button that toggles between the  'Unlocked' and 'Locked' st
 ![GUI screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.25.55.png)
 
 
-### Filter your results before exporting them
-TL,DR: Results tables are searchable. Use good search terms, click on 'Select All' then click on 'Export Selected' to export only the complete datasets that you are after. 
-
-Lengthier version: After you are done running a study, chances are you'll have quite a few workers that got through the first components of the study but got bored before the end. Exporting these incomplete datasets will, more often than not, make your life difficult when you're trying to analyze your data.
-We recommend that you make use of the advantages of the searchable tables that JATOS uses to show results. For example, if you filter your results using the search term 'MTurk FINISHED', your table will only show those results corresponding to MTurk workers that actually went through the whole study. Remember to then click on 'Select All', and on 'Export Selected' to export only the reusults you're after.      

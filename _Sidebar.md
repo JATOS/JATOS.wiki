@@ -16,7 +16,7 @@
 
 **[[Mandatory lines in your components' HTML]]**
 
-**[[Worker types]]**
+**[[Run your study - Worker types]]**
 
 **[[Tips-&-Tricks]]**
 

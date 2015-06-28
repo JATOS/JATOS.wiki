@@ -1,3 +1,5 @@
+If you wrote an example study that you'd like to share, please feel free to [[Contact us]] and we'll include it in this page!
+
 ## Hello World Example
 
 Everything starts with a Hello World!

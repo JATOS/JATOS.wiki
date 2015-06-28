@@ -1,5 +1,7 @@
 JATOS (Just Another Tool for Online Studies) helps you setup and run your online studies on your own server.
 
+**New: Our [free access paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130834) came out in PLoS one!**
+
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.16.09.png)
 
 ### JATOS at a glance: 
@@ -8,7 +10,7 @@ JATOS (Just Another Tool for Online Studies) helps you setup and run your online
 * Run your own, tailor-made studies, easily written in **HTML / JavaScript / CSS** (you will need some basic scripting skills).
 * Connect to the [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) marketplace to recruit participants.
 * Manage workers, to e.g. make sure that each participant does your study only once.
-* **Export/Import** of studies and single components to facilitate exchange with other researchers.
+* **Export/Import** studies to facilitate exchange with other researchers.
 * It's open-source and free to use.
 * It's very easy to [Get started](https://github.com/JATOS/JATOS/wiki/Get-started)!
 

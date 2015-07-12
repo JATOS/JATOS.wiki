@@ -8,23 +8,26 @@
 
 **[[Example Studies]]**
 
+**[[Contact us]]**
+
+***
+**_Beyond the basics_**
+
+**[[Run your study (Worker types)]]**
+
 **[[Connect to Mechanical Turk]]**
 
 **[[Data Privacy]]**
 
-**[[Update JATOS]]**
-
-**[[jatos.js]]**
-
 **[[Mandatory lines in your components' HTML]]**
 
-**[[Run your study (Worker types)]]**
+**[[jatos.js]]**
 
 **[[Tips-&-Tricks]]**
 
 **[[Troubleshooting]]**
 
-**[[Contact us]]**
+**[[Update JATOS]]**
 
 ***
 **_For Admins_**

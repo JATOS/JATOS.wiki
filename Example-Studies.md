@@ -4,7 +4,7 @@ If you wrote an example study that you'd like to share, please feel free to [[Co
 
 Everything starts with a Hello World!
 
-[Download Hello World Example](examples/hello_world.zip).
+[Download Hello World Example](https://github.com/JATOS/JATOS_examples/blob/master/examples/2048.zip).
 
 ## Basic Example
 

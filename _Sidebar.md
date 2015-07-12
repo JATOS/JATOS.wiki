@@ -30,7 +30,7 @@
 **[[Update JATOS]]**
 
 ***
-**_For Admins_**
+**_For admins_**
 
 **[[JATOS on a server]]**
 

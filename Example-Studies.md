@@ -15,7 +15,7 @@ Shows some of the basic features of JATOS. The perfect place to start with JATOS
 ## Go- / No-Go Task with jsPsych
 
 Standard Go- / No-Go experiment.
-This study illustrates the compatibility between JATOS and the excellent jsPsych library ([www.jspsych.org](http://www.jspsych.org/)). With jsPsych one can program the actual experiment while JATOS cares for the server-side.
+This study illustrates the compatibility between JATOS and the excellent **jsPsych library** ([www.jspsych.org](http://www.jspsych.org/)). With jsPsych one can program the actual experiment while JATOS cares for the server-side.
 
 [Download jsPsych Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/jspsych_example.zip)
 

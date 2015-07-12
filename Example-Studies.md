@@ -10,19 +10,19 @@ Everything starts with a Hello World!
 
 Shows some of the basic features of JATOS. The perfect place to start with JATOS.
 
-[Download Basic Example Study](examples/basic_example_study.zip)
+[Download Basic Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip)
 
 ## jsPsych Example
 
 We used the excellent jsPsych library ([www.jspsych.org](http://www.jspsych.org/)) to build a JATOS study. This illustrates the compatibility between JATOS (who takes care of setting up the server side) and other useful toolboxes like jsPsych (who help with the client side).
 
-[Download jsPsych Example Study](examples/jspsych_example.zip)
+[Download jsPsych Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/jspsych_example.zip)
 
 ## jQuery UI Example
 
 The Basic example study has simple text and is visually not very attractive. With [jQuery UI](https://jqueryui.com/) it's quite simple to add common (and pretty!) GUI elements to your study, like a date picker, a sortable list or a slider.
 
-[Download jQuery UI Example Study](examples/jquery_ui_example_study.zip)
+[Download jQuery UI Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/jquery_ui_example_study.zip)
 
 ## Video Example
 
@@ -30,7 +30,7 @@ Shows how to embed a video with HTML 5 by using the browsers video player, YouTu
 
 **Needs JATOS version at least v1.1.11**
 
-[Download Video Example Study](examples/video_example_study.zip)
+[Download Video Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/video_example_study.zip)
 
 ## 2048 Game
 
@@ -38,4 +38,4 @@ This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studi
 
 **Needs JATOS version at least v1.1.11**
 
-[Download 2048](examples/2048.zip)
+[Download 2048](https://github.com/JATOS/JATOS_examples/raw/master/examples/2048.zip)

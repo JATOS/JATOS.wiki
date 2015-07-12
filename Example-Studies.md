@@ -21,7 +21,7 @@ This study illustrates the compatibility between JATOS and the excellent **jsPsy
 
 ## Lexical Decision (with jsPsych)
 
-Taken from [http://www.factorsdb.org/](http://www.factorsdb.org/)
+Taken from [http://www.factorsdb.org/](http://www.factorsdb.org/) using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/))
 > In a lexical decision task, participants classify whether a string of letters is a word or a nonword. This version is based on one of the earliest lexical decision tasks, reported in Rubenstein, Garfield, & Millikan, 1970. The experiment tests response time for high and low frequency English words.
 
 [Download Lexical Decision](https://github.com/JATOS/JATOS_examples/raw/master/examples/lexical_decision_(using_jspsych).zip)

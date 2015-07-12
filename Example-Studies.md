@@ -12,9 +12,10 @@ Shows some of the basic features of JATOS. The perfect place to start with JATOS
 
 [Download Basic Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip)
 
-## jsPsych Example
+## jsPsych Go- / No-Go Task
 
-We used the excellent jsPsych library ([www.jspsych.org](http://www.jspsych.org/)) to build a JATOS study. This illustrates the compatibility between JATOS (who takes care of setting up the server side) and other useful toolboxes like jsPsych (who help with the client side).
+Standard Go- / No-Go experiment.
+This study illustrates the compatibility between JATOS (who takes care of setting up the server side) and the excellent jsPsych library ([www.jspsych.org](http://www.jspsych.org/)).
 
 [Download jsPsych Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/jspsych_example.zip)
 

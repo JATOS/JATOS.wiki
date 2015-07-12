@@ -19,6 +19,13 @@ This study illustrates the compatibility between JATOS and the excellent **jsPsy
 
 [Download jsPsych Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/jspsych_example.zip)
 
+## Lexical Decision (with jsPsych)
+
+Taken from [http://www.factorsdb.org/](http://www.factorsdb.org/)
+> In a lexical decision task, participants classify whether a string of letters is a word or a nonword. This version is based on one of the earliest lexical decision tasks, reported in Rubenstein, Garfield, & Millikan, 1970. The experiment tests response time for high and low frequency English words.
+
+[Download Lexical Decision](https://github.com/JATOS/JATOS_examples/raw/master/examples/lexical_decision_(using_jspsych).zip)
+
 ## jQuery UI Example
 
 The Basic example study has simple text and is visually not very attractive. With [jQuery UI](https://jqueryui.com/) it's quite simple to add common (and pretty!) GUI elements to your study, like a date picker, a sortable list or a slider.

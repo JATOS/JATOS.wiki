@@ -19,7 +19,7 @@ This study illustrates the compatibility between JATOS and the excellent **jsPsy
 
 **Needs JATOS version at least v1.1.11**
 
-[Download jsPsych Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/jspsych_example.zip)
+[Download Go-/No-Go Task](https://github.com/JATOS/JATOS_examples/raw/master/examples/go-nogo_task_(using_jspsych).zip)
 
 ## Lexical Decision (with jsPsych)
 

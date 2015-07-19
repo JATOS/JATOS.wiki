@@ -33,8 +33,11 @@ Access to your study's and component's properties. The JSON input of your study 
   * `jatos.studyProperties.dirName` - Study's dir name in the file system
 * `jatos.studyJsonInput` - The JSON input you entered in the study's properties. 
 * `jatos.componentProperties` - All the properties you entered for this component.
+  * `jatos.componentProperties.title` - Component's title
+  * `jatos.componentProperties.htmlFilePath` - Path to Component's HTML file
+  * `jatos.componentProperties.reloadable` - Whether it's reloadable
 * `jatos.componentJsonInput` - The JSON input you entered in the component's properties.
-* `jatos.componentList` -  A minimal list of all components of this study. For each component it has the title, ID, is it active, is it reloadable. 
+* `jatos.componentList` -  A minimal list of all components of this study. For each component it has the title, ID, whether it is active, whether it is reloadable. 
 
 ### Study's session data
 

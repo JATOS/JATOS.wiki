@@ -27,10 +27,10 @@ There's a convenient function that adds all these IDs to a given object. See fun
 Access to your study's and component's properties. The JSON input of your study or component are in separate variables called `studyJsonInput` and `componentJsonInput`.
 
 * `jatos.studyProperties` - All the properties you entered for this study.
-  * jatos.studyProperties.title - Study's title
-  * jatos.studyProperties.description - Study's description
-  * jatos.studyProperties.locked - Whether the study is locked or not
-  * jatos.studyProperties.dirName - Study's dir name in the file system
+  * `jatos.studyProperties.title` - Study's title
+  * `jatos.studyProperties.description` - Study's description
+  * `jatos.studyProperties.locked` - Whether the study is locked or not
+  * `jatos.studyProperties.dirName` - Study's dir name in the file system
 * `jatos.studyJsonInput` - The JSON input you entered in the study's properties. 
 * `jatos.componentProperties` - All the properties you entered for this component.
 * `jatos.componentJsonInput` - The JSON input you entered in the component's properties.

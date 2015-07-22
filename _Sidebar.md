@@ -23,6 +23,8 @@
 
 **[[jatos.js]]**
 
+**[[jsPsych and JATOS]]**
+
 **[[Tips-&-Tricks]]**
 
 **[[Troubleshooting]]**

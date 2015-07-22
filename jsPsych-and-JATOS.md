@@ -34,7 +34,7 @@ jsPsych offers a few example studies, and we have adapted some of their examples
         });
 
 
-    **Explanation: ** 
+    **Explanation:** 
     1. This line makes sure that the script starts running only once JATOS is done loading in your participants' browser.
     1. Here we used jsPsych's function `getData` to collect the data into a variable and then to 'stringify' it into JSON format. 
     1. This line uses JATOS' function `submitResultData` to send your result to JATOS and asks JATOS to move to the next component, if there is one. (Remember, with JATOS you can split your studies into multiple components displaying instructions, surveys for demographics, reaction time tasks, etc. In jsPsych, all these different parts of a typical study are together in a single HTML file).  

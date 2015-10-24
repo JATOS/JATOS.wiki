@@ -17,7 +17,7 @@ Shows some of the basic features of JATOS. The perfect place to start with JATOS
 Standard Go- / No-Go experiment.
 This study illustrates the compatibility between JATOS and the excellent **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/)). With jsPsych one can program the actual experiment while JATOS cares for the server-side.
 
-**Needs JATOS version at least v1.1.11**
+**Needs JATOS version 1.1.11 or newer**
 
 [Download Go-/No-Go Task](https://github.com/JATOS/JATOS_examples/raw/master/examples/go-nogo_task_(using_jspsych).zip)
 
@@ -26,7 +26,7 @@ This study illustrates the compatibility between JATOS and the excellent **jsPsy
 Taken from [http://www.factorsdb.org/](http://www.factorsdb.org/) using **jsPsych** library ([www.jspsych.org](http://www.jspsych.org/))
 > In a lexical decision task, participants classify whether a string of letters is a word or a nonword. This version is based on one of the earliest lexical decision tasks, reported in Rubenstein, Garfield, & Millikan, 1970. The experiment tests response time for high and low frequency English words.
 
-**Needs JATOS version at least v1.1.11**
+**Needs JATOS version 1.1.11 or newer**
 
 [Download Lexical Decision](https://github.com/JATOS/JATOS_examples/raw/master/examples/lexical_decision_(using_jspsych).zip)
 
@@ -40,7 +40,7 @@ The Basic example study has simple text and is visually not very attractive. Wit
 
 Shows how to embed a video with HTML 5 by using the browsers video player, YouTube, or the [video.js](http://www.videojs.com/) JavaScript library.
 
-**Needs JATOS version at least v1.1.11**
+**Needs JATOS version 1.1.11 or newer**
 
 [Download Video Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/video_example_study.zip)
 
@@ -48,6 +48,6 @@ Shows how to embed a video with HTML 5 by using the browsers video player, YouTu
 
 This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer. The original game is published under the MIT licence. The source code can be found in [GitHub](https://github.com/gabrielecirulli/2048). 
 
-**Needs JATOS version at least v1.1.11**
+**Needs JATOS version 1.1.11 or newer**
 
 [Download 2048](https://github.com/JATOS/JATOS_examples/raw/master/examples/2048.zip)

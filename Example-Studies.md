@@ -54,7 +54,7 @@ This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studi
 
 ## Data Visualization Example (with Highcharts)
 
-An example of a (slightly different) use of JATOS. Here, we're not collecting participants' data. We're just using JATOS as a regular server to display an HTML page. In this case, the page uses the [Highcharts library](http://www.highcharts.com/) to  display the results from a questionnaire that we ran online in JATOS. After importing the study in your localhost, you can access it directly by going to localhost:9000/study_assets/DataHistogram_example/plotHistogram.html, -as many times as you want and without the restrictions normally imposed by JATOS to prevent repeated participation.
+An example of a (slightly different) use of JATOS. Here, we're not collecting participants' data. We're just using JATOS as a regular server to display an HTML page. In this case, the page uses the [Highcharts library](http://www.highcharts.com/) to  display the results from a questionnaire that we ran online in JATOS. After importing the study in your localhost, you can access it directly by going to `localhost:9000/study_assets/DataHistogram_example/plotHistogram.html`, -as many times as you want and without the restrictions normally imposed by JATOS to prevent repeated participation.
 
 **Needs JATOS version 1.1.11 or newer**
 

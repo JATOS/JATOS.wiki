@@ -1,6 +1,6 @@
 Data privacy is a critical issue in online studies. You should be careful when collecting, storing and handling data, regardless of which platform you use to run your studies. 
 
-We developed JATOS with data privacy in mind, preventing any breaches of the standard ethical principles in research. However, you are the ultimate responsible for the data you collect and what you do with it. 
+We developed JATOS with data privacy in mind, preventing any breaches of the standard ethical principles in research. However, ultimately you are responsible for the data you collect and what you do with it. 
 
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/IMG_1376.JPG)
 

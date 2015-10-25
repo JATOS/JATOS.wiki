@@ -10,7 +10,7 @@ Everything starts with a Hello World!
 
 Shows some of the basic features of JATOS. The perfect place to start with JATOS.
 
-[Download Basic Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip)
+[Download Basic Example study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip)
 
 ## Go- / No-Go Task with jsPsych
 
@@ -42,7 +42,7 @@ Shows how to embed a video with HTML 5 by using the browsers video player, YouTu
 
 **Needs JATOS version 1.1.11 or newer**
 
-[Download Video Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/video_example_study.zip)
+[Download Video Example study](https://github.com/JATOS/JATOS_examples/raw/master/examples/video_example_study.zip)
 
 ## 2048 Game
 
@@ -51,6 +51,7 @@ This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studi
 **Needs JATOS version 1.1.11 or newer**
 
 ## Data Visualization Example (with Highcharts)
+
 
 **Needs JATOS version 1.1.11 or newer**
 

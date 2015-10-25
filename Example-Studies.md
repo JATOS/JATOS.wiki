@@ -50,4 +50,8 @@ This addictive game is created by Gabriele Cirulli. Based on 1024 by Veewo Studi
 
 **Needs JATOS version 1.1.11 or newer**
 
-[Download 2048](https://github.com/JATOS/JATOS_examples/raw/master/examples/2048.zip)
+## Data Visualization Example (with Highcharts)
+
+**Needs JATOS version 1.1.11 or newer**
+
+[Download 2048](https://github.com/JATOS/JATOS_examples/raw/master/examples/data_visualization_-_example.zip)

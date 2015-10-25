@@ -24,3 +24,9 @@ Each Study bar has a button that toggles between the  'Unlocked' and 'Locked' st
 ### Do a General Single Run more than once in the same browser 
 
 The problem here is that a General Single Run is intended to work only once in the same browser. Although this is a feature to limit participants doing the same study twice, it can be a hassle for you as a study developer who just want to try out the General Single Run a second time. Luckily there is an easy way around: Since for a General Single Run all studies that the worker already participated in are stored in a browser cookie, it can be easily removed. Just **remove the cookie with the name JATOS_GENERALSINGLE_UUIDS** in your browser. You can find this cookie in every webpage hosted by a JATOS server. If it doesn't exist you probably never did a General Single run yet.
+
+### Access assets without running a study
+
+With JATOS it's also possible to access files in a normal way - without running a study. In more technical terms: JATOS can be used a simple HTTP server. You can access any file that is in one of your study asset folders by using the prefix `study_assets`. It can be an HTML file, a text, or an MP3 file - whatever. E.g. if you want to publish a file `my_public_result_data.txt` and you have it in the study asset folder `my_study_folder`and your domain name and port is `localhost:9000` than you can access it via the URL `localhost:9000/study_assets/my_study_folder/my_public_result_data.txt`.
+
+safety

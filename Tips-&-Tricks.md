@@ -31,5 +31,5 @@ With JATOS it's also possible to access files in a normal way - without running 
 
 We use this feature in the [Data Visualization example](https://github.com/JATOS/JATOS/wiki/Example-Studies#data-visualization-example-with-highcharts) to give people access to a JavaScript that will display results data (but doesn't store anything).
 
-**A word of caution**: Every file within your study assets folders is public. If someone knows the names of your files she can easily access them from everywhere. **So, if you don't want others to access your files (e.g. private data), do not put them into the study asset folders**.
+**A word of caution**: Every file within your study assets folders is public. If someone knows the names of your files they can easily access them from everywhere. **So, if you don't want others to access your files (e.g. private data), do not put them into the study asset folders**.
 

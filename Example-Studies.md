@@ -58,4 +58,4 @@ An example of a (slightly different) use of JATOS. Here, we're not collecting pa
 
 **Needs JATOS version 1.1.11 or newer**
 
-[Download Data Visualization study](https://github.com/JATOS/JATOS_examples/raw/master/examples/data_visualization_-_example.zip)
+[Download Data Visualization example](https://github.com/JATOS/JATOS_examples/raw/master/examples/data_visualization_-_example.zip)

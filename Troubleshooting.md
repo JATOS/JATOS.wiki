@@ -2,12 +2,13 @@
 
 Try reloading the browser. 
 
-### JATOS fails to start in Windows?
+### JATOS fails to start?
 
-<b>(Or do you get the message 'JATOS is already running. Press any key to continue'...)</b>
+<b>(Or, if you are running Windows, do you get the message 'JATOS is already running. Press any key to continue'...)</b>
+
+This will happen if your computer crashed before you had the chance to close JATOS. 
 
 Close any open command prompt windows. Then look into your JATOS folder, and check if there's a file called 'RUNNING_PID'. Delete this file and try to start JATOS again. 
-
 
 ### Read log file in the browser
 

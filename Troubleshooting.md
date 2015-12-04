@@ -10,9 +10,14 @@ As a default, Safari automatically unzips every archive file after downloading i
 
 <b>(Or, if you are running Windows, do you get the message 'JATOS is already running. Press any key to continue'...)</b>
 
-This will happen if your computer crashed before you had the chance to close JATOS. 
+This will happen if your computer crashed before you had the chance to close JATOS. This is what you might see on a Mac Terminal if JATOS doesn't start:
+![jatos doesn't start](https://raw.githubusercontent.com/wiki/JATOS/JATOS/images/shell_start1.png)
 
 Close any open command prompt windows. Then look into your JATOS folder, and check if there's a file called 'RUNNING_PID'. Delete this file and try to start JATOS again. 
+
+Here is how it should look if JATOS started successfully:
+![jatos doesn't start](https://raw.githubusercontent.com/wiki/JATOS/JATOS/images/shell_start2.png)
+ 
 
 ### Read log file in the browser
 

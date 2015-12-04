@@ -1,6 +1,11 @@
 So, now you've installed JATOS and tried out all the examples studies. What now?
 
-### Write your own studies on JavaScript
+### Create a new study ###
+There are two ways to create a new study. First you can create a new one from scratch by pressing the 'New Study' button in the header of each JATOS page. Then edit the study properties and add new components one after one.
+
+The second possibility is to take an existing study as a prototype and change it bit by bit. This might be easier in the beginning because you don't have to write everything from the scratch but can just tweak things here and there. Just import an existing study (maybe one from the study examples) and clone it (the clone button is on the study page, in the study bar, hidden under 'More'.
+
+### Write your own studies in JavaScript
 The most difficult part -though it's still easy!- is to learn to write your own study component scripts, using HTML, CSS and JavaScripts. 
 
 Check out the [[Mandatory lines in your components' HTML]] page to know what you absolutely must include in your scripts in order to let JATOS see them. Also check out the [[jatos.js]] library, that contains a set of very useful functions that you have to use to communicate with jatos (to e.g. submit and receive data).

@@ -1,5 +1,7 @@
 If you wrote an example study that you'd like to share, please feel free to [[Contact us]] and we'll include it in this page!
 
+You can easily import/export study in JATOS. There is an 'Import Study' button in the header of each page and each study has an 'Export Study' button hidden under the 'More' button.
+
 ## Hello World Example
 
 Everything starts with a Hello World!

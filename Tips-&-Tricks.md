@@ -1,7 +1,3 @@
-### Export study not downloading a .zip in Safari browsers
-
-This is actually normal behaviour of Safari: It automatically unzips every archive file after download. If we want to export a study, JATOS puts everything (study properties, all components, and all files like HTML, JavaScripts, images) into a zip file and delivers it to your browser which is supposed to just save it somewhere. Safari's settings can be [easily changed](http://support.argoworks.com/entries/25012881-My-Mac-automatically-unzips-downloaded-files-How-do-I-fix-this-) to not automatically unzip.
-
 ### Imitate a run from Mechanical Turk
 
 You should always test your study before posting it anywhere. Testing that your study runs via a simple link is easy: just generate the link, start the study and run once through it. 

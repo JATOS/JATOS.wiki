@@ -1,3 +1,3 @@
-JATOS underwent a lot of changes in its internal architecture, and it will now be able to support running group studies, i.e. two-user studies such as the [Prisoner's dilemma](https://www.youtube.com/watch?v=t9Lo2fgxWHw) or multi-user studies or games such as [this bubble-eating game](http://agar.io/).
+An alpha version of JATOS 2 is [out](https://github.com/JATOS/JATOS/releases/tag/v2.1.1-alpha). JATOS underwent a lot of changes in its internal architecture, and it will now be able to support running group studies, i.e. two-user studies such as the [Prisoner's dilemma](https://www.youtube.com/watch?v=t9Lo2fgxWHw) or multi-user studies or games such as [this bubble-eating game](http://agar.io/).
 
 We hope to release a beta version of JATOS 2 around March 2016. Do get in touch if you are interested and have any specific study plans or requests.  

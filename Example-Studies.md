@@ -63,3 +63,11 @@ An example of a (slightly different) use of JATOS. Here, we're not collecting pa
 **Needs JATOS version 1.1.11 or newer**
 
 [Download Data Visualization example](https://github.com/JATOS/JATOS_examples/raw/master/examples/data_visualization_-_example.zip)
+
+## Prisoner's Dilemma Group Study Example 
+
+This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma). It's an example study to show the group study feature of JATOS. 
+
+**Needs JATOS version 2.1.1 or newer**
+
+[Download Prisoner's Dilemma example](https://github.com/JATOS/JATOS_examples/raw/master/examples/prisoner's_dilemma.zip)

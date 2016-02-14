@@ -1,5 +1,9 @@
 If you wrote an example study that you'd like to share, please feel free to [[Contact us]] and we'll include it in this page!
 
+You can easily import/export study in JATOS. There is an 'Import Study' button in the header of each page and each study has an 'Export Study' button hidden under the 'More' button.
+
+<b>If you have trouble exporting a study and are using Safari, check [this troubleshooting tip](https://github.com/JATOS/JATOS/wiki/Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers).</b>
+
 ## Hello World Example
 
 Everything starts with a Hello World!
@@ -59,3 +63,11 @@ An example of a (slightly different) use of JATOS. Here, we're not collecting pa
 **Needs JATOS version 1.1.11 or newer**
 
 [Download Data Visualization example](https://github.com/JATOS/JATOS_examples/raw/master/examples/data_visualization_-_example.zip)
+
+## Prisoner's Dilemma Group Study Example 
+
+This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma) to show the group study feature of JATOS where two workers interact with each other in the same study run.
+
+**Needs JATOS version 2.1.1 or newer**
+
+[Download Prisoner's Dilemma example](https://github.com/JATOS/JATOS_examples/raw/master/examples/prisoner's_dilemma.zip)

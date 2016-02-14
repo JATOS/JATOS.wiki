@@ -2,17 +2,30 @@
 
 Try reloading the browser. 
 
+### Export study not downloading a .zip in Safari browsers
+
+As a default, Safari automatically unzips every archive file after downloading it. When you export a study, JATOS zips your study together (study properties, all components, and all files like HTML, JavaScripts, images) and delivers it to your browser, who should save it in your local computer. Safari's default unzipping interferes with this. Follow [these instructions](http://support.argoworks.com/entries/25012881-My-Mac-automatically-unzips-downloaded-files-How-do-I-fix-this-) to prevent Safari's automatic unzip.
+
 ### JATOS fails to start?
 
 <b>(Or, if you are running Windows, do you get the message 'JATOS is already running. Press any key to continue'...)</b>
 
 This will happen if your computer crashed before you had the chance to close JATOS. 
 
+This is what you might see on a Mac Terminal if JATOS doesn't start:
+
+![jatos doesn't start](https://raw.githubusercontent.com/wiki/JATOS/JATOS/images/shell_start1.png)
+
 Close any open command prompt windows. Then look into your JATOS folder, and check if there's a file called 'RUNNING_PID'. Delete this file and try to start JATOS again. 
+
+Here is how it should look if JATOS started successfully:
+
+![jatos doesn't start](https://raw.githubusercontent.com/wiki/JATOS/JATOS/images/shell_start2.png)
+ 
 
 ### Read log file in the browser
 
-In a perfect world, JATOS always works smoothly and, when it doesn't, it describes the error in an error message. Unfortunately we aren't in a perfect world: every now and then something will go wrong and you might not get any clear error messages, or no message at all. In these (rare) cases, you can look into JATOS' log file to try to find what the problem might be.  
+In a perfect world, JATOS always works smoothly and, when it doesn't, it describes the problem in an error message. Unfortunately we aren't in a perfect world: every now and then something will go wrong and you might not get any clear error messages, or no message at all. In these (rare) cases, you can look into JATOS' log file to try to find what the problem might be.  
 
 The standard way to read the log file is directly on the server. You'll find your complete log file in `jatos_directory/logs/application.log`. Because JATOS is designed to avoid the command line interface, we offer a way to view your log file directly in your browser.
 

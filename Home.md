@@ -1,3 +1,5 @@
+# This is the wiki for JATOS 1
+
 JATOS (Just Another Tool for Online Studies) helps you setup and run your online studies on your own server.
 
 **New: Our [open access paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130834) came out in PLoS one!**

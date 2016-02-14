@@ -66,7 +66,7 @@ An example of a (slightly different) use of JATOS. Here, we're not collecting pa
 
 ## Prisoner's Dilemma Group Study Example 
 
-This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma). It's an example study to show the group study feature of JATOS. 
+This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/wiki/Prisoner%27s_dilemma) to show the group study feature of JATOS where two workers interact with each other in the same study run.
 
 **Needs JATOS version 2.1.1 or newer**
 

@@ -10,7 +10,7 @@ To get started in 4 steps, we recommend that you:
 
   The Basic Example Study will let you explore JATOS. 
 
-  1. Download the [Basic Example Study](examples/basic_example_study.zip). Don't unzip this file. 
+  1. Download the [Basic Example Study](https://github.com/JATOS/JATOS_examples/blob/master/examples/basic_example_study.zip). Don't unzip this file. 
 
   1. Import the zip file into JATOS. To do this, go to JATOS in your browser and click on **Import Study** in the header. A file manager window will pop up. Simply navigate to and select the .zip file you just downloaded.
 

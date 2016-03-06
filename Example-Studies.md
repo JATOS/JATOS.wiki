@@ -71,3 +71,11 @@ This is an implementation of the [Prisoner's Dilemma](https://en.wikipedia.org/w
 **Needs JATOS version 2.1.1 or newer**
 
 [Download Prisoner's Dilemma example](https://github.com/JATOS/JATOS_examples/raw/master/examples/prisoner's_dilemma.zip)
+
+## Snake Group Study Example 
+
+This is a variant of the [Snake game](https://en.wikipedia.org/wiki/Snake_(video_game)) in which one can play against several other players to show the group study feature of JATOS where several workers interact with each other in the same study run.
+
+**Needs JATOS version 2.1.1 or newer**
+
+[Download Snake Game example](https://github.com/JATOS/JATOS_examples/raw/master/examples/snake_game.zip)

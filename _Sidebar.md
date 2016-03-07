@@ -8,7 +8,7 @@
 
 **[[Installation]]**
 
-**[[Example Studies]]**
+**[Example Studies](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies)**
 
 **[[Contact us]]**
 

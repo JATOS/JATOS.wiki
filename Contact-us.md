@@ -10,5 +10,9 @@ If you would like to report a bug or suggest a new feature that could improve JA
 
 ### Email
 
-Or, if you prefer email, write to either jane.jatos@gmail.com or jonny.jatos@gmail.com.
+Or, if you prefer email
+
+elisa [dot] filevich [at] gmail [dot] com
+
+lange [dot] kristian [at] gmail [dot] com
 

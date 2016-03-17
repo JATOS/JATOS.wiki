@@ -16,7 +16,7 @@ So you still want to go on? Then follow the list:
 
 1. Press the button
 
-    [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/releases/tag/v1.1.11-beta)
+    [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/releases/tag/v2.1.3-alpha)
 
     (The button tells Heroku to deploy the latest JATOS release on GitHub to your Heroku account.)
 

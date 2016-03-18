@@ -24,7 +24,7 @@ To get started in 4 steps, we recommend that you:
 
   _Here's a screenshot of a study's results view:_
 
-![GUI screenshot](https://github.com/JATOS/JATOS_docs_v2/wiki/images/Results Screenshot.png)
+![GUI screenshot](images/Results Screenshot.png)
 
 ## Play around
 

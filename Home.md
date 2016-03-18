@@ -6,7 +6,7 @@ JATOS 2 allows you to [run group studies](Example-Group-Studies), where multiple
  
 You can read [open access paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130834) for the basics, but this wiki contains up-to-date information about the new group feature. 
 
-![GUI Screenshot](https://github.com/JATOS/JATOS_docs_v1/wiki/images/Home screenshot.png)
+![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Home screenshot.png)
 
 ### JATOS at a glance: 
 * Run studies on your **own server**. This means that you keep complete control over who can access your result data. (It's NSA-safe!)

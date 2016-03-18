@@ -1,4 +1,4 @@
-**This is the wiki for JATOS 2 - Are you looking for the Wiki of [JATOS 1.x](https://github.com/JATOS/JATOS/wiki/Home)?**
+**This is the wiki for JATOS 2 - Are you looking for the Wiki of [JATOS 1.x](https://github.com/JATOS/JATOS_docs_v1/wiki/Home)?**
 
 JATOS (Just Another Tool for Online Studies) helps you setup and run your online studies on your own server.
 

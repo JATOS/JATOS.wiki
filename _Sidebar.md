@@ -1,12 +1,10 @@
 **[[Home]]**
 
-**[[NEW!! Run Group Studies]]**
+**[[Installation]]**
 
 **[[Get Started]]**
 
-**[[After Getting Started]]**
-
-**[[Installation]]**
+**[[Set up your own studies]]**
 
 **[Example Studies](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies)**
 
@@ -15,30 +13,41 @@
 ***
 **_Beyond the basics_**
 
-**[[Run your study (Worker types)]]**
+**[[Run your Study with Batch Manager & Worker Setup]]**
 
-**[[Connect to Mechanical Turk]]**
+**[[Worker Types]]**
 
-**[[Data Privacy]]**
+**[[Two Types of Session Data]]**
 
 **[[Mandatory lines in your components' HTML]]**
 
-**[[jatos.js]]**
+**[[jatos.js Reference]]**
 
 **[[jsPsych and JATOS]]**
 
-**[[Tips-&-Tricks]]**
+**[[Tips & Tricks]]**
+
+**[[Connect to Mechanical Turk]]**
 
 **[[Troubleshooting]]**
 
 **[[Update JATOS]]**
 
+**[[Data Privacy]]**
+
+***
+**_Group Studies_**
+
+**[[Example Group Studies]]**
+
+**[[Group Study Properties]]**
+
+**[[Write Your Own Group Studies]]**
+
 ***
 **_For admins_**
 
 **[[JATOS on a server]]**
-
-**[[JATOS in the cloud]]**
 
 **[[Configure the assets root folder]]**
 

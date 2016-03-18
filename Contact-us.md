@@ -10,9 +10,9 @@ If you would like to report a bug or suggest a new feature that could improve JA
 
 ### Email
 
-Or, if you prefer email
+Or, if you prefer email, write to either:
 
-elisa [dot] filevich [at] gmail [dot] com
+elisa [dot] filevich [at] gmail [dot] com 
 
 lange [dot] kristian [at] gmail [dot] com
 

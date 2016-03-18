@@ -1,4 +1,4 @@
-To publish your studies you have to make JATOS accessible from the Internet. For this you now have two possibilities: First you can install [JATOS on a server](https://github.com/JATOS/JATOS/wiki/JATOS-on-a-server). The second possibility which is described in this page is to deploy it 'in the cloud' or more precise on a **platform as a service** (PaaS).
+To publish your studies you have to make JATOS accessible from the Internet. For this you now have two possibilities: First you can install [JATOS on a server](JATOS-on-a-server). The second possibility which is described in this page is to deploy it 'in the cloud' or more precise on a **platform as a service** (PaaS).
 
 [Heroku](https://www.heroku.com/home) is a cloud application platform aka platform as a service (PaaS) – a way of deploying web apps. JATOS should in principle work on other PaaS (like Clever Cloud or Amazon) too but we've just had enough time to test it with Heroku.
 
@@ -16,7 +16,7 @@ So you still want to go on? Then follow the list:
 
 1. Press the button
 
-    [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/releases/tag/v2.1.4-alpha)
+    [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/JATOS/JATOS/releases/tag/v2.1.2-alpha)
 
     (The button tells Heroku to deploy the latest JATOS release on GitHub to your Heroku account.)
 

@@ -18,7 +18,7 @@ To imitate a run from **MTurk's Sandbox**, use any arbitrary values in the query
 
 Each Study bar has a button that toggles between the  'Unlocked' and 'Locked' states. Locking a study prevents changes to its (or any of its components') properties, change the order of components, etc. 
 
-![GUI screenshot](https://github.com/JATOS/JATOS/wiki/images/Screen Shot 2015-04-27 at 16.25.55.png)
+![GUI screenshot](images/Screen Shot 2015-04-27 at 16.25.55.png)
 
 ### Do a General Single Run more than once in the same browser 
 
@@ -26,9 +26,9 @@ The problem here is that a General Single Run is intended to work only once in t
 
 ### Access assets without running a study
 
-With JATOS it's also possible to access files in a normal way - without running a study. In more technical terms: JATOS can be used as a simple HTTP server. You can access any file that is in one of your study asset folders by using the prefix `study_assets`. It can be an HTML file, a text, or an MP3 file - whatever. E.g. if you want to publish a file `my_public_result_data.txt` and you have it in the study asset folder `my_study_folder`and your domain name is `my_domain` than you can access it via the URL `http://my_domain/study_assets/my_study_folder/my_public_result_data.txt`. This might look familiar since this exactly the way any CSS or JavaScript is loaded in the beginning of a component's HTML file.
+With JATOS it's also possible to access files in a normal way - without running a study. In more technical terms: JATOS can be used as a simple HTTP server. You can access any file that is in one of your study asset folders by using the prefix `study_assets`. It can be an HTML file, a text, or an MP3 file - whatever. For example, if you want to publish a file `my_public_result_data.txt` and you have it in the study asset folder `my_study_folder`and your domain name is `my_domain` then you can access it via the URL `http://my_domain/study_assets/my_study_folder/my_public_result_data.txt`. This path might look familiar:  it's exactly the way any CSS or JavaScript is loaded in the beginning of a component's HTML file.
 
-We use this feature in the [Data Visualization example](https://github.com/JATOS/JATOS/wiki/Example-Studies#data-visualization-example-with-highcharts) to give people access to a JavaScript that will display results data (but doesn't store anything).
+We use this feature in the [Data Visualization example](Example-Studies#data-visualization-example-with-highcharts) to give people access to a JavaScript that will display results data (but doesn't store anything).
 
 **A word of caution**: Every file within your study assets folders is public. If someone knows the names of your files they can easily access them from everywhere. **So, if you don't want others to access your files (e.g. private data), do not put them into the study asset folders**.
 

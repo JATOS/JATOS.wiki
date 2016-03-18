@@ -2,7 +2,7 @@
 
 **JATOS runs on MacOS X, MS Windows and Linux**
 
-There are three possible ways to install JATOS: locally,  on a server, or in the cloud. This page explains the local installation.
+There are two possible ways to install JATOS: locally or on a server. This page explains the local installation.
 
 A local installation is straightforward, can be done on any computer and requires no internet connection to run. This should be good enough to get you started and try out JATOS.   
 

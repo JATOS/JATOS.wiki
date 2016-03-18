@@ -3,7 +3,7 @@
 ## Set up group studies
 
 First and common to all group setups is to check the Group study checkbox in the study properties. 
-![Groups property](https://github.com/JATOS/JATOS_docs_v2/wiki/images/Study_properties_group.png)
+![Groups property](images/Study_properties_group.png)
 
 
 If the Group property is checked, JATOS will assign workers into groups. We'll describe some group properties that you can use to tweak according to whether you want to keep control over worker assignment, or you give JATOS full control.
@@ -31,7 +31,7 @@ If in a batch you set the _Max total worker_ to 2 and leave the other two Max pa
 
 Say you want to have 3 groups with 2 workers each. You want to leave it to JATOS which workers are paired together. Then, set _Max total workers_ to 6 and both _Max active members_ and _Max total members_ to 2 (remember that these numbers apply to each group separately). Create your 6 workers in the Worker Setup (or use a General Single link) and distribute your link(s) to your workers.
 
-The first two scenarios may apply e.g. if you are running the ![Prisoners example](https://github.com/JATOS/JATOS_docs_v2/wiki/images/prisoners example.png)
+The first two scenarios may apply e.g. if you are running the ![Prisoners example](images/prisoners example.png)
 
 ### Scenario 3: One open world
 
@@ -45,4 +45,4 @@ Say you want to have two groups, each with unlimited workers, but you want to ha
 
 We want three groups. In each group we allow max 3 members at the same time. Altogher there shouldn't be more then 10 workers per group. Translated to the batch properties this would mean: _Max active members_ = 3 and _Max total members_ = 10. If you want you can set _Max total members_ to 30 but it's not necessary.
 
-![Snake example](https://github.com/JATOS/JATOS_docs_v2/wiki/images/snake example.png)
+![Snake example](images/snake example.png)

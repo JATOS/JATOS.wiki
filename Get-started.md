@@ -34,7 +34,7 @@ Maybe you want to play around and change things a little bit:
 * The HTML (including JavaScript) and CSS files will be in the path: `/path_to_my_JATOS/study_assets_root/basic_example_study`. These are the files that specify what each component does, which data are stored, etc. They are the files that actually run your study, so make sure you can locate them.  
 
 _Here's a screenshot of a component's properties view:_
-![GUI screenshot](https://github.com/JATOS/JATOS_docs_v2/wiki/images/Component properties screenshot.png)
+![GUI screenshot](images/Component properties screenshot.png)
 
 
  

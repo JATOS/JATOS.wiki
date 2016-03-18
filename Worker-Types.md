@@ -9,8 +9,8 @@ These are external workers that can **only run the study once**.
 You send a _Personal Single_ link to workers that you contact individually. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym). 
 Personalized single links with single access are useful in small studies, where it's feasible to contact each worker individually, or (e.g.) you want to be able to pair up several results (either from the same or different studies) in a longitudinal design.  
 
-![GUI Screenshot](https://github.com/JATOS/JATOS_docs_v2/wiki/images/Screenshot from 2016-03-12 16:55:22.png)
-![GUI Screenshot](https://github.com/JATOS/JATOS_docs_v2/wiki/images/Screenshot from 2016-03-12 16:55:52.png)
+![GUI Screenshot](images/Screenshot from 2016-03-12 16:55:22.png)
+![GUI Screenshot](images/Screenshot from 2016-03-12 16:55:52.png)
 
 ### Personal Multiple Worker (personal with multiple access)
 These are external workers that **can run a study as many times as they want**. You could send _Personal Multiple_ links to your pilot workers. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym).

@@ -1,6 +1,6 @@
 ## Writing JavaScripts for group studies
 
-Like with all other JavaScript for JATOS components you use jatos.js to handle group studies. jatos.js provides functions to join or leave groups and to send messages to a single group member or all members.
+Group studies differ from single-worker studies simply in that the JavaScript need to handle groups and communications between members. The jatos.js library provides some useful functions, that will make a worker join or leave a group and let them communicate with other group members.
 
 If you like to dive right into jatos.js' reference:
 * [jatos.js functions for group studies](jatos.js-Reference#functions-for-group-studies)
@@ -11,7 +11,7 @@ If you like to dive right into jatos.js' reference:
 
 In group studies the internal communication is done via group channels. Group channels in turn use [WebSockets](https://en.wikipedia.org/wiki/WebSocket). WebSockets are supported by [all modern browsers](http://caniuse.com/#feat=websockets). 
 
-Luckily jatos.js is handling the opening and closing of group channels so you don't have to care for them while writing components. But it is important to know the difference between joining a group and opening a group channel.
+To write the JavaScripts for a group study, you should know the difference between joining a group and opening a group channel. (Although jatos.js opens and closes all necessary group channels so you don't have to care for them directly while writing components.) 
 
 **Group assignments are kept until jatos.js is explicitly told to leave the group (or the study run is finished) - even over changing components or page reloads.**
 

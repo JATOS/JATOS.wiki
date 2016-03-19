@@ -31,7 +31,7 @@ Notice that by calling _[jatos.joinGroup](jatos.js-Reference#jatosjoingroupcallb
 
 ### Reassigning to a different group
 
-Say you are already in a group and you call _jatos.leaveGroup_ and afterwards _jatos.joinGroup_. JATOS might just assign you to the same group again. But sometimes it's necessary to change the group. For theses occasions exists [_jatos.reassignGroup_](jatos.js-Reference#jatosreassigngroup). Anyway if JATOS can't find another group (because the group properties doesn't allow it) it might still assign you into the same group.
+Say you are already in a group and you call _jatos.leaveGroup_ and afterwards _jatos.joinGroup_. JATOS might just assign you to the same group again. But sometimes it's necessary to change the group. For theses occasions exists [_jatos.reassignGroup_](jatos.js-Reference#jatosreassigngrouponsuccess-onfail). Anyway if JATOS can't find another group (because the group properties doesn't allow it) it might still assign you into the same group.
  
 For sending messages between group members and for communication between the JATOS server and jatos.js JATOS uses 
 

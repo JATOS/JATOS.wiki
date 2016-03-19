@@ -1,9 +1,11 @@
 ## Writing JavaScripts for group studies
-For group studies, you can use the jatos.js functions that will allow you to get workers to join, quit or switch groups,  and send messages to a single or all workers [LINK TO JATOS.JS SUBSECTION]
 
-[Group variables](jatos.js-Reference#group-variables)
-[Group session](jatos.js-Reference#groups-session-data)
-[Functions for group studies](jatos.js-Reference#functions-for-group-studies)
+Like with all other JavaScript for JATOS components you use jatos.js to handle group studies. jatos.js provides functions to join or leave groups and to send messages to a single group member or all members.
+
+Group study's corresponding parts of jatos.js reference:
+* [Functions for group studies](jatos.js-Reference#functions-for-group-studies)
+* [Group variables](jatos.js-Reference#group-variables)
+*[Group session](jatos.js-Reference#groups-session-data)
 
 ## Messaging between group members
 You can allow messaging in two different ways: direct messaging between group members and via the [Group Session Data].

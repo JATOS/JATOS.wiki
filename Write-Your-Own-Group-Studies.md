@@ -5,7 +5,7 @@ Like with all other JavaScript for JATOS components you use jatos.js to handle g
 Group study's corresponding parts of jatos.js reference:
 * [Functions for group studies](jatos.js-Reference#functions-for-group-studies)
 * [Group variables](jatos.js-Reference#group-variables)
-*[Group session](jatos.js-Reference#groups-session-data)
+* [Group session](jatos.js-Reference#groups-session-data)
 
 ## Messaging between group members
 You can allow messaging in two different ways: direct messaging between group members and via the [Group Session Data].

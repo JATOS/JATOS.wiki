@@ -3,9 +3,9 @@
 Like with all other JavaScript for JATOS components you use jatos.js to handle group studies. jatos.js provides functions to join or leave groups and to send messages to a single group member or all members.
 
 Group study's corresponding parts of jatos.js reference:
-* [Functions for group studies](jatos.js-Reference#functions-for-group-studies)
-* [Group variables](jatos.js-Reference#group-variables)
-* [Group session](jatos.js-Reference#groups-session-data)
+* [jatos.js functions for group studies](jatos.js-Reference#functions-for-group-studies)
+* [jatos.js group variables](jatos.js-Reference#group-variables)
+* [jatos.js group session](jatos.js-Reference#groups-session-data)
 
 ## Messaging between group members
 You can allow messaging in two different ways: direct messaging between group members and via the [Group Session Data].

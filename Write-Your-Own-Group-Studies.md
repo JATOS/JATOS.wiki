@@ -18,15 +18,16 @@ Luckily jatos.js is handling the opening and closing of group channels so you do
 Let us have a look at a typical JATOS group study run:
 
 1. Component
-  * _jatos.joinGroup_ -> joins group and opens group channel
+  * _jatos.joinGroup(jatos.js-Reference#jatosjoingroupcallbacks)_ -> joins group and opens group channel
   * _jatos.nextComponent_ -> closes group channel and jumps to next component
 2. Component
-  * _jatos.joinGroup_ -> opens group channel in the **same group**
+  * _jatos.joinGroup(jatos.js-Reference#jatosjoingroupcallbacks)_ -> opens group channel in the **same group**
   * _jatos.nextComponent_ -> closes group channel and jumps to next component
 3. Component
-  * _jatos.joinGroup_ -> opens group channel **same group**
+  * _jatos.joinGroup(jatos.js-Reference#jatosjoingroupcallbacks)_ -> opens group channel **same group**
   * _jatos.endStudy_ -> closes group channel, leaves group, ends component, and ends study
 
+Notice that by calling _jatos.joinGroup_ in the second and third component JATOS does not let you join a new group and just opens a new group channel with the already joined group. If you want to leave a group you have to use the function [_jatos.leaveGroup_](jatos.js-Reference#jatosleavegrouponsuccess-onerror).
 For sending messages between group members and for communication between the JATOS server and jatos.js JATOS uses 
 
 group channel

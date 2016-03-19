@@ -37,11 +37,16 @@ Say you are already in a group and you call _jatos.leaveGroup_ and afterwards _j
 
 Sometimes you want to stay with the group like it is in the moment and don't let new members join - although it would be allowed according to the group properties. For example in the [Prisoner's Example study](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#prisoners-dilemma-group-study-example) after the group is assembled in some waiting room component it is necessary to keep the two members as it is. Even if one of the members leaves in the middle of the game JATOS shouldn't just assign a new member. To do this call jatos.js' function [_jatos.setGroupFixed_](jatos.js-Reference#jatossetgroupfixed).
 
-## Messaging between group members
-You can allow messaging in two different ways: direct messaging between group members and via the [Group Session Data].
+## Communication between group members
 
-1. Members can send direct messages with the jatos.XXXX and jatos.YYYY functions. 
-Direct messaging is fast but (relatively) unreliable. Now and then, individual messages might not reach some members. Thus, direct messaging is useful for (e.g.) a Snake game, where each snake's coordinates are sent often, so dropping a couple of steps will most likely go unnoticed. 
+JATOS provides two ways for communicating within the group: direct messaging between group members or via the group session.
 
-2. Members can set the Group Session Data with the jatos.ZZZZZ function. 
-The Group Session Data is stored **temporarily** in the database, while the group is active. This is a reliable method, that is even resistant to a member reloading the page (or temporarily losing internet connection). This is useful for (e.g.) the Prisoner's Dilemma study, where it is important that each message reaches its target.  
+### Direct messaging
+Members can send direct messages to other members of the same group with the [_jatos.sendGroupMsg_](jatos.js-Reference#jatossendgroupmsgmsg) and [_jatos.sendGroupMsgTo_](jatos.js-Reference#jatossendgroupmsgtorecipient-msg) functions. This way of communication is fast but tends to be less reliable in case of an unstable network connection. For example the Snake example uses direct messaging to constantly send the coordinates of the snakes. For this the message delivery has to be fast and if a couple of coordinates are missing the game isn't interrupted (just a little stutter).
+
+### Group session
+Members can set the group session data with the [_jatos.setGroupSessionData_](jatos.js-Reference#jatossetgroupsessiondatagroupsessiondata-onerror) function. At any time the group session data are available in [_jatos.groupSessionData_](jatos.js-Reference#groups-session-data). The group session data are stored in JATOS database, while the group is active and deleted when the group is finished. This communication via group session is more reliable. If one member has an unstable internet connection or does a page reload, the group session will be automatically restored after the member reopens the group channel. On the other side this way is slower than direct messaging. 
+
+ 
+
+ This is a reliable method, that is even resistant to a member reloading the page (or temporarily losing internet connection). This is useful for (e.g.) the Prisoner's Dilemma study, where it is important that each message reaches its target.  

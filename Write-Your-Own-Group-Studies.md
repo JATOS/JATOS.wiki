@@ -14,14 +14,14 @@ In group studies the internal communication is done via group channels. Group ch
 Luckily jatos.js is handling the opening and closing of group channels so you don't have to care for them while writing components. But it is important to know the difference between joining a group and opening a group channel.
 
 1. Component
-* jatos.joinGroup -> joins group and opens group channel
-* jatos.nextComponent -> close group channel and jump to next component
+  * jatos.joinGroup -> joins group and opens group channel
+  * jatos.nextComponent -> close group channel and jump to next component
 2. Component
-* jatos.joinGroup -> opens group channel (same group)
-* jatos.nextComponent -> close group channel and jump to next component
+  * jatos.joinGroup -> opens group channel (same group)
+  * jatos.nextComponent -> close group channel and jump to next component
 3. Component
-* jatos.joinGroup -> opens group channel (same group)
-* jatos.endStudy -> close group channel, leave group, end component, and end study
+  * jatos.joinGroup -> opens group channel (same group)
+  * jatos.endStudy -> close group channel, leave group, end component, and end study
 
 For sending messages between group members and for communication between the JATOS server and jatos.js JATOS uses 
 

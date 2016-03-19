@@ -15,17 +15,17 @@ Luckily jatos.js is handling the opening and closing of group channels so you do
 
 **Group assignments are kept until jatos.js is explicitly told to leave the group (or the study run is finished) - even over changing components or page reloads.**
 
-Let us have a look at a typical JATOS study run:
+Let us have a look at a typical JATOS group study run:
 
 1. Component
   * _jatos.joinGroup_ -> joins group and opens group channel
-  * _jatos.nextComponent_ -> close group channel and jump to next component
+  * _jatos.nextComponent_ -> closes group channel and jumps to next component
 2. Component
-  * _jatos.joinGroup_ -> opens group channel (same group)
-  * _jatos.nextComponent_ -> close group channel and jump to next component
+  * _jatos.joinGroup_ -> opens group channel in the **same group**
+  * _jatos.nextComponent_ -> closes group channel and jumps to next component
 3. Component
-  * _jatos.joinGroup_ -> opens group channel (same group)
-  * _jatos.endStudy_ -> close group channel, leave group, end component, and end study
+  * _jatos.joinGroup_ -> opens group channel **same group**
+  * _jatos.endStudy_ -> closes group channel, leaves group, ends component, and ends study
 
 For sending messages between group members and for communication between the JATOS server and jatos.js JATOS uses 
 

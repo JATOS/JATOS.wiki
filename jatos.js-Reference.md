@@ -184,7 +184,7 @@ Posts study session data back to the JATOS server. This function is called autom
  * _param {optional Function} complete_ - Function to be called after this function is finished
 
 
-## Functions handling the group
+## Functions for group studies
 
 ###`jatos.joinGroup(callbacks)`
 

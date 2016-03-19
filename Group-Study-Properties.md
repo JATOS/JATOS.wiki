@@ -41,6 +41,6 @@ This scenario is basically the opposite of the first one. By limiting neither th
 
 ### Scenario 4: Two open worlds with limited active members
 
-Say you want to have groups with maximum 3 members each interacting at the same time. But you neither want to limit the number of groups nor the total number of members per group. Workers can join a group and leave a group - the only constraint is the max members per group at any given time. This way each group can have a flow of workers joining and leaving. To set up this just use one batch, set the _Max active members_ to 3, and leave _Max total worker_ and _Max total members_ unlimited. Then choose the workers that fits the best.
+Say you want to have groups with maximum 3 members each interacting at the same time. But you neither want to limit the number of groups nor the total number of members per group. Workers can join a group and leave a group - the only constraint is the maximum members per group at any given time. This way each group can have a flow of workers joining and leaving. To set up this just use one batch, set the _Max active members_ to 3, and leave _Max total worker_ and _Max total members_ unlimited. Then choose the workers that fits the best.
 
 ![Snake example](images/snake example.png)

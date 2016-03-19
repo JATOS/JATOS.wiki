@@ -18,7 +18,7 @@ Luckily jatos.js is handling the opening and closing of group channels so you do
 Let us have a look at a typical JATOS study run:
 
 1. Component
-  * _jatos.joinGroup_-> joins group and opens group channel
+  * _jatos.joinGroup_ -> joins group and opens group channel
   * _jatos.nextComponent_ -> close group channel and jump to next component
 2. Component
   * _jatos.joinGroup_ -> opens group channel (same group)

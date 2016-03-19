@@ -31,7 +31,9 @@ If in a batch you set the _Max total worker_ to 2 and leave the other two Max pa
 
 Say you want to have 3 groups with 2 workers each. You want to leave it to JATOS which workers are paired together. Then, set _Max total workers_ to 6 and both _Max active members_ and _Max total members_ to 2 (remember that these numbers apply to each group separately). Create your 6 workers in the Worker Setup (or use a General Single link) and distribute your link(s) to your workers.
 
-The first two scenarios may apply e.g. if you are running the ![Prisoners example](images/prisoners example.png)
+![Prisoners example](images/prisoners example.png)
+
+The first two scenarios may apply e.g. if you are running the [Prisoner's Dilemma Example Study](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#prisoners-dilemma-group-study-example).
 
 ### Scenario 3: One open world
 

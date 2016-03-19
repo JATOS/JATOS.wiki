@@ -41,10 +41,6 @@ This scenario is basically the opposite of the first one. By limiting neither th
 
 ### Scenario 4: Two open worlds with limited active members
 
-Say you want to have two groups, each with unlimited workers, but you want to have a maximum of 20 members _simultaneously_ interacting in each group. To do this, set up two batches - one for each group. In the batch properties, leave the _Max total worker_ and the _Max total members_ unlimited. Set _Max active members_ to 20. Now choose the workers, e.g. one General Single worker for each of the two batches. (SCENARIOS 4 and 5 ARE NOT CLEAR. WHAT'S THE DIFFERENCE?)
-
-### Scenario 5: A mix of everything
-
-We want three groups. In each group we allow max 3 members at the same time. Altogher there shouldn't be more then 10 workers per group. Translated to the batch properties this would mean: _Max active members_ = 3 and _Max total members_ = 10. If you want you can set _Max total members_ to 30 but it's not necessary.
+Say you want to have groups with maximum 3 members each interacting at the same time. But you neither want to limit the number of groups nor the total number of members per group. Workers can join a group and leave a group - the only constraint is the max members per group at any given time. This way each group can have a flow of workers joining and leaving. To set up this just use one batch, set the _Max active members_ to 3, and leave _Max total worker_ and _Max total members_ unlimited. Then choose the workers that fits the best.
 
 ![Snake example](images/snake example.png)

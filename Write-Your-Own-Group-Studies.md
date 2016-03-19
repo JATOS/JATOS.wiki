@@ -2,10 +2,41 @@
 
 Like with all other JavaScript for JATOS components you use jatos.js to handle group studies. jatos.js provides functions to join or leave groups and to send messages to a single group member or all members.
 
-If you like to dive right into jatos.js reference:
+If you like to dive right into jatos.js' reference:
 * [jatos.js functions for group studies](jatos.js-Reference#functions-for-group-studies)
 * [jatos.js group variables](jatos.js-Reference#group-variables)
 * [jatos.js group session](jatos.js-Reference#groups-session-data)
+
+### Some internals
+
+In group studies the internal communication is done via group channels. Group channels in turn use (WebSockets)[https://en.wikipedia.org/wiki/WebSocket]). WebSockets are supported by (all modern browsers([http://caniuse.com/#feat=websockets]. 
+
+Luckily jatos.js is handling the opening and closing of group channels so you don't have to care for them while writing components. But it is important to know the difference between joining a group and opening a group channel.
+
+1. Component
+* jatos.joinGroup -> joins group and opens group channel
+* jatos.nextComponent -> close group channel and jump to next component
+2. Component
+* jatos.joinGroup -> opens group channel (same group)
+* jatos.nextComponent -> close group channel and jump to next component
+3. Component
+* jatos.joinGroup -> opens group channel (same group)
+* jatos.endStudy -> close group channel, leave group, end component, and end study
+
+For sending messages between group members and for communication between the JATOS server and jatos.js JATOS uses 
+
+group channel
+websocket
+
+joining, leaving
+groupResultId
+groupMemberId
+Member of a group - open group channel
+reassigning
+
+group state
+fixed
+
 
 ## Messaging between group members
 You can allow messaging in two different ways: direct messaging between group members and via the [Group Session Data].

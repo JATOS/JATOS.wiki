@@ -12,3 +12,6 @@ So you could:
 1. In both browsers click through the introduction until you arrive in the waiting room. Press 'Join' and afterwards 'Ready'.
 1. Voilà! You'll see two snakes moving around: your own and the one from the other worker (running in the other browser). 
 
+Further reading about group studies:
+* [[Group Study Properties]]
+* [[Write Your Own Group Studies]]

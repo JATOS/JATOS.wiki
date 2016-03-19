@@ -7,7 +7,7 @@ If you like to dive right into jatos.js' reference:
 * [jatos.js group variables](jatos.js-Reference#group-variables)
 * [jatos.js group session](jatos.js-Reference#groups-session-data)
 
-## Some internals
+## Joining a group and group channels
 
 In group studies the internal communication is done via group channels. Group channels in turn use [WebSockets](https://en.wikipedia.org/wiki/WebSocket). WebSockets are supported by [all modern browsers](http://caniuse.com/#feat=websockets). 
 
@@ -29,9 +29,9 @@ Let us have a look at a typical JATOS group study run:
 
 Notice that by calling _[jatos.joinGroup](jatos.js-Reference#jatosjoingroupcallbacks)_ in the second and third component JATOS does not let you join a new group but just opens a group channel with the already joined group. If you want to leave a group you have to use the function [_jatos.leaveGroup_](jatos.js-Reference#jatosleavegrouponsuccess-onerror).
 
-### Reassigning to a different group
+## Reassigning to a different group
 
-Say you are already in a group and you call _jatos.leaveGroup_ and afterwards _jatos.joinGroup_. JATOS might just assign you to the same group again. But sometimes it's necessary to change the group. For theses occasions exists [_jatos.reassignGroup_](jatos.js-Reference#jatosreassigngrouponsuccess-onfail). Anyway if JATOS can't find another group (because the group properties doesn't allow it) it might still assign you into the same group.
+Say you are already in a group and you call _jatos.leaveGroup_ and afterwards _jatos.joinGroup_. JATOS might just assign you to the same group again. But sometimes it's necessary to change the group. For theses occasions exists [_jatos.reassignGroup_](jatos.js-Reference#jatosreassigngrouponsuccess-onfail). Anyway if JATOS can't find another group (because the group properties doesn't allow it) it might still assign you into the same group again.
  
 For sending messages between group members and for communication between the JATOS server and jatos.js JATOS uses 
 

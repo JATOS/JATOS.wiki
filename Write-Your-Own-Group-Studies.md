@@ -27,7 +27,7 @@ Let us have a look at a typical JATOS group study run:
   * _jatos.joinGroup_ -> opens group channel **same group**
   * _jatos.endStudy_ -> closes group channel, leaves group, ends component, and ends study
 
-Notice that by calling _[jatos.joinGroup](jatos.js-Reference#jatosjoingroupcallbacks)_ in the second and third component JATOS does not let you join a new group but just opens a a group channel with the already joined group. If you want to leave a group you have to use the function [_jatos.leaveGroup_](jatos.js-Reference#jatosleavegrouponsuccess-onerror).
+Notice that by calling _[jatos.joinGroup](jatos.js-Reference#jatosjoingroupcallbacks)_ in the second and third component JATOS does not let you join a new group but just opens a group channel with the already joined group. If you want to leave a group you have to use the function [_jatos.leaveGroup_](jatos.js-Reference#jatosleavegrouponsuccess-onerror).
 
 ### Reassigning to a different group
 

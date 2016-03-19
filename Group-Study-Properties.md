@@ -33,7 +33,7 @@ Say you want to have 3 groups with 2 workers each. You want to leave it to JATOS
 
 ![Prisoners example](images/prisoners example.png)
 
-The first two scenarios may apply e.g. if you are running the [Prisoner's Dilemma Example Study](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#prisoners-dilemma-group-study-example).
+The first two scenarios may apply to the [Prisoner's Dilemma Example Study](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#prisoners-dilemma-group-study-example).
 
 ### Scenario 3: One open world
 

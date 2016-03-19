@@ -9,7 +9,7 @@ If you like to dive right into jatos.js' reference:
 
 ### Some internals
 
-In group studies the internal communication is done via group channels. Group channels in turn use (WebSockets)[https://en.wikipedia.org/wiki/WebSocket]). WebSockets are supported by (all modern browsers([http://caniuse.com/#feat=websockets]. 
+In group studies the internal communication is done via group channels. Group channels in turn use [WebSockets](https://en.wikipedia.org/wiki/WebSocket). WebSockets are supported by [all modern browsers](http://caniuse.com/#feat=websockets). 
 
 Luckily jatos.js is handling the opening and closing of group channels so you don't have to care for them while writing components. But it is important to know the difference between joining a group and opening a group channel.
 

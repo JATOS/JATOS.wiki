@@ -49,4 +49,4 @@ Members can set the group session data with the [_jatos.setGroupSessionData_](ja
 
  
 
- This is a reliable method, that is even resistant to a member reloading the page (or temporarily losing internet connection). This is useful for (e.g.) the Prisoner's Dilemma study, where it is important that each message reaches its target.  
+ This is a reliable method, that is even resistant to a member reloading the page (or temporarily losing internet connection). This is useful for (e.g.) the [Prisoner's Example study](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#prisoners-dilemma-group-study-example), where it is important that each message reaches its target.  

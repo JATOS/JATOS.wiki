@@ -21,9 +21,11 @@ So here's how a typical JATOS group study run would look like:
 Component 1
   * _jatos.joinGroup_ -> joins group and opens group channel
   * _jatos.nextComponent_ -> closes group channel and jumps to next component
+
 Component 2
   * _jatos.joinGroup_ -> opens group channel in the **same group**
   * _jatos.nextComponent_ -> closes group channel and jumps to next component
+
 Component 3
   * _jatos.joinGroup_ -> opens group channel **same group**
   * _jatos.endStudy_ -> closes group channel, leaves group, ends component, and ends study

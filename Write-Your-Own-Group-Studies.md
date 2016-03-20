@@ -9,34 +9,30 @@ If you like to dive right into jatos.js' reference:
 
 ### Joining a group and opening group channels
 
-There are two important things to know when writing JavaScripts for a group study:
+There are two requisites for allowing group members to interact:
 
-1. In group studies the internal communication is done via group channels. Group channels in turn use [WebSockets](https://en.wikipedia.org/wiki/WebSocket). WebSockets are supported by [all modern browsers](http://caniuse.com/#feat=websockets). 
+1. Workers can only communicate with members of their own group. So, interacting workers must all join the same group. 
+**A worker will remain in a group until jatos.js is explicitly told to leave the group (or the study run is finished). This means that if a worker moves between components or reloads a page they will remain in the same group.** This feature makes groups much more robust. 
 
-2. **Group assignments are kept until jatos.js is explicitly told to leave the group (or the study run is finished) - even over changing components or page reloads.**
+1. Communication can only be done if a group channel is open. Although jatos.js opens and closes all necessary group channels so you don't have to care for them directly while writing components. Group channels in turn use [WebSockets](https://en.wikipedia.org/wiki/WebSocket). WebSockets are supported by [all modern browsers](http://caniuse.com/#feat=websockets). 
 
+So here's how a typical JATOS group study run would look like:
 
-, you should know about the difference between joining a group and opening a group channel. (Although jatos.js opens and closes all necessary group channels so you don't have to care for them directly while writing components.) 
-
-
-
-Let us have a look at a typical JATOS group study run:
-
-1. Component
+Component 1
   * _jatos.joinGroup_ -> joins group and opens group channel
   * _jatos.nextComponent_ -> closes group channel and jumps to next component
-2. Component
+Component 2
   * _jatos.joinGroup_ -> opens group channel in the **same group**
   * _jatos.nextComponent_ -> closes group channel and jumps to next component
-3. Component
+Component 3
   * _jatos.joinGroup_ -> opens group channel **same group**
   * _jatos.endStudy_ -> closes group channel, leaves group, ends component, and ends study
 
-Notice that by calling _[jatos.joinGroup](jatos.js-Reference#jatosjoingroupcallbacks)_ in the second and third component JATOS does not let you join a new group but just opens a group channel with the already joined group. If you want to leave a group you have to use the function [_jatos.leaveGroup_](jatos.js-Reference#jatosleavegrouponsuccess-onerror).
+Notice that by calling _[jatos.joinGroup](jatos.js-Reference#jatosjoingroupcallbacks)_ in the second and third component JATOS does not let workers join a new group but just opens a group channel in the already joined group. To make a worker leave a group,  use the function [_jatos.leaveGroup_](jatos.js-Reference#jatosleavegrouponsuccess-onerror).
 
 ### Reassigning to a different group
 
-Say you are already in a group and you call _jatos.leaveGroup_ and afterwards _jatos.joinGroup_. JATOS might just assign you to the same group again. But sometimes it's necessary to change the group. For theses occasions exists [_jatos.reassignGroup_](jatos.js-Reference#jatosreassigngrouponsuccess-onfail). Anyway if JATOS can't find another group (because the group properties doesn't allow it) it might still assign you into the same group again.
+To move a worker from one group to a different one, use [_jatos.reassignGroup_](jatos.js-Reference#jatosreassigngrouponsuccess-onfail). This function will make a worker leave their group and join a different one. If there is no other group (because the batch properties don't allow it) the worker will be sent to the same group.  
 
 ### Fixing a group
 
@@ -50,4 +46,4 @@ JATOS provides two ways for communicating within the group: direct messaging bet
 Members can send direct messages to other members of the same group with the [_jatos.sendGroupMsg_](jatos.js-Reference#jatossendgroupmsgmsg) and [_jatos.sendGroupMsgTo_](jatos.js-Reference#jatossendgroupmsgtorecipient-msg) functions. This way of communication is fast but tends to be less reliable in case of an unstable network connection. For example the [Snake example](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#snake-group-study-example) uses direct messaging to constantly send the coordinates of the snakes. For this the message delivery has to be fast and if a couple of coordinates are missing the game isn't interrupted (just a little stutter).
 
 ### Group session
-Members can set the group session data with the [_jatos.setGroupSessionData_](jatos.js-Reference#jatossetgroupsessiondatagroupsessiondata-onerror) function. At any time the group session data are available in the variable [_jatos.groupSessionData_](jatos.js-Reference#groups-session-data). The group session data are stored in JATOS database, while the group is active and deleted when the group is finished. This communication via group session is more reliable. If one member has an unstable internet connection or does a page reload, the group session will be automatically restored after the member reopens the group channel. On the other side this way is slower than direct messaging. For instance in the [Prisoner's Example study](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#prisoners-dilemma-group-study-example) it is important that each message reaches the other player. 
+Members can set the group session data with the [_jatos.setGroupSessionData_](jatos.js-Reference#jatossetgroupsessiondatagroupsessiondata-onerror) function. At any time the group session data are available in the variable [_jatos.groupSessionData_](jatos.js-Reference#groups-session-data). The group session data are stored in JATOS database **only while the group is active. It is deleted when the group is finished.** Communication via group session is slower, nut more reliable than group messaging. If one member has an unstable internet connection or does a page reload, the group session will be automatically restored after the member reopens the group channel. Workers communicate via de group session data in the [Prisoner's Example study](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#prisoners-dilemma-group-study-example), because it is important that each message reaches the other player. 

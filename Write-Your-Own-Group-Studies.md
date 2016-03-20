@@ -1,6 +1,6 @@
 ## Writing JavaScripts for group studies
 
-Group studies differ from single-worker studies simply in that the JavaScript need to handle groups and communications between members. The jatos.js library provides some useful functions, that will make a worker join or leave a group and let them communicate with other group members.
+Group studies differ from single-worker studies simply in that the JavaScript needs to handle groups and communications between members. The jatos.js library provides some useful functions for this.
 
 If you like to dive right into jatos.js' reference:
 * [jatos.js functions for group studies](jatos.js-Reference#functions-for-group-studies)

@@ -109,7 +109,7 @@ Logs an msg in the log of the JATOS installation.
 
 ###`jatos.addJatosIds(obj)`
 
-Convenience function that adds all [IDs](jatos.js-Reference#ids) (e.g. study ID, component ID, worker ID) to the given object.
+Convenience function that adds some [IDs](jatos.js-Reference#ids) (study ID, study title, component ID, component position, component title, worker ID, study result ID, component result ID, group result ID, group member ID) to the given object.
 * _param {Object} obj_ - Object to which the IDs will be added
 
 

@@ -34,7 +34,7 @@ Notice that by calling _[jatos.joinGroup](jatos.js-Reference#jatosjoingroupcallb
 
 ### Reassigning to a different group
 
-To move a worker from one group to a different one, use [_jatos.reassignGroup_](jatos.js-Reference#jatosreassigngrouponsuccess-onfail). This function will make a worker leave their group and join a different one. JATOS can only reassign to a different group if there is another group available. If there is no other group JATOS will not start a new group but put the worker into the same old group again.  
+To move a worker from one group to a different one, use [_jatos.reassignGroup_](jatos.js-Reference#jatosreassigngrouponsuccess-onfail). This function will make a worker leave their group and join a different one. JATOS can only reassign to a different group if there is another group available. If there is no other group JATOS will not start a new one but put the worker into the same old group again.  
 
 ### Fixing a group
 

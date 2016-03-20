@@ -7,13 +7,18 @@ If you like to dive right into jatos.js' reference:
 * [jatos.js group variables](jatos.js-Reference#group-variables)
 * [jatos.js group session](jatos.js-Reference#groups-session-data)
 
-### Joining a group and group channels
+### Joining a group and opening group channels
 
-In group studies the internal communication is done via group channels. Group channels in turn use [WebSockets](https://en.wikipedia.org/wiki/WebSocket). WebSockets are supported by [all modern browsers](http://caniuse.com/#feat=websockets). 
+There are two important things to know when writing JavaScripts for a group study:
 
-To write the JavaScripts for a group study, you should know the difference between joining a group and opening a group channel. (Although jatos.js opens and closes all necessary group channels so you don't have to care for them directly while writing components.) 
+1. In group studies the internal communication is done via group channels. Group channels in turn use [WebSockets](https://en.wikipedia.org/wiki/WebSocket). WebSockets are supported by [all modern browsers](http://caniuse.com/#feat=websockets). 
 
-**Group assignments are kept until jatos.js is explicitly told to leave the group (or the study run is finished) - even over changing components or page reloads.**
+2. **Group assignments are kept until jatos.js is explicitly told to leave the group (or the study run is finished) - even over changing components or page reloads.**
+
+
+, you should know about the difference between joining a group and opening a group channel. (Although jatos.js opens and closes all necessary group channels so you don't have to care for them directly while writing components.) 
+
+
 
 Let us have a look at a typical JATOS group study run:
 

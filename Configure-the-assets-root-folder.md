@@ -1,4 +1,4 @@
-All files belonging to a single study (including HTML, JavaScript and CSS files and images), called study assets, are stored within a folder, called study assets folder. Each study assets folder is a subfolder of the assets root folder. By default, this folder's path is `/path_to_JATOS/study_assets_root`.
+All files belonging to a single study (including HTML, JavaScript and CSS files and images), called study assets, are stored within a folder, called study assets folder. Each study assets folder is a subfolder of the assets root folder. By default, this folder's path is `/path_to_my_JATOS/study_assets_root`.
 
 The default path to the assets root folder is perfectly fine, but if you want you can change it, and it can be any path you like. The only constraint is that the user running JATOS should be allowed to read, write and execute all files in this folder. 
 

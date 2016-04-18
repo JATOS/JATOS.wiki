@@ -14,6 +14,11 @@ Check out the [[Mandatory lines in your components' HTML]] page to know what you
   
 If you are a newbie to HTML/JavaScript programming, there are LOADS of free and excellent tutorials online. Like [this one from the Kahn Academy](https://www.khanacademy.org/computing/computer-programming) or more searchable tutorials like the simple ones from the [w3 schools](http://www.w3schools.com/). In addition, [StackOverflow](http://stackoverflow.com/questions/tagged/html) is the best place to solve the problems that hundreds of others have encountered before.  
 
+### Import / Export of studies
+Usually you conveniently develop your study on your local computer where you have a local installation of JATOS. Then when you are ready to transfer it to your JATOS server just use the export and import buttons in your installations.
+1. In the GUI of your local installation press Export in the Study Toolbar. JATOS saves your study asset folder and some data about your study and it's components (mostly the properties) into a ZIP file and lets you download it. Leave the ZIP file as it is. If you have trouble with the export and you are using a Safari browser have a look into [this issue in our Troubleshooting section](Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers).
+1. In the GUI of your server installations press Import in the header. Select the ZIP. JATOS will upload and unpack your study.
+
 ### Decide how you're going to recruit your workers and generate the links
 Once you have your study running and have it on a server instance, you'll need to get your workers to access your study. Different types of workers might be allowed to run your study. You could, but you don't have to, recruit your workers [using MTurk](Connect-to-Mechanical-Turk). You could also generate direct links in the [Worker Setup](Run-your-study-(Worker-types)) to send to different workers. 
 

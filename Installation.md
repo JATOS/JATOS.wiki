@@ -2,11 +2,9 @@
 
 **JATOS runs on MacOS X, MS Windows and Linux**
 
-There are two possible ways to install JATOS: locally or on a server. This page explains the local installation.
+A local installation is straightforward. Usually you first develop your study with JATOS on a local computer. Then in a second step you bring it to a server installation of JATOS.
 
-A local installation is straightforward, can be done on any computer and requires no internet connection to run. This should be good enough to get you started and try out JATOS.   
-
-However, if you want to publish your study on Mechanical Turk (or make it accessible through the internet in any other way) you should install [JATOS on a server](JATOS-on-a-server) or [in the cloud](JATOS-in-the-cloud).
+With a local installation only you can access JATOS - with a server installation others can run your study via the internet. This is especially true if you want to publish your study on Mechanical Turk. A server installation can be on its [own server](JATOS-on-a-server) or [in the cloud](JATOS-in-the-cloud).
 
 **For convenience JATOS is available in a variant bundled with Java.**
 

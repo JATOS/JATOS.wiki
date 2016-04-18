@@ -10,7 +10,7 @@ There are two ways to create a new study:
 ### Write your own studies in JavaScript
 The most difficult part - though it's still easy! - is to learn to write your own study component scripts, using HTML, CSS and JavaScripts. 
 
-Check out the [[Mandatory lines in your components' HTML]] page to know what you absolutely must include in your scripts in order to let JATOS see them. Also check out the [[jatos.js]] library, that contains a set of very useful functions that you have to use to communicate with jatos (to e.g. submit and receive data).
+Check out the [[Mandatory lines in your components' HTML]] page to know what you absolutely must include in your scripts in order to let JATOS see them. Also check out the [[jatos.js Reference]] library, that contains a set of very useful functions that you have to use to communicate with jatos (to e.g. submit and receive data).
   
 If you are a newbie to HTML/JavaScript programming, there are LOADS of free and excellent tutorials online. Like [this one from the Kahn Academy](https://www.khanacademy.org/computing/computer-programming) or more searchable tutorials like the simple ones from the [w3 schools](http://www.w3schools.com/). In addition, [StackOverflow](http://stackoverflow.com/questions/tagged/html) is the best place to solve the problems that hundreds of others have encountered before.  
 

@@ -16,6 +16,7 @@ If you are a newbie to HTML/JavaScript programming, there are LOADS of free and 
 
 ### Import / Export of studies
 Usually you conveniently develop your study on your local computer where you have a local installation of JATOS. Then when you are ready to transfer it to your JATOS server just use the export and import buttons in your installations.
+
 1. In the GUI of your local installation press Export in the Study Toolbar. JATOS saves your study asset folder and some data about your study and it's components (mostly the properties) into a ZIP file and lets you download it. Leave the ZIP file as it is. If you have trouble with the export and you are using a Safari browser have a look into [this issue in our Troubleshooting section](Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers).
 1. In the GUI of your server installations press Import in the header. Select the ZIP. JATOS will upload and unpack your study.
 

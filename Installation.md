@@ -25,7 +25,7 @@ If you don't have Java installed, you can either [download and install it direct
 
 ## Installation MacOS X and Linux
 
-1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases/latest)
+1. Download the [latest JATOS release](https://github.com/JATOS/JATOS/releases/latest) (exchange 'xxx' with the current version)
    * Without Java: *jatos-xxx.zip*
    * For MacOS bundled with Java: *jatos-xxx_mac_java.zip*
    * For Linux bundled with Java: *jatos-xxx_linux_java.zip*

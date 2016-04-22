@@ -17,4 +17,6 @@ Here are a few advantages and limitations of JATOS with regards to data privacy.
 
 * JATOS will <b>not</b> store information like IP address or browser type. However, you could access and store this information through your JavaScripts. You could also record whether workers are actively on the browser tab running your study, or whether they have left it to go to another tab, window or program. If you collect any of these data, you should let your workers know. 
 
-* Bear in mind: Every file within your study assets folders is public to the Internet. Anybody can in principle read any file in this folder, regardless of how secure your server is. **Thus, you should never store any private data, such as participants' details in the study assets folders.** 
+* Bear in mind: Every file within your study assets folders is public to the Internet. Anybody can in principle read any file in this folder, regardless of how secure your server is. **Thus, you should never store any private data, such as participants' details in the study assets folders.**
+
+* Any participant should have the **right to withdraw** at any time, without explanation. In this case all data of the participant gathered during the study should be deleted. Therefore you should always add some button to abort the study. Conveniently jatos.js offers an [abortStudy method](jatos.js-Reference#jatosabortstudymessage).

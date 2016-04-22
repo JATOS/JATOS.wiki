@@ -19,7 +19,7 @@ You should set up a regular backup of your data from JATOS. These include (1.) t
 Every JATOS installation has the same default admin password 'admin'. You must change it before the server goes live.
 
 ### HTTP server
-JATOS doesn't need an HTTP server (like Nginx or Apache) - it's its own HTTP server - but can be used in combination with one (e.g. as a proxy or for encryption). JATOS is built with the [Play Framework](https://www.playframework.com/) which in turn uses a Netty HTTP server.
+JATOS doesn't need an HTTP server (like Nginx or Apache) - it's its own HTTP server - but can be used in combination with one (e.g. as a proxy or for encryption). JATOS is built with the [Play Framework](https://www.playframework.com/) which in turn uses a Netty HTTP server. Keep in mind that JATOS is using WebSockets for group studies and your HTTP server should be configured to support them.
 
 ### Address and port
 In `loader.sh` (on a Linux server) change the values of 'address' and 'port' accordingly. By default the address is 127.0.0.1 and the port 9000. In principle, this should work on MS Windows servers the same way by changing 'address' and 'port' in `loader.bat` - but we never tested JATOS on an MS Windows server. If you do try it and encounter any issues, please do report them! 

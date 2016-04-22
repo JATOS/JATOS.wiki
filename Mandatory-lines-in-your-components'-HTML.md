@@ -1,4 +1,4 @@
-The best way to write an HTML/JavaScript file that runs with JATOS is to use one of the HTML files from the [Basic example study](Example-Studies) as a starting point.
+The best way to write an HTML/JavaScript file that runs with JATOS is to use one of the HTML files from the [Basic example study](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies#basic-example) as a starting point.
 
 Here are the absolute basics that any component HTML file MUST have in order to correctly run with JATOS
 

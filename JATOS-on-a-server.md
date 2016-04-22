@@ -28,7 +28,7 @@ In `loader.sh` (on a Linux server) change the values of 'address' and 'port' acc
 Don't forget to set up your server to automatically (re-)start JATOS after it rebooted.
 
 ### Encryption and HTTPS
-Since JATOS is built with the Play Framework you can easily setup encryption following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.2.x/ConfiguringHttps). Another way is to use an additional HTTP server in front of JATOS that manages the encryption.
+Since JATOS is built with the Play Framework you can easily setup encryption following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.4.x/ConfiguringHttps). Another way is to use an additional HTTP server in front of JATOS that manages the encryption.
 
 ### JVM Memory
 If your JATOS instance has a high worker load or runs many different studies, you might have to increase the memory that is available to the JVM that runs JATOS. A clear sign that your JVM needs more memory is a `java.lang.OutOfMemoryError` in your log. To increase the maximal available memory use the `-Xmx` parameter of the JVM. You can set it in the environment variable JAVA_OPTS. E.g. to set it to 2048 MB use `export set JAVA_OPTS="-Xmx2048m"` on a Linux/MacOS X system.

@@ -33,7 +33,7 @@
 
 **[[Update JATOS]]**
 
-**[[Data Privacy]]**
+**[[Data Privacy and Ethics]]**
 
 ***
 **_Group Studies_**

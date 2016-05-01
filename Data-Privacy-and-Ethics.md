@@ -19,4 +19,8 @@ Here are a few advantages and limitations of JATOS with regards to data privacy.
 
 * Bear in mind: Every file within your study assets folders is public to the Internet. Anybody can in principle read any file in this folder, regardless of how secure your server is. **Thus, you should never store any private data, such as participants' details in the study assets folders.**
 
+### Things you should pay attention in your studies 
+
 * Any participant should have the **right to withdraw** at any time, without explanation. In this case all data of the participant gathered during the study should be deleted. Therefore you should always add some button to abort the study. Conveniently jatos.js offers an [abortStudy method](jatos.js-Reference#jatosabortstudymessage).
+
+* Use encryption with your [server instance](JATOS on a server). With encryption no one else in the internet can read the private data from your study's participants. 

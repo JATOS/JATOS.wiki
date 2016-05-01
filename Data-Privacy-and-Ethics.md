@@ -23,4 +23,4 @@ Here are a few advantages and limitations of JATOS with regards to data privacy.
 
 * Any participant should have the **right to withdraw** at any time, without explanation. In this case all data of the participant gathered during the study should be deleted. Therefore you should always add some button to abort the study. Conveniently jatos.js offers an [abortStudy method](jatos.js-Reference#jatosabortstudymessage).
 
-* Use encryption with your [server instance](JATOS on a server). With encryption no one else in the internet can read the private data from your study's participants. 
+* Use encryption with your [server instance](JATOS on a server). Only with encryption no one else in the internet can read the private data from your study's participants. 

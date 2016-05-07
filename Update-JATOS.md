@@ -15,11 +15,13 @@ If you don't care about the data stored in your JATOS:
 1. Delete the folder containing the old JATOS version. 
 
 **What will be transferred:**
+
 1. Files and subfolders in study assets folder (WRONG! Uno=)
 1. All your study and components properties
 1. The **properties** of the first (Default) batch
  
 **What will be lost:** 
+
 1. **All result data will be lost**
 1. All workers in all batches (including Default batch)
 1. All batches other than the Default batch

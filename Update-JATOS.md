@@ -2,7 +2,7 @@ We'll periodically update JATOS with new features and bug fixes. We recommend yo
 
 
 ## Updating a JATOS local instance 
-(The procedure is different if you want to **[[Update-JATOS-on-a-server]]**)
+(The procedure is different if you want to **[[Update JATOS on a server]]**)
 
 
 You can update your local JATOS instance in two main ways:

@@ -8,16 +8,16 @@ We'll periodically update JATOS with new features and bug fixes. We recommend yo
 You can update your local JATOS instance in two main ways:
  
 ### Discarding your data:
-If you don't care about the data stored in your JATOS:
+If you don't care about data stored in JATOS:
 
 1. Simply download and install the new version as if it were a new fresh download. 
-1. Export / import your study from the old JATOS into the new JATOS installation. This will copy the files and subfolders in your study asset folder (HTML, JavaScript, CSS files) into the new one. 
+1. Export / import any studies you wish to keep from the old JATOS installation into the new one. This will transfer the files and subfolders in your study's asset folder (HTML, JavaScript, CSS files). 
 1. Delete the folder containing the old JATOS version. 
 
 **What will be transferred:**
 
-1. Files and subfolders in study assets folder (WRONG! Uno=)
-1. All your study and components properties
+1. Files and subfolders in study's assets folder
+1. All your study and components' properties
 1. The **properties** of the first (Default) batch
  
 **What will be lost:** 
@@ -36,7 +36,7 @@ If you do want to keep your data (i.e. studies and results) you'll have to move 
 
 
 **What will be transferred:**
-
+[work in progress]
 1. Files and subfolders in study assets folder
 1. All your study and components properties
 1. The **properties** of the first (Default) batch

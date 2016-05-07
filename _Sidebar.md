@@ -49,6 +49,8 @@
 
 **[[JATOS on a server]]**
 
+**[[Updating a JATOS server installation]]**
+
 **[[Configure the assets root folder]]**
 
 **[[Configure the connection to a MySQL Database]]**

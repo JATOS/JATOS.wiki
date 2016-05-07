@@ -5,7 +5,7 @@ Updating the server instance is equivalent to doing it locally, but make sure th
 1. Log on to the server
 1. Unzip JATOS (`unzip jatos-x.x.x-beta.zip`)
 1. Configure JATOS
-1.1. In `conf/production.conf` set the studyAssetsRootPath if you have a different asset root path.
+    1. In `conf/production.conf` set the studyAssetsRootPath if you have a different asset root path.
 
 Navigate to the `conf` folder and edit the `production.conf` file: uncomment the lines that specify the database parameters and set your `studyAssetsRootPath` to the correct path. Also, and replace the placeholders `MyDatabase` with your database name and `myusername` and `mypassword` with your credentials. 
 

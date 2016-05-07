@@ -2,7 +2,7 @@ We'll periodically update JATOS with new features and bug fixes. We recommend yo
 
 
 ## Updating a JATOS local instance 
-(The procedure is different if you want to **[[Update JATOS on a server]]**)
+(The procedure is different if you want to **[[Updating a JATOS server installation]]**)
 
 
 You can update your local JATOS instance in two main ways:
@@ -36,15 +36,11 @@ If you do want to keep your data (i.e. studies and results) you'll have to move 
 
 
 **What will be transferred:**
-[work in progress]
 1. Files and subfolders in study assets folder
 1. All your study and components properties
-1. The **properties** of the first (Default) batch
+1. All batches, together with its workers, generated links and results
 
-**What will be lost:**
-
-1. **All result data will be lost**
-1. All workers in all batches (including Default batch)
-1. All batches other than the Default batch
+**However:**
+**Occasionally (on version updates such as 1.X.X to 2.1.1) we will make big changes in JATOS, which will require some restructuring of the database. In these cases, the second option described above will not be possible. We will do our best to prevent these big changes, but it's always safest to use the same JATOS version throughout a whole experiment.**
 
 To be absolutely safe you can install the new JATOS version and keep the old one untouched. This way you can switch back if something fails. Just remember that only one JATOS can run at the same time. Always end JATOS before starting another one. This works only if you have the default JATOS with the internal database.

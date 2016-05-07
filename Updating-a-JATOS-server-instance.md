@@ -1,15 +1,17 @@
--## Updating a JATOS server instance 
--Updating the server instance is equivalent to doing it locally, but make sure that you know what you're doing; especially if you have paired JATOS with a MySQL database.
--
--1. Stop JATOS using `./loader.sh stop` 
--
--1. Copy the latest jatos version to the folder on your server where you store JATOS. You could use scp, like this: `scp /Local/path/to/JATOS/jatos-x.x.x-beta.zip yourUsername@your.ip.address:.`
--
--1. Log on to the server
--
+Updating the server instance is equivalent to doing it locally, but make sure that you know what you're doing; especially if you have paired JATOS with a MySQL database.
+
+1. Stop JATOS using `./loader.sh stop` 
+1. Copy the new JATOS version to your server. Don't yet remove the old JATOS instance. E.g. copy it into the folder where your old JATOS is located.
+1. Log on to the server
+1. Unzip JATOS (`unzip jatos-x.x.x-beta.zip`)
+1. Configure JATOS
+1.1. In `conf/production.conf` set the studyAssetsRootPath if you have a different asset root path.
+
+Navigate to the `conf` folder and edit the `production.conf` file: uncomment the lines that specify the database parameters and set your `studyAssetsRootPath` to the correct path. Also, and replace the placeholders `MyDatabase` with your database name and `myusername` and `mypassword` with your credentials. 
+
 -1. (This step is only required if you paired JATOS with a MySQL database) To be on the save side make a backup of your MySQL database in case everything goes wrong. Dump the database using `mysqldump -u yourUserName -p yourDatabaseName > yourDatabaseName.out`
--
--1. Unzip JATOS using: `unzip jatos-x.x.x-beta.zip`
+
+
 -
 -1. if you have an H2 database, simply copy the contents of the folder `database` from the old JATOS instance to the new one. 
 -

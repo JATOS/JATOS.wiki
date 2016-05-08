@@ -2,6 +2,8 @@ Updating the server instance is equivalent to doing it locally, but make sure th
 
 To be absolutely safe you can install the new JATOS version and keep the old one untouched. This way you can switch back if something fails. Just remember that only one JATOS can run at the same time.
 
+Note: If you are using a MySQL database and to be on the save side make a backup of your MySQL database in case something goes wrong. Dump the database using `mysqldump -u yourUserName -p yourDatabaseName > yourDatabaseName.out`.
+
 Like with the update of a [local JATOS installation](Update-JATOS) you have two possibilities: 1. Keep your studies but throw away all your result data and most batches. 1. Keep everything including your studies and result data (might not always be possible).
 
 For the first way you can just follow the [update instructions for the local installation](Update-JATOS#first-easy-way-discarding-your-result-data). If you use a mySQL database don't forget to [configure it with a clean and new one](Configure-the-connection-to-a-MySQL-Database) (not the one from your old JATOS). Do not use the new JATOS with the old MySQL database unless you go the second way.
@@ -11,8 +13,6 @@ For the first way you can just follow the [update instructions for the local ins
 This means that we have to configure the database, either H2 or MySQL.
 
 **However: Occasionally (on major version updates such as 1.X.X to 2.1.1) we will make big changes in JATOS, which will require some restructuring of the database. In these cases, the second way described here will not be possible. We will do our best to prevent these big changes and inform you explicitly in the release description.**
-
-Note: If you are using a MySQL database and to be on the save side make a backup of your MySQL database in case something goes wrong. Dump the database using `mysqldump -u yourUserName -p yourDatabaseName > yourDatabaseName.out`.
 
 1. Stop the old JATOS using `./loader.sh stop` 
 1. Copy the new JATOS version to your server, e.g. copy it into the same folder where your old JATOS is located. Don't yet remove the old JATOS instance. 

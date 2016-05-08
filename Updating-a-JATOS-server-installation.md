@@ -10,7 +10,7 @@ For the first way you can just follow the [update instructions for the local ins
 
 ## Second way: keeping everything
 
-This means that we have to configure the database, either H2 or MySQL.
+This means that we have to configure the MySQL database or copy the H2 database files.
 
 **However: Occasionally (on major version updates such as 1.X.X to 2.1.1) we will make big changes in JATOS, which will require some restructuring of the database. In these cases, the second way described here will not be possible. We will do our best to prevent these big changes and inform you explicitly in the release description.**
 

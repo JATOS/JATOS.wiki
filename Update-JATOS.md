@@ -13,12 +13,11 @@ If you don't care about data stored in JATOS:
 
 1. Simply download and install the new version as if it were a new fresh download. 
 1. Export / import any studies you wish to keep from the old JATOS installation into the new one. This will transfer the files and subfolders in your study's asset folder (HTML, JavaScript, CSS files). 
-1. Delete the folder containing the old JATOS version. 
 
 **What will be transferred:**
 
 1. Files and subfolders in study's assets folder
-1. All your study and components' properties
+1. All your studies' and components' properties
 1. The **properties** of the first (Default) batch
  
 **What will be lost:** 
@@ -29,7 +28,7 @@ If you don't care about data stored in JATOS:
 
 ### Second way: keeping your result data
 
-If you do want to keep your data (i.e. studies and results) you'll have to move them to the new JATOS. 
+If you do want to keep your result data stored in the database you'll have to move them to the new JATOS. 
 
 1. Stop JATOS (on Unix systems, type `$ ./loader.sh stop` on the terminal. On Windows MS, close your command window)
 1. Go to the JATOS folder of your old instance and copy your assets root folder and the contents of the folder `database` to the new one. (Note: Your study assets root folder is called `study_assets_root` by default, and is within your JATOS folder. You can find the location of your study assets root folder in the `production.conf` file, within the `conf` folder. The path to your study assets root folder is specified in the line beginning with `jatos.studyAssetsRootPath=`)

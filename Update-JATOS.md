@@ -30,7 +30,7 @@ If you don't care about result data stored in JATOS:
 
 ### Second way: keeping everything (including your result data)
 
-If you do want to keep your studies, batches and your result data you'll have to move them to the new JATOS. 
+If you do want to keep your studies, batches, and your result data you'll have to move them to the new JATOS. 
 
 **However: Occasionally (on major version updates such as 1.X.X to 2.1.1) we will make big changes in JATOS, which will require some restructuring of the database. In these cases, the second way described here will not be possible. We will do our best to prevent these big changes and inform you explicitly in the release description.**
 
@@ -44,7 +44,7 @@ If you do want to keep your studies, batches and your result data you'll have to
 
 1. Files and subfolders in study assets folder
 1. All your study and components properties
-1. All batches, together with its workers, generated links and results
+1. All batches, together with their workers, generated links, and results
 
 **What will be lost:**
 nothing

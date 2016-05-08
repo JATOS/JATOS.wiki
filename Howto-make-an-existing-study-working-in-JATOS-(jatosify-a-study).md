@@ -1,1 +1,1 @@
-Often you have already some kind of task/trial/experiment running in a browser. Maybe you wrote it with [jsPsych](www.jspsych.org) or got it from [The Experiment Factory](expfactory.github.io).
+Often you have already some kind of task/trial/experiment running in a browser. Maybe you wrote it with [jsPsych](http://www.jspsych.org) or got it from [The Experiment Factory](http://expfactory.github.io).

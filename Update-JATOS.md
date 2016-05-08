@@ -7,7 +7,8 @@ We'll periodically update JATOS with new features and bug fixes. We recommend yo
 
 You can update your local JATOS instance in two main ways:
  
-### Discarding your data:
+### First way: discarding your data
+
 If you don't care about data stored in JATOS:
 
 1. Simply download and install the new version as if it were a new fresh download. 
@@ -26,7 +27,8 @@ If you don't care about data stored in JATOS:
 1. All workers in all batches (including Default batch)
 1. All batches other than the Default batch
 
-### Keeping your data
+### Second way: keeping your data
+
 If you do want to keep your data (i.e. studies and results) you'll have to move them to the new JATOS. 
 
 1. Stop JATOS (on Unix systems, type `$ ./loader.sh stop` on the terminal. On Windows MS, close your command window)

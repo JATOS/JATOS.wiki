@@ -2,9 +2,9 @@ Updating the server instance is equivalent to doing it locally, but make sure th
 
 To be absolutely safe you can install the new JATOS version and keep the old one untouched. This way you can switch back if something fails. Just remember that only one JATOS can run at the same time.
 
-Like with the update of a local JATOS instance you have two possibilities: 
+Like with the update of a [local JATOS installation](Update-JATOS) you have two possibilities: 
 1. Keep your studies but throw away all your result data
-2. Keep your studies and your result data (might not always be possible)
+1. Keep your studies and your result data (might not always be possible)
 
 1. Stop the old JATOS using `./loader.sh stop` 
 1. Copy the new JATOS version to your server, e.g. copy it into the same folder where your old JATOS is located. Don't yet remove the old JATOS instance. 

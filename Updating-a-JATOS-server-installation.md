@@ -4,7 +4,7 @@ To be absolutely safe you can install the new JATOS version and keep the old one
 
 Note: If you are using a MySQL database and to be on the save side make a backup of your MySQL database in case something goes wrong. Dump the database using `mysqldump -u yourUserName -p yourDatabaseName > yourDatabaseName.out`.
 
-Like with the update of a [local JATOS installation](Update-JATOS) you have two possibilities: 1. Keep your studies but throw away all your result data and most batches. 2. Keep everything including your studies and result data (might not always be possible).
+Like with the [update of a local JATOS installation](Update-JATOS) you have two possibilities: 1. Keep your studies but throw away all your result data and most batches. 2. Keep everything including your studies and result data (might not always be possible).
 
 ## First way: quick and dirty (without result data)
 

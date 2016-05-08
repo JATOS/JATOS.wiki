@@ -7,7 +7,7 @@ To be absolutely safe you can install the new JATOS version and keep the old one
 
 You can update your local JATOS instance in two main ways:
  
-### First way: discarding your result data
+### First, easy way: discarding your result data
 
 If you don't care about result data stored in JATOS:
 

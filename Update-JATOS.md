@@ -9,7 +9,7 @@ You can update your local JATOS instance in two main ways:
  
 ### First way: discarding your result data
 
-If you don't care about data stored in JATOS:
+If you don't care about result data stored in JATOS:
 
 1. Simply download and install the new version as if it were a new fresh download. Don't start it yet.
 1. Export any studies you wish to keep from the old JATOS installation.

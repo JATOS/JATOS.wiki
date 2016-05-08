@@ -7,7 +7,7 @@ We'll periodically update JATOS with new features and bug fixes. We recommend yo
 
 You can update your local JATOS instance in two main ways:
  
-### First way: discarding your data
+### First way: discarding your result data
 
 If you don't care about data stored in JATOS:
 
@@ -27,7 +27,7 @@ If you don't care about data stored in JATOS:
 1. All workers in all batches (including Default batch)
 1. All batches other than the Default batch
 
-### Second way: keeping your data
+### Second way: keeping your result data
 
 If you do want to keep your data (i.e. studies and results) you'll have to move them to the new JATOS. 
 

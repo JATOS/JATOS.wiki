@@ -4,7 +4,7 @@ To be absolutely safe you can install the new JATOS version and keep the old one
 
 Like with the update of a [local JATOS installation](Update-JATOS) you have two possibilities: 1. Keep your studies but throw away all your result data and most batches. 1. Keep everything including your studies and result data (might not always be possible).
 
-For the first way you can just follow the [update instructions for the local installation](Update-JATOS#first-easy-way-discarding-your-result-data). If you use a mySQL database don't forget to [configure it with a clean and new one](Configure-the-connection-to-a-MySQL-Database) (not the one from your old JATOS).
+For the first way you can just follow the [update instructions for the local installation](Update-JATOS#first-easy-way-discarding-your-result-data). If you use a mySQL database don't forget to [configure it with a clean and new one](Configure-the-connection-to-a-MySQL-Database) (not the one from your old JATOS). Do not use the new JATOS with the old MySQL database unless you go the second way.
 
 ## Second way: keeping everything
 

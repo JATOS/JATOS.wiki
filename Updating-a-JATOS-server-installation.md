@@ -2,15 +2,15 @@ Updating the server instance is equivalent to doing it locally, but make sure th
 
 To be absolutely safe you can install the new JATOS version and keep the old one untouched. This way you can switch back if something fails. Just remember that only one JATOS can run at the same time.
 
-Note: If you are using a MySQL database and to be on the save side make a backup of your MySQL database in case something goes wrong. Dump the database using `mysqldump -u yourUserName -p yourDatabaseName > yourDatabaseName.out`.
+Note: If you are using a MySQL database and to be on the safe side in case something goes wrong, make a backup of your MySQL database. Dump the database using `mysqldump -u yourUserName -p yourDatabaseName > yourDatabaseName.out`.
 
-Like with the [update of a local JATOS installation](Update-JATOS) you have two possibilities: 1. Keep your studies but throw away all your result data and most batches. 2. Keep everything including your studies and result data (might not always be possible).
+As when [updating of a local JATOS installation](Update-JATOS) you have two options: 1. Keep your studies but discard all your result data and batches. 2. Keep everything, including your studies and result data (might not always be possible).
 
-## First way: quick and dirty (without result data)
+## First option: quick and dirty (discarding result data)
 
-For the first way you can just follow the [update instructions for the local installation](Update-JATOS#first-easy-way-discarding-your-result-data). If you use a mySQL database don't forget to [configure it with a clean and new one](Configure-the-connection-to-a-MySQL-Database) (not the one from your old JATOS). Do not use the new JATOS with the old MySQL database unless you go the second way.
+You can just follow the [update instructions for the local installation](Update-JATOS#first-easy-way-discarding-your-result-data). If you use a mySQL database don't forget to [configure it with a clean and new one](Configure-the-connection-to-a-MySQL-Database) (not the one from your old JATOS). Do not use the new JATOS with the old MySQL database unless you choose to keep your data, as described below.
 
-## Second way: keeping everything
+## Second option: keeping everything
 
 This means that we have to configure the MySQL database or copy the H2 database files.
 

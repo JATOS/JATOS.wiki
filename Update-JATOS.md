@@ -28,7 +28,10 @@ If you don't care about data stored in JATOS:
 
 ### Second way: keeping your result data
 
-If you do want to keep your result data stored in the database you'll have to move them to the new JATOS. 
+If you do want to keep your studies, batches and your result data you'll have to move them to the new JATOS. 
+
+#### However:
+**Occasionally (on version updates such as 1.X.X to 2.1.1) we will make big changes in JATOS, which will require some restructuring of the database. In these cases, the second option described above will not be possible. We will do our best to prevent these big changes, but it's always safest to use the same JATOS version throughout a whole experiment.**
 
 1. Stop JATOS (on Unix systems, type `$ ./loader.sh stop` on the terminal. On Windows MS, close your command window)
 1. Go to the JATOS folder of your old instance and copy your assets root folder and the contents of the folder `database` to the new one. (Note: Your study assets root folder is called `study_assets_root` by default, and is within your JATOS folder. You can find the location of your study assets root folder in the `production.conf` file, within the `conf` folder. The path to your study assets root folder is specified in the line beginning with `jatos.studyAssetsRootPath=`)
@@ -41,9 +44,5 @@ If you do want to keep your result data stored in the database you'll have to mo
 1. Files and subfolders in study assets folder
 1. All your study and components properties
 1. All batches, together with its workers, generated links and results
-
-**However:**
-
-**Occasionally (on version updates such as 1.X.X to 2.1.1) we will make big changes in JATOS, which will require some restructuring of the database. In these cases, the second option described above will not be possible. We will do our best to prevent these big changes, but it's always safest to use the same JATOS version throughout a whole experiment.**
 
 To be absolutely safe you can install the new JATOS version and keep the old one untouched. This way you can switch back if something fails. Just remember that only one JATOS can run at the same time. Always end JATOS before starting another one. This works only if you have the default JATOS with the internal database.

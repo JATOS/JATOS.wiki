@@ -28,7 +28,7 @@ If you don't care about result data stored in JATOS:
 1. All workers in all batches (including Default batch)
 1. All batches other than the Default batch
 
-### Second way: keeping your result data
+### Second way: keeping everything (including your result data)
 
 If you do want to keep your studies, batches and your result data you'll have to move them to the new JATOS. 
 

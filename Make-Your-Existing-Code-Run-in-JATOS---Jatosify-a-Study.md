@@ -13,11 +13,11 @@ Often you already have some kind of task / trial / experiment / survey / study r
     Every study in JATOS starts with this call. So whatever you want to do in your study it should start there.
     * e.g. you want to initialize a jsPsych experiment:
 
-    jatos.onLoad(function() {
-      jsPsych.init( {
-        ...
-      }
-    });
+        jatos.onLoad(function() {
+          jsPsych.init( {
+            ...
+          }
+        });
 
 
 - add abort button and event handler

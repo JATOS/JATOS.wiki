@@ -8,7 +8,10 @@ Often you already have some kind of task / trial / experiment / survey / study r
 
 ### Edit your HTML
 
-1. Include the jatos.js library in `<head>`: Add the line `<script src="/assets/javascripts/jatos.js"></script>`
+1. Include the jatos.js library in your HTML `<head>`:
+
+    Add the line `<script src="/assets/javascripts/jatos.js"></script>`
+
 1. Add jatos.onload
 
     Every study in JATOS starts with this call. So whatever you want to do in your study it should start there. 

@@ -9,7 +9,7 @@ Often you already have some kind of task / trial / experiment / survey / study r
 
 ### Edit your HTML
 
-Up to this point JATOS served as a mere provider of your files. Now we want to use a features of JATOS: We want to store your result data in JATOS' safe database. 
+Up to this point JATOS served as a mere provider of your files. Now we want to use a feature of JATOS: We want to store your result data in JATOS' safe database. 
 
 1. Include the **jatos.js** library in your HTML `<head>`
 
@@ -31,7 +31,17 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
       });
     });
     ```
-
+1. Now
+    ```javascript
+    jsPsych.init( {
+      ...
+      on_finish: function(data) {
+        // Submit results to JATOS
+        var resultJson = JSON.stringify(jsPsych.data.getData());
+        jatos.submitResultData(resultJson, jatos.startNextComponent);
+      }
+    });
+    ```
 
 - add abort button and event handler
 

@@ -31,7 +31,7 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
       });
     });
     ```
-1. Now
+1. Now to actual send our result data to JATOS we use jatos.js' function `jatos.submitResultData`
     ```javascript
     jsPsych.init( {
       ...

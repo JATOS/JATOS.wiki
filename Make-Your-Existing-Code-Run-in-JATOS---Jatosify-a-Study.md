@@ -14,11 +14,11 @@ Often you already have some kind of task / trial / experiment / survey / study r
     * e.g. you want to initialize a jsPsych experiment:
 
     ```javascript
-jatos.onLoad(function() {
-    jsPsych.init( {
-      ...
+    jatos.onLoad(function() {
+      jsPsych.init( {
+        ...
+      });
     });
-});
     ```
 
 

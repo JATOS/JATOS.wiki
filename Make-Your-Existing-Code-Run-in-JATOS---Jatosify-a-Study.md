@@ -10,9 +10,13 @@ Often you already have some kind of task / trial / experiment / survey / study r
 
 1. Include the jatos.js library in <head>: Add the line `<script src="/assets/javascripts/jatos.js"></script>`
 1. Add jatos.onload
-    Every study in JATOS starts with this call. So whatever you want to do in your study it should start there.
-    * e.g. you want to initialize a jsPsych experiment:
-
+    Every study in JATOS starts with this call. So whatever you want to do in your study it should start there. 
+    ```javascript
+    jatos.onLoad(function() {
+        // initialize and start JavaScript here
+    });
+    ```
+    E.g. if you want to initialize a jsPsych experiment:
     ```javascript
     jatos.onLoad(function() {
       jsPsych.init( {

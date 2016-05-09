@@ -1,6 +1,6 @@
 Often you already have some kind of task / trial / experiment / survey / study running in a browser and you have all its files like HTML, JavaScript and so on. Maybe you wrote it with [jsPsych](http://www.jspsych.org) or got it from [The Experiment Factory](http://expfactory.github.io). And now you want to run it with JATOS too. That's easy.
 
-# Create the study in JATOS
+### Create the study in JATOS
 
 1. Create a new study with the 'New Study' button in JATOS' header. Choose a study title and a folder name. Leave the other fields empty for now and click 'Create. Within your assets root folder (default is `/path_to_my_JATOS/study_assets_root/`) JATOS created a new folder with the name you have given it. 
 1. Copy all your files (HTML, JavaScript, ...) in your study folder. 
@@ -10,6 +10,7 @@ Often you already have some kind of task / trial / experiment / survey / study r
 
 1. Include the jatos.js library in `<head>`: Add the line `<script src="/assets/javascripts/jatos.js"></script>`
 1. Add jatos.onload
+
     Every study in JATOS starts with this call. So whatever you want to do in your study it should start there. 
     ```javascript
     jatos.onLoad(function() {

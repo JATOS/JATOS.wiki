@@ -15,9 +15,9 @@ Often you already have some kind of task / trial / experiment / survey / study r
 
     ```javascript
 jatos.onLoad(function() {
-  jsPsych.init( {
-    ...
-  });
+    jsPsych.init( {
+      ...
+    });
 });
     ```
 

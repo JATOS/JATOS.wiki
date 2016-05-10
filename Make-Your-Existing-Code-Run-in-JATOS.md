@@ -4,15 +4,15 @@ Often you already have some kind of task / trial / experiment / survey / study r
 
 ### Create the study in JATOS
 
-1. Create a new study with the 'New Study' button in JATOS' header. Choose a study title and a folder name. Leave the other fields empty for now and click 'Create. Within your assets root folder (default is `/path_to_my_JATOS/study_assets_root/`) JATOS created a new folder with the name you have given it. 
+1. Create a new study with the '**New Study**' button in JATOS' header. Choose a study title and a folder name. Leave the other fields empty for now and click 'Create. Within your assets root folder (default is `/path_to_my_JATOS/study_assets_root/`) JATOS created a new folder with the name you have given it. 
 1. Copy all your files (HTML, JavaScript, ...) in your study folder. 
-1. Back in JATOS' GUI, within the newly created study, create a new component by clicking 'Components' and then 'New'. Choose a component title and a HTML file name. The HTML file name should be the name of the HTML file you just copied into the study folder.
+1. Back in JATOS' GUI, within the newly created study, create a **new component** by clicking 'Components' and then 'New'. Choose a component title and a HTML file name. The HTML file name should be the name of the HTML file you just copied into the study folder.
 1. Change all paths to your **study assets** folder: Always use the prefix `/study_assets/` and then the study assets name you specified in your study's properties when you created it.
 
     * E.g. if you load the CSS file `snake.css` and the study's assets name is `group_snake` use `<link rel="stylesheet" type="text/css" href="/study_assets/group_snake/snake.css" />`
     * Or if you want to load the jQuery JavaScript library use `<script src="/study_assets/group_snake/libs/jquery-1.11.1.min.js"></script>`
 
-1. Now it's time for a first glimpse: Click the 'Run' button in either the study's or the component's toolbar. Your experiment should run like it did before without JATOS. Use the browser's developer tools to check for eventually missing files and other occurring errors.
+1. Now it's time for a first glimpse: Click the '**Run**' button in either the study's or the component's toolbar. Your experiment should run like it did before without JATOS. Use the browser's developer tools to check for eventually missing files and other occurring errors.
 
 ### Edit your HTML and JavaScript
 

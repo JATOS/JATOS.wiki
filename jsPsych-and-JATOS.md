@@ -2,7 +2,7 @@ JATOS' task is basically to set up and care for your server side: where your stu
 
 Of course, once you've set up the server side, you'll need to deal with the client side: you need to write the HTML files and JavaScripts that will actually display your study. One very good way of doing this is by using [jsPsych](http://www.jspsych.org/).
 
-jsPsych offers a few example studies, some of which we [adapted](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies) for JATOS. 
+In [our example studies](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies) are a couple of jsPsych ones. 
 
 Here are the necessary changes that you'll have to make in your HTML files if you want to adapt your own jsPsych study so that it can run within (and send the result data to) JATOS. 
 

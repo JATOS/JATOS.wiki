@@ -59,8 +59,10 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
     });
     ```
 
-    Infos about other jatos.js functions and variables you can find in the [reference](jatos.js-Reference). 
+That's about it. Infos about other jatos.js functions and variables you can find in the [reference](jatos.js-Reference). 
 
-- add abort button and event handler
-- think about several components, like introduction, training, experiment, feedback form; even consider splitting the experiments into several parts (advantage is if your worker stops in between you already have the result data of the prior parts)
+### Beyond the basics
+
+* You can add a quit button to your study to allow the participant to [abort at any time](Data-Privacy-and-Ethics#things-you-should-consider-in-your-studies). 
+* Think about dividing your study into several components. You could have separate components e.g. for introduction, training, experiment and feedback. You could even consider splitting the experiments into several parts. One advantage is that if your participant stops in the middle of your study you still have the result data of the first components.
 

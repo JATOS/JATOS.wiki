@@ -1,3 +1,5 @@
+## Make Your Existing Code Run in JATOS - or How To Jatosify a Study
+
 Often you already have some kind of task / trial / experiment / survey / study running in a browser and you have all its files like HTML, JavaScript and so on. Maybe you wrote it with [jsPsych](http://www.jspsych.org) or got it from [The Experiment Factory](http://expfactory.github.io). And now you want to run it with JATOS too. That's easy.
 
 ### Create the study in JATOS

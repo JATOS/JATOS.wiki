@@ -45,7 +45,7 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
     var resultJson = JSON.stringify(myObject);
     jatos.submitResultData(resultJson, jatos.startNextComponent);
     ```
-    Conveniently `jatos.submitResultData` optionally takes a second parameter which specifies what should be done after the result data got sent. Usually one want to jump to the next component (`jatos.startNextComponent`) or finish the study (`jatos.endStudy`).
+    Conveniently but optionally `jatos.submitResultData` takes a second parameter which specifies what should be done after the result data got sent. Usually one want to jump to the next component (`jatos.startNextComponent`) or finish the study (`jatos.endStudy`).
 
     Another example where we use jsPsych: We have to put `jatos.submitResultData` into jsPsych's `on_finish`:
     ```javascript
@@ -59,6 +59,7 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
     });
     ```
 
+- More info in reference
 - add abort button and event handler
 
 

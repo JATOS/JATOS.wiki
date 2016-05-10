@@ -22,8 +22,6 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
 
     Add the line `<script src="/assets/javascripts/jatos.js"></script>`
 
-### Edit your JavaScript
-
 1. Add **jatos.onload**
 
     Every study in JATOS starts with this call. So whatever you want to do in your study it should start there. 
@@ -40,7 +38,7 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
       });
     });
     ```
-1. Now to actual send our result data to JATOS we use jatos.js' function `jatos.submitResultData`
+1. Now to actual send our result data to JATOS we use jatos.js' function [`jatos.submitResultData`](jatos.js-Reference#jatossubmitresultdataresultdata-onsuccess-onerror). 
     ```javascript
     jsPsych.init( {
       ...

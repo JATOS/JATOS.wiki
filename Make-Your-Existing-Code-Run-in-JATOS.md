@@ -59,10 +59,8 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
     });
     ```
 
-- More info in reference
+    Infos about other jatos.js functions and variables you can find in the [reference](jatos.js-Reference). 
+
 - add abort button and event handler
-
-
-
 - think about several components, like introduction, training, experiment, feedback form; even consider splitting the experiments into several parts (advantage is if your worker stops in between you already have the result data of the prior parts)
 

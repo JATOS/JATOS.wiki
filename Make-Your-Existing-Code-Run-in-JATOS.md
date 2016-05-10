@@ -7,7 +7,7 @@ Often you already have some kind of task / trial / experiment / survey / study r
 1. Create a new study with the 'New Study' button in JATOS' header. Choose a study title and a folder name. Leave the other fields empty for now and click 'Create. Within your assets root folder (default is `/path_to_my_JATOS/study_assets_root/`) JATOS created a new folder with the name you have given it. 
 1. Copy all your files (HTML, JavaScript, ...) in your study folder. 
 1. Back in JATOS' GUI, within the newly created study, create a new component by clicking 'Components' and then 'New'. Choose a component title and a HTML file name. The HTML file name should be the name of the HTML file you just copied into the study folder.
-1. Now it's time for a first glimpse: Click the 'Run' button in either the study's or the component's toolbar. Your experiment should run like it did before without JATOS. Use the browsers developer tools to check for eventually missing files and other occurring errors.
+1. Now it's time for a first glimpse: Click the 'Run' button in either the study's or the component's toolbar. Your experiment should run like it did before without JATOS. Use the browser's developer tools to check for eventually missing files and other occurring errors.
 
 ### Edit your HTML
 

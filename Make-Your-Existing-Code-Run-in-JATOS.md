@@ -22,7 +22,7 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
     Every study in JATOS starts with this call. So whatever you want to do in your study it should start there. 
     ```javascript
     jatos.onLoad(function() {
-        // initialize and start JavaScript here
+        // initialize and start your JavaScript here
     });
     ```
     E.g. if you want to initialize a jsPsych experiment:

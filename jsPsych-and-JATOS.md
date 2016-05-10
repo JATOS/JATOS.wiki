@@ -15,26 +15,29 @@ Here are the necessary changes that you'll have to make in your HTML files if yo
     
     jsPsych gets the script running with the following bit of code (normally at the end of the script)
     
-        /* start the experiment */
-        jsPsych.init({
-          experiment_structure: experiment,
-          on_finish: function() {
-            jsPsych.data.displayData();
-          }
-        });
+    ```javascript
+    /* start the experiment */
+    jsPsych.init({
+      // ...
+      on_finish: function() {
+        jsPsych.data.displayData();
+      }
+    });
+    ```
 
     Replace it with this bit of code: 
 
-        jatos.onload(function() {   /* Changed for JATOS [see i.] */
-            jsPsych.init({
-                experiment_structure: experiment,
-                on_finish: function(){
-                    var resultJson = JSON.stringify(jsPsych.data.getData()); /* Changed for JATOS [see ii.] */
-                    jatos.submitResultData(resultJson, jatos.startNextComponent); /* Changed for JATOS [see iii.] */
-                    }
-                });
-        });
-
+    ```javascript
+    jatos.onload(function() {   /* Changed for JATOS [see i.] */
+      jsPsych.init({
+        // ...
+        on_finish: function(){
+          var resultJson = JSON.stringify(jsPsych.data.getData()); /* Changed for JATOS [see ii.] */
+          jatos.submitResultData(resultJson, jatos.startNextComponent); /* Changed for JATOS [see iii.] */
+        }
+      });
+    });
+    ```
 
     **Explanation:** 
     1. This line makes sure that the script starts running only once JATOS is done loading in your participants' browser.
@@ -47,29 +50,26 @@ Here are the necessary changes that you'll have to make in your HTML files if yo
 
     If you want to change your instructions, numbers of trials, stimuli presentation times, etc. via JATOS' JSON input data, then you'll probably have addeed functions from the jatos.js library to your jsPsych-based script. In this case, you'll simply need to make sure that your entire script (or at least the bits of it that depend on the jatos.js library) run only after JATOS is done loading in the browser. 
         
-        jatos.onload(function() {
-            //[here goes your JavaScript. The code below is just an example]
-            /* define welcome message block */
-            var welcome_block = {
-              type: "text",
-              text: jatos.componentJsonInput.text; /* This is what you have defined in your JSON input text box in the JATOS GUI. */
-            };
+    ```javascript
+    jatos.onload(function() {
+      //[here goes your JavaScript. The code below is just an example]
+      /* define welcome message block */
+      var welcome_block = {
+        type: "text",
+        text: jatos.componentJsonInput.text; /* This is what you have defined in your JSON input text box in the JATOS GUI. */
+      };
 
-            /* [here goes the rest of JavaScript defining the stimuli] */
+      /* [here goes the rest of JavaScript defining the stimuli] */
 
-            /* [last bit to actually start running the experiment] */
-            jsPsych.init({
-                experiment_structure: experiment,
-                on_finish: function(){
-                    var resultJson = JSON.stringify(jsPsych.data.getData());
-                    jatos.submitResultData(resultJson, jatos.startNextComponent);
-                }
-            });
-
-        });    
-
-
-
-
+      /* [last bit to actually start running the experiment] */
+      jsPsych.init( {
+        // ... 
+        on_finish: function() {
+          var resultJson = JSON.stringify(jsPsych.data.getData());
+          jatos.submitResultData(resultJson, jatos.startNextComponent);
+        }
+      });
+    });    
+    ```
 
 _jsPsych and JATOS are the perfect couple. They met on a sunny day in Buenos Aires. It wasn't too hot, just one of these nice spring days when everything is fresh and green. They had lunch at the riverside in San Telmo in an old wooden café. From across the street they could hear tango music and every now and then they caught a glimpse of two tango dancers, a woman and a man, between the branches of a tree._

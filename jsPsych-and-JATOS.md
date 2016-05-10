@@ -17,7 +17,7 @@ Here are the necessary changes that you'll have to make in your HTML files if yo
     
     ```javascript
     /* start the experiment */
-    jsPsych.init({
+    jsPsych.init( {
       // ...
       on_finish: function() {
         jsPsych.data.displayData();
@@ -29,9 +29,9 @@ Here are the necessary changes that you'll have to make in your HTML files if yo
 
     ```javascript
     jatos.onload(function() {   /* Changed for JATOS [see i.] */
-      jsPsych.init({
+      jsPsych.init( {
         // ...
-        on_finish: function(){
+        on_finish: function() {
           var resultJson = JSON.stringify(jsPsych.data.getData()); /* Changed for JATOS [see ii.] */
           jatos.submitResultData(resultJson, jatos.startNextComponent); /* Changed for JATOS [see iii.] */
         }

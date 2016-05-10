@@ -17,7 +17,7 @@ Up to this point JATOS served as a mere provider of your files. Now we want to u
 
     Add the line `<script src="/assets/javascripts/jatos.js"></script>`
 
-1. Change all paths to your study's assets folder: Always use the prefix `/study_assets/` and then the study assets name you specified in your study's properties when you created it.
+1. Change all paths to your **study assets** folder: Always use the prefix `/study_assets/` and then the study assets name you specified in your study's properties when you created it.
 
     * E.g. if you load the CSS file `snake.css` and the study's assets name is `group_snake` use `<link rel="stylesheet" type="text/css" href="/study_assets/group_snake/snake.css" />`
     * Or if you want to load the jQuery JavaScript library use `<script src="/study_assets/group_snake/libs/jquery-1.11.1.min.js"></script>` 

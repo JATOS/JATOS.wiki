@@ -10,7 +10,7 @@ You might have a  task, experiment, survey, or study running in a browser. You m
 1. In your HTML and JavaScripts, change all paths to your **study assets** folder: Always use the prefix `/study_assets/` and then the study assets name you specified in your study's properties when you created it.
 
     * E.g. if you load the CSS file `snake.css` and the study's assets name is `group_snake` use `<link rel="stylesheet" type="text/css" href="/study_assets/group_snake/snake.css" />`
-    * Or if you want to load some JavaScript from your local study assets, e.g. the jQuery library, use `<script src="/study_assets/group_snake/libs/jquery-1.11.1.min.js"></script>`
+    * Or if you want to load some JavaScript from your local study assets with the name `prisoner_dilemma`, e.g. the jQuery library, use `<script src="/study_assets/prisoner_dilemma/jquery-1.11.1.min.js"></script>`
 
 1. Now it's time for a first glimpse: Click the '**Run**' button in either the study's or the component's toolbar. Your experiment should run like it did before without JATOS. Use the browser's developer tools to check for eventually missing files and other occurring errors.
 

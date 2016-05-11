@@ -23,7 +23,7 @@
 
 **[[jatos.js Reference]]**
 
-**[[Make-Your-Existing-Code-Run-in-JATOS]]**
+**[[Make Your Existing Code Run in JATOS]]**
 
 **[[jsPsych and JATOS]]**
 

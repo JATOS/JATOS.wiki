@@ -4,7 +4,7 @@ Of course, once you've set up the server side, you'll need to deal with the clie
 
 In [our example studies](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies) are a couple of jsPsych ones. 
 
-Here are the necessary changes that you'll have to make in your HTML files if you want to adapt your own jsPsych study so that it can run within (and send the result data to) JATOS. 
+Here are the necessary changes that you'll have to make in your HTML files if you want to adapt your own jsPsych study so that it can run within (and send the result data to) JATOS. Additionally you can have a look at [Make-Your-Existing-Code-Run-in-JATOS](Make-Your-Existing-Code-Run-in-JATOS).
 
 1. **Include the jatos.js library in the header**
 

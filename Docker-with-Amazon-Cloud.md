@@ -25,7 +25,7 @@ Now we follow the first steps of [Docker Cloud's tour](https://cloud.docker.com/
 
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/screenshot_docker_cloud_port.png)
 
-     Then click 'Create and deploy'. You should get to a new page and somewhere should be a status 'Starting' and then after a couple of seconds 'Running'. Here Docker Cloud did all the magic: it deployed the JATOS Docker container to AWS' EC2. You can have a look in your AWS services / EC2. There should be a new instance with a name that has dockerapp.io in it.
+  Then click 'Create and deploy'. You should get to a new page and somewhere should be a status 'Starting' and then after a couple of seconds 'Running'. Here Docker Cloud did all the magic: it deployed the JATOS Docker container to AWS' EC2. You can have a look in your AWS services / EC2. There should be a new instance with a name that has dockerapp.io in it.
   1. Check out your freshly created JATOS web page in the cloud: Go to your AWS / EC2 / Instances. Click on the one with dockerapp.io in it. In the bottom is the public IP and public DNS. Both lead you to your JATOS web page. Try!
 
 (The two other points from the tour in Docker Cloud aren't necessary for JATOS since we have only one container.)

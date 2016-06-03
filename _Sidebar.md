@@ -51,6 +51,8 @@
 
 **[[JATOS on a server]]**
 
+**[[JATOS with Docker in Amazon's Cloud]]**
+
 **[[Updating a JATOS server installation]]**
 
 **[[Configure the assets root folder]]**

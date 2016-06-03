@@ -1,11 +1,19 @@
-Any questions problems [contact us](Contact-us)contact us.
+JATOS has a Docker container. It's stored at [Docker Hub](https://hub.docker.com/r/jatos/jatos/).
+
+All this Docker Cloud, Docker Hub, Docker Registry, Docker Engine, Docker Container, Docker xxx can be quite confusing (at least it was to me). This is a little tutorial in how to install JATOS on Amazon's Cloud by using Docker Cloud as a deployment service. But this is just an example. There are many other Docker hosting services like like Google Cloud, Digital Ocean, Microsoft Azure, etc. - a nice comparison is in this [blog post of Cris Ward](https://blog.codeship.com/the-shortlist-of-docker-hosting/).
+
+ I used Docker Cloud as a helping service to bring my Docker container with JATOS that is stored on Docker Hub to Amazon's EC2 cloud. :)
+
+Any questions problems [contact us](Contact-us).
 
 ### Registering
+
 1. Register at [AWS (Amazon Web Services)](https://aws.amazon.com/) 
 1. Register at [Docker Cloud](https://cloud.docker.com/)
 
 ### Setup on Docker Cloud
-Now we follow the first steps of the tour https://cloud.docker.com/onboarding/
+
+Now we follow the first steps of [Docker Cloud's tour](https://cloud.docker.com/onboarding/).
 
 1. As provider choose Amazon. There you have to provide credentials from AWS to Docker Cloud. This is some kind of authentication. Follow this (it's less than it looks): https://docs.docker.com/docker-cloud/infrastructure/link-aws/
 1. Go back to the tour (top left 'Welcome' button or https://cloud.docker.com/onboarding/) and deploy a node on AWS (just go with the defaults)

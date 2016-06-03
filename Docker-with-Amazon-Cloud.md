@@ -4,7 +4,7 @@ All this Docker Cloud, Docker Hub, Docker Registry, Docker Engine, Docker Contai
 
  I used Docker Cloud as a helping service to bring my Docker container with JATOS that is stored on Docker Hub to Amazon's EC2 cloud. :)
 
-Any questions problems [contact us](Contact-us).
+But if you have any questions or problems, please [contact us](Contact-us).
 
 ### Registering
 

@@ -23,7 +23,7 @@ First you need to register.
 
 Now we follow the first steps of [Docker Cloud's tour](https://cloud.docker.com/onboarding/).
 
-1. As cloud provider choose Amazon. There you have to provide credentials from AWS to Docker Cloud. This is some kind of authentication. Follow this [tutorial](https://docs.docker.com/docker-cloud/infrastructure/link-aws/) (it's less than it looks).
+1. As cloud provider choose Amazon. There you have to provide credentials from AWS to Docker Cloud. This is some kind of authentication. Follow this [tutorial](https://docs.docker.com/docker-cloud/infrastructure/link-aws/) (it's easier than it seems).
 1. Go back to [Docker Cloud's tour](https://cloud.docker.com/onboarding/) and deploy a node on AWS. You can go with the defaults, but I would suggest to use a micro instance instead of the nano one to have more memory (and it's still included in [Amazon's free tier](http://aws.amazon.com/free/)).
 1. Go back to [Docker Cloud's tour](https://cloud.docker.com/onboarding/) and create a service:
   1. Select **Public Repositories** and search for '_jatos/jatos_'. Then select the 'jatos/jatos' one.

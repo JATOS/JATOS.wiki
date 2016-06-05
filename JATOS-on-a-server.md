@@ -57,10 +57,10 @@ pidfile=$dir/RUNNING_PID
   ```
 1. Make it auto-start with the command `sudo update-rc.d jatos defaults`
 
-Now JATOS starts automatically when you start your server and stops when you shut it down. You can also use the init script like any other init script with `sudo /etc/init.d/jatos start|stop|restart`.
+Now JATOS starts automatically when you start your server and stops when you shut it down. You can also use the init script yourself like any other init script with `sudo /etc/init.d/jatos start|stop|restart`.
 
 ### Encryption and HTTPS
-Since JATOS is built with the Play Framework you can easily setup encryption following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.4.x/ConfiguringHttps). Another way is to use an HTTP server in front of JATOS (like Nginx) that manages the encryption.
+Most admins tend to use an additional HTTP server in front of JATOS for encryption purpose. But since JATOS is built with the Play Framework you can also setup encryption directly in JATOS by following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.4.x/ConfiguringHttps).
 
 ### JVM Memory
 If your JATOS instance has a high worker load or runs many different studies, you might have to increase the memory that is available to the JVM that runs JATOS. A clear sign that your JVM needs more memory is a `java.lang.OutOfMemoryError` in your log. To increase the maximal available memory use the `-Xmx` parameter of the JVM. You can set it in the environment variable JAVA_OPTS. E.g. to set it to 2048 MB use `export set JAVA_OPTS="-Xmx2048m"` on a Linux/MacOS X system.

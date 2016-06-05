@@ -1,4 +1,4 @@
-Updating the server instance is equivalent to doing it locally, but make sure that you know what you're doing; especially if you have paired JATOS with a MySQL database.
+Updating the server instance is equivalent to doing it [locally](Update-JATOS), but make sure that you know what you're doing; especially if you have paired JATOS with a MySQL database.
 
 To be absolutely safe you can install the new JATOS version and keep the old one untouched. This way you can switch back if something fails. Just remember that only one JATOS can run at the same time.
 

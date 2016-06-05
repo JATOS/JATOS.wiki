@@ -15,20 +15,52 @@ You should set up a regular backup of your data from JATOS. These include (1.) t
 
 1. You can just make a backup of your study assets folder. If you want to return to a prior version replace the current folder with the backed-up version.
 
+Remember, a backup has to be done of **both** the database **and** the study assets root folder.
+
 ### Change admin's password
 Every JATOS installation has the same default admin password 'admin'. You must change it before the server goes live.
 
 ### HTTP server
-JATOS doesn't need an HTTP server (like Nginx or Apache) - it's its own HTTP server - but can be used in combination with one (e.g. as a proxy or for encryption). JATOS is built with the [Play Framework](https://www.playframework.com/) which in turn uses a Netty HTTP server. Keep in mind that JATOS is using WebSockets for group studies and your HTTP server should be configured to support them.
+JATOS doesn't need an HTTP server (like Nginx or Apache). It is its own HTTP server. But sometimes it is  necessary to have an additional server in front of JATOS (e.g. for HTTPS encryption). And keep in mind that JATOS uses WebSockets for group studies and your HTTP server should be configured to support them.
 
 ### Address and port
 In `loader.sh` (on a Linux server) change the values of 'address' and 'port' accordingly. By default the address is 127.0.0.1 and the port 9000. In principle, this should work on MS Windows servers the same way by changing 'address' and 'port' in `loader.bat` - but we never tested JATOS on an MS Windows server. If you do try it and encounter any issues, please do report them! 
 
-### Restart JATOS
-Don't forget to set up your server to automatically (re-)start JATOS after it rebooted.
+### Auto-start JATOS on Linux/Unix as a daemon
+
+It's nice to have JATOS starts automatically after a start or a reboot of your machine. It's easy to turn the `loader.sh` script that you normally use to start JATOS into an init script for a daemon.
+
+1. Copy the `loader.sh` script to `/etc/init.d/`
+1. Rename it to `jatos`
+1. Change access permission with `chmod og+x jatos`
+1. Edit `/etc/init.d/jatos`
+  1. Specify the IP address and port you want to use
+  1. Comment out the line `#dir="$( cd "$( dirname "$0" )" && pwd )"`
+  1. Add variable `dir=` with the path to your JATOS installation
+
+  The beginning of your `/etc/init.d/jatos` should look like:
+  ```bash
+#!/bin/bash
+# JATOS loader for Linux and MacOS X
+
+# Change IP address and port here
+address="127.0.0.1"
+port="9000"
+dir="/path/to/my/JATOS/installation"
+
+# Don't change after here unless you know what you're doing
+#####################################
+# Get JATOS directory
+#dir="$( cd "$( dirname "$0" )" && pwd )"
+pidfile=$dir/RUNNING_PID
+...
+  ```
+1. Make it auto-start with the command `sudo update-rc.d jatos defaults`
+
+Now JATOS starts automatically when you start your server and stops when you shut it down. You can also use the init script like any other init script with `sudo /etc/init.d/jatos start|stop|restart`.
 
 ### Encryption and HTTPS
-Since JATOS is built with the Play Framework you can easily setup encryption following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.4.x/ConfiguringHttps). Another way is to use an HTTP server in front of JATOS that manages the encryption.
+Since JATOS is built with the Play Framework you can easily setup encryption following their [Documentation about Configuring HTTPS](https://www.playframework.com/documentation/2.4.x/ConfiguringHttps). Another way is to use an HTTP server in front of JATOS (like Nginx) that manages the encryption.
 
 ### JVM Memory
 If your JATOS instance has a high worker load or runs many different studies, you might have to increase the memory that is available to the JVM that runs JATOS. A clear sign that your JVM needs more memory is a `java.lang.OutOfMemoryError` in your log. To increase the maximal available memory use the `-Xmx` parameter of the JVM. You can set it in the environment variable JAVA_OPTS. E.g. to set it to 2048 MB use `export set JAVA_OPTS="-Xmx2048m"` on a Linux/MacOS X system.

@@ -29,10 +29,10 @@ Now we follow the first steps of [Docker Cloud's tour](https://cloud.docker.com/
 1. Go back to [Docker Cloud's tour](https://cloud.docker.com/onboarding/) and create a service:
   1. Select **Public Repositories** and search for '_jatos/jatos_'. Then select the 'jatos/jatos' one.
   1. In the **Service Configuration** leave everything as it is except the ports. There add a port and use 9000 as Container Port, check Published, and use 80 in Node port. Here is a screen shot of the ports:
-![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/screenshot_docker_cloud_port.png)
+![AWS Screenshot](https://github.com/JATOS/JATOS/wiki/images/screenshot_docker_cloud_port.png)
   1. Then click **Create and deploy**. You get to the Service dashboard and in the Status column you should see 'Starting' and then after a couple of seconds 'Running'. In the back Docker Cloud did all the magic: it deployed the JATOS Docker container to Amazon's EC2.
   1. Check out your freshly created JATOS web page in the cloud: Go to your Amazon AWS account / EC2 / Instances. Click on the instance with xxx-many-numbers-xxx.node.dockerapp.io as the name (there is only one if you are using AWS for the first time). Then have a look at the bottom and open the Description tab. There is information about your cloud instance including your public IP and public DNS. Both lead you to your JATOS web page.
-![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/AWS_instances_IP_DNS.png)
+![AWS Screenshot](https://github.com/JATOS/JATOS/wiki/images/AWS_instances_IP_DNS.png)
 
 That's all! You now have a JATOS installation in the cloud.
 (The last two points in Docker Cloud's tour ('Create a stack' and 'Repositories') aren't necessary for JATOS since we have only one container and don't intend to use their repository.)

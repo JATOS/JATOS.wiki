@@ -32,6 +32,7 @@ There's a convenient function that adds all these IDs to a given object. See fun
 
 * `jatos.studyProperties` - All the properties (except the JSON input data) you entered for this study
   * `jatos.studyProperties.title` - Study's title
+  * `jatos.studyProperties.uuid` - Study's UUID
   * `jatos.studyProperties.description` - Study's description
   * `jatos.studyProperties.locked` - Whether the study is locked or not
   * `jatos.studyProperties.dirName` - Study's dir name in the file system of your JATOS installation
@@ -44,6 +45,7 @@ There's a convenient function that adds all these IDs to a given object. See fun
 
 * `jatos.componentProperties` - All the properties (except the JSON input data) you entered for this component
   * `jatos.componentProperties.title` - Component's title
+  * `jatos.componentProperties.uuid` - Component's UUID
   * `jatos.componentProperties.htmlFilePath` - Path to Component's HTML file in your JATOS installation
   * `jatos.componentProperties.reloadable` - Whether it's reloadable
 * `jatos.componentJsonInput` - The JSON input you entered in the component's properties.

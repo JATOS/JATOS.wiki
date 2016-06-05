@@ -1,5 +1,12 @@
 To run studies online, e.g. with Mechanical Turk, JATOS has to be installed on a server. Server instances of JATOS have slightly different configuration requirements than local instances. **This text aims at server admins who wants to setup a server running JATOS and who know their way around server management.**
 
+There are several ways to bring JATOS to the internet. You can install it
+* on your own dedicated server
+* in the cloud on an Infrastructure as a Service (IaaS)
+* in the cloud with a Docker container
+
+The first two are discussed here in this page. For the last one JATOS provides a [Docker image](https://hub.docker.com/r/jatos/jatos/) and an example is explained in [this wiki](JATOS-with-Docker-in-Amazon%27s-Cloud). 
+
 The actual JATOS instance on a server isn't too different from a local one. It basically involves telling JATOS which IP address and port it should use and (optionally) replace the H2 database with a MySQL one. There are other issues however, not directly related to JATOS, that you should consider when setting up a server. These include: setting up automatic, regular backups of your data, an automatic restart of JATOS after a server reboot, encryption, additional HTTP server, etc. The purpose of this page is not to teach you how to set up a server in general (you do need to know a little bit about Internet and security issues and should not try it at home unless you know what you're doing!). Here, we simply cover the steps to server setup that are related to JATOS. 
 
 ### Java

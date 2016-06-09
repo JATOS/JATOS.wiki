@@ -37,4 +37,7 @@ Now we follow the first steps of [Docker Cloud's tour](https://cloud.docker.com/
 That's all! You now have a JATOS installation in the cloud.
 (The last two points in Docker Cloud's tour ('Create a stack' and 'Repositories') aren't necessary for JATOS since we have only one container and don't intend to use their repository.)
 
-Note that it is also possible to add HTTPS encryption to your AWS instance. This can be achieved with a [load balancer in AWS and you'd need a certificate](http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-create-https-ssl-load-balancer.html). But I don't want to explain this here in detail and if you have questions or need advice [[contact us]] directly.
+### Some notes
+
+* It is also possible to add HTTPS encryption to your AWS instance. This can be achieved with a [load balancer in AWS and you'd need a certificate](http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-create-https-ssl-load-balancer.html). But I don't want to explain this here in detail and if you have questions or need advice [[contact us]] directly.
+* Be aware that each time you redeploy the JATOS docker container you practically install it anew and therefore delete the study assets and database of the old one. If you want to keep your old study assets and result data you have to make a backup of them. Have a look at [[Updating a JATOS server installation]] for instructions.

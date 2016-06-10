@@ -27,9 +27,11 @@ Now we follow the first steps of [Docker Cloud's tour](https://cloud.docker.com/
 1. As cloud provider choose Amazon. There you have to provide credentials from AWS to Docker Cloud. This is some kind of authentication. Follow this [tutorial](https://docs.docker.com/docker-cloud/infrastructure/link-aws/) (it's easier than it seems).
 1. Go back to [Docker Cloud's tour](https://cloud.docker.com/onboarding/) and deploy a node on AWS. You can go with the defaults, but I would suggest to use a micro instance instead of the nano one to have more memory (and it's still included in [Amazon's free tier](http://aws.amazon.com/free/)).
 1. Go back to [Docker Cloud's tour](https://cloud.docker.com/onboarding/) and create a service:
-  1. Select **Public Repositories** and search for '_jatos/jatos_'. Then select the 'jatos/jatos' one.
+  1. Select **Public Repositories** and search for '_jatos/jatos_'. Then select the _jatos/jatos_ one.
   1. In the **Service Configuration** leave everything as it is except the ports. There add a port and use 9000 as Container Port, check Published, and use 80 in Node port. Here is a screen shot of the ports:
-![AWS Screenshot](https://github.com/JATOS/JATOS/wiki/images/screenshot_docker_cloud_port.png)
+![Docker Cloud Screenshot](https://github.com/JATOS/JATOS/wiki/images/screenshot_docker_cloud_port.png)
+  1. In **Environment variables** add the environment variable _JAVA_OPTS_ with the value _-Dpidfile.path=/dev/null_ like in the screenshot:
+![Docker Cloud Screenshot](https://github.com/JATOS/JATOS/wiki/images/docker_cloud_env.png)
   1. Then click **Create and deploy**. You get to the Service dashboard and in the Status column you should see 'Starting' and then after a couple of seconds 'Running'. In the back Docker Cloud did all the magic: it deployed the JATOS Docker container to Amazon's EC2.
   1. Check out your freshly created JATOS web page in the cloud: Go to your Amazon AWS account / EC2 / Instances. Click on the instance with xxx-many-numbers-xxx.node.dockerapp.io as the name (there is only one if you are using AWS for the first time). Then have a look at the bottom and open the Description tab. There is information about your cloud instance including your public IP and public DNS. Both lead you to your JATOS web page.
 ![AWS Screenshot](https://github.com/JATOS/JATOS/wiki/images/AWS_instances_IP_DNS.png)

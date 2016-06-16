@@ -8,7 +8,7 @@ There are two ways to create a new study:
 2. take an existing study (e.g. from [Example Studies](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies)) as a prototype and modify it bit by bit. We recommend you start with this to get a quick idea of how JATOS works. Just import an existing study (e.g. one from the study examples) and clone it by clicking on More --> Clone in the study bar.
 
 ### Write your own studies in JavaScript
-The most difficult part - though it's still easy! - is to learn to write your own study component scripts, using HTML, CSS and JavaScripts. 
+The most difficult part - though it's still easy! - is to learn to write your own study component scripts, using HTML, CSS and JavaScripts. Or, instead of reinventing the wheel, you could use a framework like jsPsych that helps you with this (see [[jsPsych and JATOS]]).
 
 Check out the [[Mandatory lines in your components' HTML]] page to know what you absolutely must include in your scripts in order to let JATOS see them. Also check out the [[jatos.js Reference]], that contains a set of very useful functions that you have to use to communicate with jatos (to e.g. submit and receive data).
   

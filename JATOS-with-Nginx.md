@@ -70,7 +70,7 @@ http {
                         proxy_pass              http://jatos-backend;
                         proxy_set_header        Upgrade $http_upgrade;
                         proxy_set_header        Connection $connection_upgrade;
-                        proxy_read_timeout      3600;
+                        proxy_read_timeout      3600; # keep open even without any transmission
                 }
 
                 # all other traffic

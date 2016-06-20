@@ -30,7 +30,7 @@ Remember, a backup has to be done of **both** the database **and** the study ass
 Every JATOS installation has the same default admin password 'admin'. You must change it before the server goes live.
 
 ### HTTP server
-JATOS doesn't need an HTTP server (like Nginx or Apache). It is its own HTTP server. But sometimes it is  necessary to have an additional server in front of JATOS (e.g. for HTTPS encryption). And keep in mind that JATOS uses WebSockets for group studies and your HTTP server should be configured to support them.
+JATOS doesn't need an HTTP server (like Nginx or Apache). It is its own HTTP server. But sometimes it is  necessary to have an additional server in front of JATOS (e.g. for HTTPS encryption). And keep in mind that JATOS uses WebSockets for group studies and your HTTP server should be configured to support them. In {{JATOS with Nginx]] we show a sample configuration for Nginx.
 
 ### Address and port
 In `loader.sh` (on a Linux server) change the values of 'address' and 'port' accordingly. By default the address is 127.0.0.1 and the port 9000. In principle, this should work on MS Windows servers the same way by changing 'address' and 'port' in `loader.bat` - but we never tested JATOS on an MS Windows server. If you do try it and encounter any issues, please do report them! 

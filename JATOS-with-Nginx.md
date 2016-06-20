@@ -1,10 +1,6 @@
-[Nginx](https://www.nginx.com/) is a popular web server.
+This is an example for a configuration of [Nginx](https://www.nginx.com/) as a proxy in front of JATOS. It supports encryption (HTTPS) and WebSockets for JATOS' group studies. 
 
-* not necessary (JATOS is it's own web server)
-* Encryption HTTPS
-* Websockets for group studies
-
-I was using this Nginx configuration (`/etc/nginx/nginx.conf`):
+The following is the content of `/etc/nginx/nginx.conf`. Change it to your needs. You probably want to change your servers address (`www.example.com` in the example).
 
 ```shell
 user www-data;

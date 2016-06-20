@@ -20,9 +20,6 @@ http {
         sendfile on;
         keepalive_timeout 65;
 
-        # server_names_hash_bucket_size 64;
-        # server_name_in_redirect off;
-
         include /etc/nginx/mime.types;
         default_type application/octet-stream;
 
@@ -44,6 +41,7 @@ http {
                 ''      close;
         }
 
+        # redirect http to https
         server {
                 listen       80;
                 server_name www.example.com;

@@ -38,6 +38,7 @@ http {
                 server 127.0.0.1:9000;
         }
 
+        # needed for websockets
         map $http_upgrade $connection_upgrade {
                 default upgrade;
                 ''      close;

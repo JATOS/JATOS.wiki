@@ -1,6 +1,6 @@
-This is an example for a configuration of [Nginx](https://www.nginx.com/) as a proxy in front of JATOS. It supports encryption (HTTPS) and WebSockets for JATOS' group studies. 
+This is an example for a configuration of [Nginx](https://www.nginx.com/) as a proxy in front of JATOS. It is not necessary to run JATOS with a proxy but it's common. It supports encryption (HTTPS) and WebSockets for JATOS' group studies. 
 
-The following is the content of `/etc/nginx/nginx.conf`. Change it to your needs. You probably want to change your servers address (`www.example.com` in the example).
+The following is the content of `/etc/nginx/nginx.conf`. Change it to your needs. You probably want to change your servers address (`www.example.com` in the example) and the path to the SSL certificate and its key.
 
 ```shell
 user www-data;

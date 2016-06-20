@@ -34,8 +34,13 @@ http {
         proxy_set_header   Host $http_host;
         proxy_http_version 1.1;
 
-        upstream my-backend {
+        upstream jatos-backend {
                 server 127.0.0.1:9000;
+        }
+
+        map $http_upgrade $connection_upgrade {
+                default upgrade;
+                ''      close;
         }
 
         server {
@@ -49,21 +54,29 @@ http {
                 ssl                  on;
 
                 # http://www.selfsignedcertificate.com/ is useful for development testing
-                ssl_certificate      /etc/ssl/certs/my_certificate.crt;
-                ssl_certificate_key  /etc/ssl/private/my_certificate.key;
+                ssl_certificate      /etc/ssl/certs/localhost.crt;
+                ssl_certificate_key  /etc/ssl/private/localhost.key;
 
                 # From https://bettercrypto.org/static/applied-crypto-hardening.pdf
                 ssl_prefer_server_ciphers on;
                 ssl_protocols TLSv1 TLSv1.1 TLSv1.2; # not possible to do exclusive
                 ssl_ciphers 'EDH+CAMELLIA:EDH+aRSA:EECDH+aRSA+AESGCM:EECDH+aRSA+SHA384:EECDH+aRSA+SHA256:EECDH:+CAMELLIA256:+AES256:+CAMELLIA128:+AES128:+SSLv3:!aNULL:!eNULL:!LOW:!3DES:!MD5:!EXP:!PSK:!DSS:!RC4:!SEED:!ECDSA:CAMELLIA256-SHA:AES256-SHA:CAMELLIA128-SHA:AES128-SHA';
-                add_header Strict-Transport-Security max-age=15768000; # six months
-                # use this only if all subdomains support HTTPS!
-                # add_header Strict-Transport-Security "max-age=15768000; includeSubDomains"
+                add_header Strict-Transport-Security "max-age=15768000; includeSubDomains"
 
                 keepalive_timeout    70;
                 server_name www.example.com;
+
+                # websocket location (JATOS' group channel)
+                location ~ "^/publix/[\d]+/group/join" {
+                        proxy_pass              http://jatos-backend;
+                        proxy_set_header        Upgrade $http_upgrade;
+                        proxy_set_header        Connection $connection_upgrade;
+                        proxy_read_timeout      3600;
+                }
+
+                # all other traffic
                 location / {
-                        proxy_pass  http://my-backend;
+                        proxy_pass              http://jatos-backend;
                 }
         }
 
@@ -71,5 +84,6 @@ http {
         error_log /var/log/nginx/error.log;
 
         include /etc/nginx/conf.d/*.conf;
+        include /etc/nginx/sites-enabled/*;
 }
 ```

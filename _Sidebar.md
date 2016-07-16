@@ -53,6 +53,8 @@
 
 **[[JATOS with Nginx]]**
 
+**[[JATOS in Amazon's Cloud (without Docker)]]**
+
 **[[JATOS with Docker in Amazon's Cloud]]**
 
 **[[Updating a JATOS server installation]]**

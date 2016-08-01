@@ -15,6 +15,7 @@ events {
 http {
         sendfile on;
         keepalive_timeout 65;
+        client_max_body_size 500M;
 
         include /etc/nginx/mime.types;
         default_type application/octet-stream;

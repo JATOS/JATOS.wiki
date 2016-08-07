@@ -4,23 +4,21 @@ To get started in 4 steps, we recommend that you:
 
 1. **Open JATOS' GUI by going to <a href="http://localhost:9000/" target="_blank">http://localhost:9000/</a> in your browser window**
 
-1. **Download and import the Basic Example Study**
+1. **Download and import an example study**
 
-  The Basic Example Study will let you explore JATOS. 
+  1. Download one of the [Example Studies](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies), e.g. the 'Go- / No-Go Task' with jsPsych. Do not unzip the downloaded file. 
 
-  1. Download the [Basic Example Study](https://github.com/JATOS/JATOS_examples/raw/master/examples/basic_example_study.zip). Don't unzip this file. 
-
-  1. Import the zip file into JATOS. To do this, go to JATOS in your browser and click on **Import Study** in the header. A file manager window will pop up. Simply navigate to and select the .zip file you just downloaded.
-
-  **Hint**: JATOS will not allow you to import a study if its filename matches the name of a subfolder already included in the assets root folder. All you have to do is delete or rename one of your studies to prevent the name conflict. (Be careful with study renaming though!) You should then be able to import the new study.
+  1. Import the study into JATOS: Go to JATOS' GUI in your browser and click on **Import Study** in the header. Choose the .zip file you just downloaded. The imported study should appear in the sidebar on the left.
 
 1. **Explore the GUI**
 
-  In the sidebar click on 'Basic Example Study' to get into the study's page. 
+  In the sidebar click the study to get into the study's page. 
 
-  To do a test run of the entire study, click on 'Show'.
+  To do a test run of the entire study, click on **Run** in the toolbar on top of the page.
 
-  If you finished running through one or all components of the study, you can check the results. To see whole-study results, click on the 'Results' button on the top of the page. To see results from individual components, click on the 'Results' buttons on each component's row.
+  If you finished running through the study, you can check the results. 
+  * To see whole-study results, click on the **Results** button on the top of the page.
+  * To see results from individual components, click on the **Results** buttons on each component's row.
 
   _Here's a screenshot of a study's results view:_
 

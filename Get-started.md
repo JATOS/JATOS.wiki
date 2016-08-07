@@ -20,6 +20,8 @@
   * To see whole-study results, click on the **Results** button on the top of the page.
   * To see results from individual components, click on the **Results** buttons on each component's row.
 
+  You can see each result's details be clicking on the little arrow to the left of its row.
+
   _Here's a screenshot of a study's results view:_
 
 ![GUI screenshot](images/Results Screenshot.png)

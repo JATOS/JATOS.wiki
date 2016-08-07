@@ -2,7 +2,7 @@ JATOS basically cares for the server side: it stores result data, does worker ma
 
 In [our example studies](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies) are a couple of jsPsych ones.
 
-## How to turn your jsPsych script into a JATOS study
+## How to turn your jsPsych experiment into a JATOS study
 
 1. Include the `jatos.js` library in the `<head>`
    ```javascript
@@ -17,3 +17,22 @@ In [our example studies](https://github.com/JATOS/JATOS_examples/wiki/Example-St
      });
    });
    ```
+That's all. If you additionally want to send your result data to JATOS read on.
+
+## Send jsPsych's result data back to JATOS
+
+Here we use jsPsych's function `jsPsych.data.getData()` to collect the data into a variable and then 'stringify' the JSON format into a simple string.
+Then we use JATOS' function `submitResultData` to send your result to JATOS and asks JATOS to move to the next component, if there is one.
+
+```javascript
+jatos.onload(function() {
+  jsPsych.init( {
+    // ...
+    on_finish: function() {
+      var resultJson = JSON.stringify(jsPsych.data.getData());
+      jatos.submitResultData(resultJson, jatos.startNextComponent);
+    }
+  });
+});
+```
+

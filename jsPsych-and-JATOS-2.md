@@ -22,7 +22,7 @@ That's all. If you additionally want to send your result data to JATOS read on.
 ## Send jsPsych's result data back to JATOS
 
 Here we use jsPsych's function `jsPsych.data.getData()` to collect the data into a variable and then 'stringify' the JSON format into a simple string.
-Then we use JATOS' function `submitResultData` to send your result to JATOS and asks JATOS to move to the next component, if there is one.
+Then we use JATOS' function `jatos.submitResultData` to send your result to JATOS and asks JATOS to move to the next component, if there is one.
 
 ```javascript
 jatos.onload(function() {

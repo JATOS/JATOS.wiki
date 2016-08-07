@@ -3,7 +3,7 @@ So, now you've installed JATOS and tried out all the examples studies. What now?
 ### Create a new study ###
 There are two ways to create a new study:
 
-1. from scratch by pressing the 'New Study' button in the header of each JATOS page. Then edit the study properties and add new components manually.
+1. from scratch by pressing the **New Study** button in the header of each JATOS page. Then edit the study properties and add new components manually.
 
 2. take an existing study (e.g. from [Example Studies](https://github.com/JATOS/JATOS_examples/wiki/Example-Studies)) as a prototype and modify it bit by bit. We recommend you start with this to get a quick idea of how JATOS works. Just import an existing study (e.g. one from the study examples) and clone it by clicking on More --> Clone in the study bar.
 
@@ -17,8 +17,8 @@ If you are a newbie to HTML/JavaScript programming, there are LOADS of free and 
 ### Import / Export of studies
 Usually you conveniently develop your study on your local computer where you have a [local installation of JATOS](Installation). Then just use the export and import buttons in your installations to transfer the study to your [JATOS server](JATOS-on-a-server).
 
-1. In the GUI of your local installation press Export in the Study Toolbar. JATOS saves your study asset folder and some data about your study and it's components (mostly the properties) into a ZIP file and lets you download it. Leave the ZIP file as it is.
-1. In the GUI of your server installations press Import in the header. Select the ZIP you saved in step 1. JATOS will upload and unpack your study.
+1. In the GUI of your local installation press **Export** in the Study Toolbar. JATOS saves your study asset folder and some data about your study and it's components (mostly the properties) into a ZIP file and lets you download it. Leave the ZIP file as it is.
+1. In the GUI of your server installations press **Import** in the header. Select the ZIP you saved in step 1. JATOS will upload and unpack your study.
 
 If you have trouble with the export and you are using a Safari browser have a look into [this issue in our Troubleshooting section](Troubleshooting#export-study-not-downloading-a-zip-in-safari-browsers).
 

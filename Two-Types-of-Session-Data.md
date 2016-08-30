@@ -12,5 +12,6 @@ iii. keep track of the number of iterations of a given component that is repeate
 ## Group Session Data
 
 The Group Session Data is useful to share information between members of a given group. Some examples include:
+
 i. responses to each trial in a group study like the Prisoner's Dilemma
 ii. gender of group members 

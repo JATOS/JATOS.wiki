@@ -5,13 +5,14 @@ The difference between session data and the result data is that the results are 
 ## Study Session Data
 
 The Study Session Data is useful to share information between components of a given study. Some examples include: 
-i. send information about percentage of correct responses in component 1 to component 2.
-ii. have a study-wide progress bar, showing how much of the entire study has been completed.
-iii. keep track of the number of iterations of a given component that is repeated.
+
+* Sending information about percentage of correct responses in component 1 to component 2.
+* Having a study-wide progress bar, showing how much of the entire study has been completed.
+* Keeping track of the number of iterations of a given component that is repeated.
 
 ## Group Session Data
 
 The Group Session Data is useful to share information between members of a given group. Some examples include:
 
-i. responses to each trial in a group study like the Prisoner's Dilemma
-ii. gender of group members 
+* Responses to each trial in a group study like the Prisoner's Dilemma
+* gender of group members 

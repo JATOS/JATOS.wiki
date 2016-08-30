@@ -1,4 +1,4 @@
-If you run a study during development from within the JATOS GUI you will do so as a Jatos worker. There are [other worker types](Worker-Types) for actually running a study with participants.
+If you run a study during development from within the JATOS GUI you will do so as a Jatos worker. There are [other worker types](Worker-Types) to distribute to real participants.
 
 A worker in JATOS is a person who runs a study. A batch organizes workers and their study runs and results. Each study has a Batch Manager.
 
@@ -8,9 +8,15 @@ For all worker types except Jatos and MTurk you'll need to generate links to sen
 
 ### Restrictions
 
-1. Common to all worker types is that **the same worker can do only one study at the same time**. If a worker is running a study and starts another study run, the first study run will automatically be finished with an error. This is independent of whether the study runs are in the same or different browsers.
+1.Common to all worker types is that **the same worker can do only one study at the same time**. If a worker is running a study and starts another study run, the first study run will automatically be finished with an error. This is independent of whether the study runs are in the same or different browsers.
 
-1. **The same browser can only run one study at the same time**. If you start a second study in a browser where you have started a first study, the first study will automatically be finished with an error.
+1. **[Valid only for versions 2.1.12 and older]**
+
+**The same browser can only run one study at the same time**. If you start a second study in a browser where you have started a first study, the first study will automatically be finished with an error.
+
+1. **[Valid only for versions 2.2.1 and newer]**
+
+**The same browser can run one study in up to 10 different tabs**. This is useful if you want to test a group study. You can open up to 10 different tabs in the same browser (with a personal multiple link or as the jatos worker) and all these 10 "different" workers will interact with each other. Once you open the 11th tab, the first worker will be thrown out of the group. 
 
 ## Batch Manager
 

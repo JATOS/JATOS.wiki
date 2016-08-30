@@ -2,10 +2,12 @@
 
 Try reloading the browser. 
 
+***
 ### Export study not downloading a .zip in Safari browsers
 
 As a default, Safari automatically unzips every archive file after downloading it. When you export a study, JATOS zips your study together (study properties, all components, and all files like HTML, JavaScripts, images) and delivers it to your browser, who should save it in your local computer. Safari's default unzipping interferes with this. Follow [these instructions](https://discussions.apple.com/thread/1958374?start=0&tstart=0) to prevent Safari's automatic unzip.
 
+***
 ### JATOS fails to start?
 
 <b>(Or, if you are running Windows, do you get the message 'JATOS is already running. Press any key to continue'...)</b>
@@ -22,7 +24,7 @@ Here is how it should look if JATOS started successfully:
 
 ![jatos doesn't start](https://raw.githubusercontent.com/wiki/JATOS/JATOS/images/shell_start2.png)
  
-
+***
 ### Read log file in the browser
 
 In a perfect world, JATOS always works smoothly and, when it doesn't, it describes the problem in an error message. Unfortunately we aren't in a perfect world: every now and then something will go wrong and you might not get any clear error messages, or no message at all. In these (rare) cases, you can look into JATOS' log file to try to find what the problem might be.  

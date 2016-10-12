@@ -12,4 +12,5 @@
 * ATOM - http://atom.io
 * Sublime - http://sublimetext.com
 
-### Workshop Go/No-Go example 
+### Workshop Go/No-Go example
+https://github.com/JATOS/JATOS_examples/raw/master/examples/workshop_2016_-_go___no_go.zip

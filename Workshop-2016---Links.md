@@ -8,7 +8,7 @@
 * http://jsonformatter.org/
 
 ### Editors, e.g.
-* VSC - http://code.visualstudio.com
+* Visual Studio Code - http://code.visualstudio.com
 * ATOM - http://atom.io
 * Sublime - http://sublimetext.com
 

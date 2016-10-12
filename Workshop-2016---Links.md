@@ -10,11 +10,14 @@ http://docs.jspsych.org/plugins/jspsych-single-stim/
 
 ### JSON formatter
 https://jsonformatter.curiousconcept.com/
+
 http://jsonformatter.org/
 
 ### Editors
 VSC - http://code.visualstudio.com
+
 ATOM - http://atom.io
+
 Sublime - http://sublimetext.com
 
 Example study link

@@ -1,3 +1,6 @@
+### Slides
+* JATOS Workshop - JavaScript Intro https://docs.google.com/presentation/d/1yR7eAds9CKg7O8VpynjMGN5qCJP-Tv4_9w1gXumDxm0/edit?usp=sharing
+
 ### jsPsych docs
 * plugins overview - http://docs.jspsych.org/plugins/overview/
 * jsPsych text plugin - http://docs.jspsych.org/plugins/jspsych-text/
@@ -7,6 +10,9 @@
 ### JSON formatter, e.g.
 * https://jsonformatter.curiousconcept.com/
 * http://jsonformatter.org/
+
+### JSON to CSV example study
+* 
 
 ### Editors, e.g.
 * Visual Studio Code - http://code.visualstudio.com

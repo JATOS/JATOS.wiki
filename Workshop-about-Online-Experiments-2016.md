@@ -14,7 +14,7 @@
 * http://jsonformatter.org/
 
 ### CSV Format
-* [JATOS example study that stores in CSV format](https://github.com/JATOS/JATOS_examples/raw/master/examples/csv_example.zip)
+* [JATOS example study that stores in CSV format](https://github.com/JATOS/JATOS_examples/raw/master/examples/results_as_csv_example.zip)
 * Web formatter: e.g. https://konklone.io/json/, http://www.convertcsv.com/json-to-csv.htm
 
 ### Editors (e.g.)

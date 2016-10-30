@@ -1,5 +1,5 @@
 ### Slides
-* JATOS Workshop - JavaScript Intro https://docs.google.com/presentation/d/1yR7eAds9CKg7O8VpynjMGN5qCJP-Tv4_9w1gXumDxm0/edit?usp=sharing
+* [JATOS Workshop - JavaScript Intro](https://docs.google.com/presentation/d/1yR7eAds9CKg7O8VpynjMGN5qCJP-Tv4_9w1gXumDxm0/edit?usp=sharing)
 
 ### jsPsych docs
 * plugins overview - http://docs.jspsych.org/plugins/overview/

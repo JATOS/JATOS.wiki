@@ -6,8 +6,8 @@
 * [Workshop Go/No-Go example](https://github.com/JATOS/JATOS_examples/raw/master/examples/workshop_2016_-_go___no_go.zip)
 
 ### jsPsych Docs
-* plugins overview - http://docs.jspsych.org/plugins/overview/
-* [slides of jsPsych workshop 2015]( https://docs.google.com/presentation/d/1sBMW2uBvT82sVc1esZzNLxYwBE4urizNtXc4lH4treY/edit#slide=id.p)
+* Plugins overview - http://docs.jspsych.org/plugins/overview/
+* [Slides of jsPsych workshop 2015]( https://docs.google.com/presentation/d/1sBMW2uBvT82sVc1esZzNLxYwBE4urizNtXc4lH4treY/edit#slide=id.p)
 
 ### JSON Formatter (e.g.)
 * https://jsonformatter.curiousconcept.com/

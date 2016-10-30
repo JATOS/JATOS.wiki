@@ -11,7 +11,7 @@
 * https://jsonformatter.curiousconcept.com/
 * http://jsonformatter.org/
 
-### JSON to CSV
+### CSV Format
 * [JATOS example study that stores in CSV format](https://github.com/JATOS/JATOS_examples/raw/master/examples/csv_example.zip)
 * Web formatter: e.g. https://konklone.io/json/, http://www.convertcsv.com/json-to-csv.htm
 

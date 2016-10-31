@@ -1,7 +1,7 @@
 # Workshop at School of Mind and Brain on 14th October 2016
 
 ### Worksshop Material
-* Here goes Eli's PDF
+* [JATOS Workshop - General aspects and GUI walkthrough](https://drive.google.com/file/d/0B2WVG5Z5hjh0dTVIYlBadW9DaDQ/view?usp=sharing)
 * [JATOS Workshop - JavaScript Intro](https://docs.google.com/presentation/d/1yR7eAds9CKg7O8VpynjMGN5qCJP-Tv4_9w1gXumDxm0/edit?usp=sharing)
 * [Workshop Go/No-Go example](https://github.com/JATOS/JATOS_examples/raw/master/examples/workshop_2016_-_go___no_go.zip)
 

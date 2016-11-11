@@ -24,3 +24,8 @@ MTurk workers access a study **only once**, through a link in Amazon's Mechanica
 These are external workers that can **run a study only once**. You could distribute a _General Single_ link through a mailing list or posting it on a public website. It is essentially useful for cases where you want to collect data from a large numbers of workers. Each new worker accessing the study will be assigned a new General Single Worker. 
 
 Keep in mind, however, that JATOS uses the browser's cookies to decide whether a worker has already accessed a study. If a worker uses a different computer, a new browser, or simply deletes their browser's cookies, then JATOS will assume that it's a new worker. So the same person can easily use a General Single link several times.  
+
+### "Preview" Links
+A normal **General Single** or **Personal Single** is restrictive: once a worker clicked on the link, that's it. JATOS will not let them run the study twice. But in some cases you may want to distribute a link and let your workers preview the first component of your study (where you could e.g. describe what they will have to do, how long it will take, etc). Often, workers see this description and decide that they want to do the study later. To allow them to do this, just click the checkbox **Allow preview** to add the `&pre` to the link. This will let your workers run the first component (only) of a study as many times as they want. Once the start the second component, JATOS will restrict access as in the normal case for **General Single** and **Personal Single**.
+
+![GUI Screenshot](images/Screen Shot 2016-11-11 at 09.00.47.png)

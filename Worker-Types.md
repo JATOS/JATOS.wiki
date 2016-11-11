@@ -5,7 +5,7 @@ Jatos workers run a study (or any of its components individually) by clicking on
 **Jatos workers can run the same study as many times as they want.**
 
 ### Personal Single Worker 
-These are external workers that can **only run the study once**.
+These are external workers that can **only run the study once** ([*But see Preview Links](#"Preview" Links)).
 You send a _Personal Single_ link to workers that you contact individually. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym). 
 Personalized single links with single access are useful in small studies, where it's feasible to contact each worker individually, or (e.g.) you want to be able to pair up several results (either from the same or different studies) in a longitudinal design.  
 
@@ -21,7 +21,7 @@ MTurk workers access a study **only once**, through a link in Amazon's Mechanica
 **DATA PRIVACY NOTE:** If the same worker from AMT does two of your studies, the two results will be paired with the same MTurk Worker in JATOS. This means that you could gather data from different studies, without your workers ever consenting to it. For this reason, we recommend that you delete your data from JATOS as soon as you finish a study. This way, if the same worker from AMT takes part in a different study, they will get a new MTurk Worker, and you will not be able to automatically link their data between different studies. See our [[Data Privacy and Ethics]] page for more details on this.  
 
 ### General Single Worker 
-These are external workers that can **run a study only once**. You could distribute a _General Single_ link through a mailing list or posting it on a public website. It is essentially useful for cases where you want to collect data from a large numbers of workers. Each new worker accessing the study will be assigned a new General Single Worker. 
+These are external workers that can **run a study only once** ([*But see Preview Links](#"Preview" Links)). You could distribute a _General Single_ link through a mailing list or posting it on a public website. It is essentially useful for cases where you want to collect data from a large numbers of workers. Each new worker accessing the study will be assigned a new General Single Worker. 
 
 Keep in mind, however, that JATOS uses the browser's cookies to decide whether a worker has already accessed a study. If a worker uses a different computer, a new browser, or simply deletes their browser's cookies, then JATOS will assume that it's a new worker. So the same person can easily use a General Single link several times.  
 

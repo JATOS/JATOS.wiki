@@ -28,4 +28,4 @@ Keep in mind, however, that JATOS uses the browser's cookies to decide whether a
 ### Preview Links
 A normal **General Single** or **Personal Single** is restrictive: once a worker clicked on the link - that's it. JATOS will not let them run the study twice. But in some cases you may want to distribute a link and let your workers preview the first component of your study (where you could e.g. describe what they will have to do, how long it will take, ask for consent, etc). Often, workers see this description and decide that they want to do the study later. To allow them to do this, activate the checkbox **Allow preview** (this will add a `&pre` to the end of the URL). Now your workers can use the link as often as they want - as long as they do not go further than the first component. But once the second component is started, JATOS will restrict access to the study in the usual way as it is for **General Single** and **Personal Single** workers. This means another usage of the link will lead to an error.
 
-![GUI Screenshot](images/view_general_single_run.png)
+![GUI Screenshot](images/preview_general_single_run.png)

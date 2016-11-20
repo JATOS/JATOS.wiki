@@ -7,13 +7,13 @@ Jatos workers run a study (or any of its components individually) by clicking on
 ### Personal Single Worker 
 These are external workers that can **only run the study once** ([*But see Preview Links](#preview-links)).
 You send a _Personal Single_ link to workers that you contact individually. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym). 
-Personalized single links with single access are useful in small studies, where it's feasible to contact each worker individually, or (e.g.) you want to be able to pair up several results (either from the same or different studies) in a longitudinal design.  
+Personalized single links with single access are useful in small studies, where it's feasible to contact each worker individually, or (e.g.) you want to be able to pair up several results (either from the same or different studies) in a longitudinal design. You can bulk add up to 100 Personal Single Workers at once by changing the **Amount** value.
 
 ![GUI Screenshot](images/create_personal_single_run.png)
 ![GUI Screenshot](images/view_personal_single_run.png)
 
 ### Personal Multiple Worker (personal with multiple access)
-These are external workers that **can run a study as many times as they want**. You could send _Personal Multiple_ links to your pilot workers. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym).
+These are external workers that **can run a study as many times as they want**. You could send _Personal Multiple_ links to your pilot workers. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym). You can bulk add up to 100 Personal Multiple Workers at once by changing the **Amount** value.
 
 ### MTurk Worker
 MTurk workers access a study **only once**, through a link in Amazon's Mechanical Turk (AMT). Each MTurk worker in JATOS corresponds to a single worker in AMT. 

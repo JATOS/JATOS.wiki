@@ -9,7 +9,7 @@ You can read [open access paper](http://journals.plos.org/plosone/article?id=10.
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Home screenshot.png)
 
 ### JATOS at a glance: 
-* Run studies on your **own server**. This means that you keep complete control over who can access your result data. (It's NSA-safe!)
+* Run studies on your **own server**. This means that you keep complete control over who can access your result data.
 * **Run group studies.** 
 * It’s GUI-based, so there's no need to use the terminal to talk to your server. 
 * **Mobile phone ready**: Run your own, tailor-made studies, on any device with a browser (mobile phone, tablet, desktop, lab computer, thin client).

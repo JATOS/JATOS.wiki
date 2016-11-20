@@ -6,7 +6,7 @@ Jatos workers run a study (or any of its components individually) by clicking on
 
 ### Personal Single Worker 
 These are external workers that can **only run the study once** ([*But see Preview Links](#preview-links)).
-You send a _Personal Single_ link to workers that you contact individually. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym). 
+You send a _Personal Single_ link to workers that you contact individually. Each link can be personalized with a **Comment** you provide while creating it (e.g. by providing a pseudonym). 
 Personalized single links with single access are useful in small studies, where it's feasible to contact each worker individually, or (e.g.) you want to be able to pair up several results (either from the same or different studies) in a longitudinal design. You can bulk add up to 100 Personal Single Workers at once by changing the **Amount** value.
 
 ![GUI Screenshot](images/create_personal_single_run.png)

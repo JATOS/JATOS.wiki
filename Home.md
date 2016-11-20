@@ -12,7 +12,8 @@ You can read [open access paper](http://journals.plos.org/plosone/article?id=10.
 * Run studies on your **own server**. This means that you keep complete control over who can access your result data. (It's NSA-safe!)
 * **Run group studies.** 
 * It’s GUI-based, so there's no need to use the terminal to talk to your server. 
-* Run your own, tailor-made studies, easily written in **HTML / JavaScript / CSS** (you will need some basic scripting skills).
+* Run your own, tailor-made studies, in any device that runs a browser (mobile phone, desktop).
+* Studies are easily written by you in **HTML / JavaScript / CSS** (you will need some basic scripting skills).
 * Connect to the [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) marketplace to recruit participants.
 * Manage workers, to e.g. make sure that each participant does your study only once.
 * **Export/Import** studies to facilitate exchange with other researchers.

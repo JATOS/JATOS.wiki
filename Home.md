@@ -1,4 +1,4 @@
-**This is the wiki for JATOS 2 - Are you looking for the Wiki of [JATOS 1.x](https://github.com/JATOS/JATOS_docs_v1/wiki/Home)?**
+This is the wiki for JATOS 2 - Are you looking for the Wiki of [JATOS 1.x](https://github.com/JATOS/JATOS_docs_v1/wiki/Home)?
 
 JATOS (Just Another Tool for Online Studies) helps you setup and run your online studies on your own server.
 
@@ -12,7 +12,7 @@ You can read [open access paper](http://journals.plos.org/plosone/article?id=10.
 * Run studies on your **own server**. This means that you keep complete control over who can access your result data. (It's NSA-safe!)
 * **Run group studies.** 
 * It’s GUI-based, so there's no need to use the terminal to talk to your server. 
-* Mobile phone ready: Run your own, tailor-made studies, on any device that runs a browser (mobile phone, tablet, desktop).
+* **Mobile phone ready**: Run your own, tailor-made studies, on any device that runs a browser (mobile phone, tablet, desktop).
 * Studies are easily written by yourself in **HTML / JavaScript / CSS** (you will need some basic scripting skills).
 * Connect to the [Amazon Mechanical Turk](https://www.mturk.com) (MTurk) marketplace to recruit participants.
 * Manage workers, to e.g. make sure that each participant does your study only once.

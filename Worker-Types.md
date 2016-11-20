@@ -13,7 +13,7 @@ Personalized single links with single access are useful in small studies, where 
 ![GUI Screenshot](images/view_personal_single_run.png)
 
 ### Personal Multiple Worker (personal with multiple access)
-These are external workers that **can run a study as many times as they want**. You could send _Personal Multiple_ links to your pilot workers. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym). You can bulk add up to 100 Personal Multiple Workers at once by changing the **Amount** value.
+These are external workers that **can run a study as many times as they want**. You could send _Personal Multiple_ links to your pilot workers. Each link can be personalized with a **Comment** you provide while creating it (e.g. by providing a pseudonym). You can bulk add up to 100 Personal Multiple Workers at once by changing the **Amount** value.
 
 ### MTurk Worker
 MTurk workers access a study **only once**, through a link in Amazon's Mechanical Turk (AMT). Each MTurk worker in JATOS corresponds to a single worker in AMT. 

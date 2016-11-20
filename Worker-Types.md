@@ -7,13 +7,13 @@ Jatos workers run a study (or any of its components individually) by clicking on
 ### Personal Single Worker 
 These are external workers that can **only run the study once** ([*But see Preview Links](#preview-links)).
 You send a _Personal Single_ link to workers that you contact individually. Each link can be personalized with a **Comment** you provide while creating it (e.g. by providing a pseudonym). 
-Personalized single links with single access are useful in small studies, where it's feasible to contact each worker individually, or (e.g.) you want to be able to pair up several results (either from the same or different studies) in a longitudinal design. You can bulk add up to 100 Personal Single Workers at once by changing the **Amount** value.
+Personalized single links with single access are useful in small studies, where it's feasible to contact each worker individually, or (e.g.) you want to be able to pair up several results (either from the same or different studies) in a longitudinal design. You can add in bulk up to 100 Personal Single Workers at once by changing the **Amount** value.
 
 ![GUI Screenshot](images/create_personal_single_run.png)
 ![GUI Screenshot](images/view_personal_single_run.png)
 
 ### Personal Multiple Worker (personal with multiple access)
-These are external workers that **can run a study as many times as they want**. You could send _Personal Multiple_ links to your pilot workers. Each link can be personalized with a **Comment** you provide while creating it (e.g. by providing a pseudonym). You can bulk add up to 100 Personal Multiple Workers at once by changing the **Amount** value.
+These are external workers that **can run a study as many times as they want**. You could send _Personal Multiple_ links to your pilot workers. Each link can be personalized with a **Comment** you provide while creating it (e.g. by providing a pseudonym). You can add in bulk up to 100 Personal Multiple Workers at once by changing the **Amount** value.
 
 ### MTurk Worker
 MTurk workers access a study **only once**, through a link in Amazon's Mechanical Turk (AMT). Each MTurk worker in JATOS corresponds to a single worker in AMT. 
@@ -26,6 +26,6 @@ These are external workers that can **run a study only once** ([*But see Preview
 Keep in mind, however, that JATOS uses the browser's cookies to decide whether a worker has already accessed a study. If a worker uses a different computer, a new browser, or simply deletes their browser's cookies, then JATOS will assume that it's a new worker. So the same person can easily use a General Single link several times.  
 
 ### Preview Links
-A normal **General Single** or **Personal Single** is restrictive: once a worker clicked on the link - that's it. JATOS will not let them run the study twice. But in some cases you may want to distribute a link and let your workers preview the first component of your study (where you could e.g. describe what they will have to do, how long it will take, ask for consent, etc). Often, workers see this description and decide that they want to do the study later. To allow them to do this, activate the checkbox **Allow preview** (this will add a `&pre` to the end of the URL). Now your workers can use the link as often as they want - as long as they do not go further than the first component. But once the second component is started, JATOS will restrict access to the study in the usual way as it is for **General Single** and **Personal Single** workers. This means another usage of the link will lead to an error.
+A normal **General Single** or **Personal Single** is restrictive: once a worker clicked on the link - that's it. JATOS will not let them run the study twice. But in some cases you may want to distribute a link and let your workers preview the first component of your study (where you could e.g. describe what they will have to do, how long it will take, ask for consent, etc). Often, workers see this description and decide that they want to do the study later. To allow them to do this, activate the checkbox **Allow preview** (this will add a `&pre` to the end of the URL). Now your workers can use the link as often as they want - as long as they don't go further than the first component. But once the second component is started, JATOS will restrict access to the study in the usual way as it is for General Single and Personal Single workers. This means another usage of the link will lead to an error.
 
 ![GUI Screenshot](images/preview_general_single_run.png)

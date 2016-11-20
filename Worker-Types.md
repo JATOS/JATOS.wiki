@@ -9,8 +9,8 @@ These are external workers that can **only run the study once** ([*But see Previ
 You send a _Personal Single_ link to workers that you contact individually. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym). 
 Personalized single links with single access are useful in small studies, where it's feasible to contact each worker individually, or (e.g.) you want to be able to pair up several results (either from the same or different studies) in a longitudinal design.  
 
-![GUI Screenshot](images/Screenshot from 2016-03-12 16:55:22.png)
-![GUI Screenshot](images/Screenshot from 2016-03-12 16:55:52.png)
+![GUI Screenshot](images/create_personal_single_run.png)
+![GUI Screenshot](images/view_personal_single_run.png)
 
 ### Personal Multiple Worker (personal with multiple access)
 These are external workers that **can run a study as many times as they want**. You could send _Personal Multiple_ links to your pilot workers. Each link can be personalized with a comment you provide while creating it (e.g. by providing a pseudonym).

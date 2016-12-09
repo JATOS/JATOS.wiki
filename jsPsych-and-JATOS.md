@@ -11,7 +11,7 @@ Here are the necessary changes if you want to adapt your jsPsych experiment so t
    <script src="/assets/javascripts/jatos.js"></script>
    ```
 
-*[Remember](https://github.com/JATOS/JATOS/wiki/Troubleshooting#a-library-included-in-the-html-header-fails-to-load): Any URL or file path in a HTML file should only use '/' as a file path separator - even on Windows systems. 
+    *[Remember](https://github.com/JATOS/JATOS/wiki/Troubleshooting#a-library-included-in-the-html-header-fails-to-load): Any URL or file path in a HTML file should only use '/' as a file path separator - even on Windows systems. 
 
 1. Wrap jsPsych's init call `jsPsych.init` in a `jatos.onload` call
    ```javascript

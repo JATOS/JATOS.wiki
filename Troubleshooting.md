@@ -35,3 +35,9 @@ Just open the URL `http://your-jatos-server/jatos/admin/log`. For privacy and se
 [http://localhost:9000/jatos/admin/log](http://localhost:9000/jatos/admin/log) to view your log file.
 
 By default, JATOS will display the last 1000 lines of the application.log file. If you want to see more than the last 1000 lines, add the query parameter `limit`. E.g. to display the last 10000 lines on a local JATOS instance, you'd have to go to [http://localhost:9000/jatos/admin/log?limit=100000](http://localhost:9000/jatos/admin/log?limit=10000). 
+
+***
+### A library included in the HTML header fails to load?
+
+There is a common mistake that might prevent libraries linked in the HTML head from loading:  
+Any URL (or URI) or file path in a HTML file should only use '/' as a file path separator - even on Windows systems. So it should be always be e.g. `<script src="/study_assets/mystudy/jsPsych-5.0.3/jspsych.js"></script>` and not `<script src="\study_assets\mystudy\jsPsych-5.0.3\jspsych.js"></script>`. 

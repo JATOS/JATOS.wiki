@@ -44,20 +44,39 @@ By default the study assets root folder (where all your study's HTML, JavaScript
 
 ## Database
 
-By default JATOS uses an embedded H2 database, but it can be easily configured to work with an external H2 or a MySQL database.
+By default JATOS uses an embedded H2 database, but it can be easily configured to work with an external H2 or a MySQL database. 
+
+You can confirm that JATOS is accessing the correct database by looking in the logs. One of the lines after JATOS starts should look like this (with your JDBC URL).
+
+    ```
+    19:03:42.000 [info] - p.a.d.DefaultDBApi - Database [default] connected at jdbc:mysql://localhost/jatos?characterEncoding=UTF-8
+    ```
+
   1. Via command-line arguments:
     * `-DJATOS_DB_URL` specifies the JDBC URL to the database
     * `-DJATOS_DB_USERNAME` and `-DJATOS_DB_PASSWORD` set username and password
     * `-DJATOS_DB_DRIVER` can be either `org.h2.Driver` or `com.mysql.jdbc.Driver`
     * `-DJATOS_JPA` can be either `h2PersistenceUnit` or `mysqlPersistenceUnit`
+
     E.g. to connect to a MySQL database running on 172.17.0.2 and a table named 'jatos' use:
 
     ```
     loader.sh start -DJATOS_DB_URL='jdbc:mysql://172.17.0.2/jatos?characterEncoding=UTF-8' -DJATOS_DB_USERNAME=sa -DJATOS_DB_PASSWORD=sa -DJATOS_JPA=mysqlPersistenceUnit -DJATOS_DB_DRIVER=com.mysql.jdbc.Driver
     ```
 
-  via production.conf
-  via environment variables
+  2. Via production.conf
+
+    ```
+    # Database configuration - MySQL database
+    # ~~~~~
+    #db.default.url="jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8"
+    #db.default.user=myusername
+    #db.default.password=mypassword
+    #db.default.driver=com.mysql.jdbc.Driver
+    #jpa.default=mysqlPersistenceUnit
+    ```
+
+  3. Via environment variables
   JATOS_DB_URL
   JATOS_DB_USERNAME
   JATOS_DB_PASSWORD

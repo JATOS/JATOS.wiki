@@ -14,14 +14,11 @@ The actual JATOS instance on a server isn't too different from a local one. It b
 ### Java
 We've produced multiple versions of JATOS. The simplest version is JATOS alone, but other versions are bundled with Java JRE. On a server, it's best (though not necessary) to install JATOS without a bundled Java. This will make it easier to upgrade to new Java releases.
 
-### Address and port
-In `loader.sh`change the values of 'address' and 'port' according to your IP address or domain name and port. By default the address is 127.0.0.1 and the port 9000.
+### Configuration
+If JATOS runs locally it's usually not necessary to change the defaults but on a server you probably want to set up the IP and port or maybe use a different database and change the path of the study assets root folder. This wiki has an extra page how to [[Configure JATOS on a Server]].
 
 ### Change admin's password
 Every JATOS installation has the same default admin password 'admin'. You must change it before the server goes live. This can be done in the GUI: 1) login as 'admin', 2) click on your user in the header 3) Click 'Change Password'. 
-
-### Database
-If you intend to use MySQL instead of the default H2 database, you might want to [configure your MySQL connection](Configure-the-connection-to-a-MySQL-Database) before going on.
 
 ### Backup
 You should set up a regular backup of your data from JATOS. These include (1.) the data stored in the database and (2.) your study assets folder.

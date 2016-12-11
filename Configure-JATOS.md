@@ -5,11 +5,10 @@ possibilities
   environment variables
   loader.sh
 
-## IP/domain and port
-  loader.sh / loader.bat
-  via command-line arguments 
-   -Dhttp.port=9002 (default 9000)
-   -Dhttp.address=localhost (default 127.0.0.1)
+## IP / domain and port
+  There are two possibilities to configure the host name or IP address and the port:
+  1. In `loader.sh` change the values of 'address' and 'port' according to your IP address or domain name and port. By default the address is 127.0.0.1 and the port 9000.
+  2. Via command-line arguments `-Dhttp.address` and `-Dhttp.port`, e.g. with `loader.sh start -Dhttp.address=172.0.0.1 -Dhttp.port=8080` you'd start JATOS with IP 172.0.0.1 and port 8080.
 
 ## configure study assets root path
   via command-line arguments -DJATOS_STUDY_ASSETS_ROOT_PATH

@@ -19,11 +19,8 @@ This means that we have to configure the MySQL database or copy the H2 database 
 1. Stop the old JATOS using `./loader.sh stop` 
 1. Copy the new JATOS version to your server, e.g. copy it into the same folder where your old JATOS is located. Don't yet remove the old JATOS instance. 
 1. Unzip the new JATOS (`unzip jatos-x.x.x-beta.zip`)
-1. From the old JATOS installation copy your assets root folder to the new JATOS installation (Note: By default your assets root folder is called `study_assets_root` and lays in the JATOS folder but you might have changed this. You can find the location and name in `conf/production.conf`. It is specified in the line beginning with `jatos.studyAssetsRootPath=`.).
+1. From the old JATOS installation copy your assets root folder to the new JATOS installation (Note: By default your assets root folder is called `study_assets_root` and lays in the JATOS folder but you might have [changed this](Configure-JATOS-on-a-Server).
 1. If you are using the default H2 database: From your the folder of your old JATOS installation copy the folder `database` to the new JATOS installation.
-1. Configure the new JATOS like the old one
-    1. In `conf/production.conf` set the studyAssetsRootPath if you have a different assets root path.
-    1. If you have a mySQL database: In `conf/production.conf` the database settings: Replace the placeholders `MyDatabase` with your database name and `myusername` and `mypassword` with your credentials.
-    1. in `loader.sh`: The first two lines specify the IP address and port. Replace them with the correct one for your server.
+1. [Configure the new JATOS like the old one](Configure-JATOS-on-a-Server)
 1. That's it! Start the new JATOS using `./loader.sh start`
  

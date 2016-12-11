@@ -1,3 +1,5 @@
+If JATOS runs locally it's usually not necessary to change the defaults  
+
 everything has default variables 
 all need restart of jatos loader.sh restart
 possibilities 

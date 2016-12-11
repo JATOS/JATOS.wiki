@@ -8,7 +8,7 @@ As when [updating of a local JATOS installation](Update-JATOS) you have two opti
 
 ## First option: quick and dirty (discarding result data)
 
-You can just follow the [update instructions for the local installation](Update-JATOS#first-easy-way-discarding-your-result-data). If you use a mySQL database don't forget to [configure it with a clean and new one](Configure-the-connection-to-a-MySQL-Database) (not the one from your old JATOS). Do not use the new JATOS with the old MySQL database unless you choose to keep your data, as described below.
+You can just follow the [update instructions for the local installation](Update-JATOS#first-easy-way-discarding-your-result-data). If you use a mySQL database don't forget to [configure it with a clean and new one](Configure-JATOS-on-a-Server) (not the one from your old JATOS). Do not use the new JATOS with the old MySQL database unless you choose to keep your data, as described below.
 
 ## Second option: keeping everything
 

@@ -56,10 +56,10 @@ Note: We tried JATOS extensively with the H2 database. It's reliable and doesn't
 There are three ways to set up the database.
 
   1. Via command-line arguments:
-    * `-DJATOS_DB_URL` specifies the JDBC URL to the database
-    * `-DJATOS_DB_USERNAME` and `-DJATOS_DB_PASSWORD` set username and password
-    * `-DJATOS_DB_DRIVER` can be either `org.h2.Driver` or `com.mysql.jdbc.Driver`
-    * `-DJATOS_JPA` can be either `h2PersistenceUnit` or `mysqlPersistenceUnit`
+    * `-DJATOS_DB_URL` - specifies the JDBC URL to the database
+    * `-DJATOS_DB_USERNAME` and `-DJATOS_DB_PASSWORD` - set username and password
+    * `-DJATOS_DB_DRIVER` - can be either `org.h2.Driver` or `com.mysql.jdbc.Driver`
+    * `-DJATOS_JPA` - can be either `h2PersistenceUnit` or `mysqlPersistenceUnit`
 
     E.g. to connect to a MySQL database running on 172.17.0.2 and a table named 'jatos' use:
 

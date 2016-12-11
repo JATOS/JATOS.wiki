@@ -1,4 +1,5 @@
 everything has default variables 
+all need restart of jatos loader.sh restart
 possibilities 
   conf/production.conf
   command-line arguments -D
@@ -66,21 +67,25 @@ There are three ways to set up the database.
     loader.sh start -DJATOS_DB_URL='jdbc:mysql://172.17.0.2/jatos?characterEncoding=UTF-8' -DJATOS_DB_USERNAME=sa -DJATOS_DB_PASSWORD=sa -DJATOS_JPA=mysqlPersistenceUnit -DJATOS_DB_DRIVER=com.mysql.jdbc.Driver
     ```
 
-  2. Via production.conf
+  2. Via production.conf (description analog to 1.)
 
     ```
-    # Database configuration - MySQL database
-    # ~~~~~
-    #db.default.url="jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8"
-    #db.default.user=myusername
-    #db.default.password=mypassword
-    #db.default.driver=com.mysql.jdbc.Driver
-    #jpa.default=mysqlPersistenceUnit
+    db.default.url="jdbc:mysql://localhost/MyDatabase?characterEncoding=UTF-8"
+    db.default.user=myusername
+    db.default.password=mypassword
+    db.default.driver=com.mysql.jdbc.Driver
+    jpa.default=mysqlPersistenceUnit
     ```
 
-  3. Via environment variables
-  JATOS_DB_URL
-  JATOS_DB_USERNAME
-  JATOS_DB_PASSWORD
-  JATOS_DB_DRIVER
-  JATOS_JPA
+  3. Via environment variables (description analog to 1.)
+    * JATOS_DB_URL
+    * JATOS_DB_USERNAME
+    * JATOS_DB_PASSWORD
+    * JATOS_DB_DRIVER
+    * JATOS_JPA
+
+    E.g. to set all database environment variables for a MySQL database and table called 'jatos' you could use:
+
+    ```
+    export JATOS_DB_URL='jdbc:mysql://localhost/jatos?characterEncoding=UTF-8' JATOS_DB_USERNAME='jatosuser' JATOS_DB_PASSWORD='mypassword' JATOS_DB_DRIVER=com.mysql.jdbc.Driver JATOS_JPA=mysqlPersistenceUnit
+    ```

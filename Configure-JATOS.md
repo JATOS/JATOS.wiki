@@ -28,10 +28,16 @@ By default the study assets root folder (where all your study's HTML, JavaScript
     loader.sh start -DJATOS_STUDY_ASSETS_ROOT_PATH="/path/to/my/assets/root/folder"
     ```
 
-  2. Via conf/production.conf: Change `jatos.studyAssetsRootPath` (remove the `#` in front)
+  2. Via `conf/production.conf`: Change `jatos.studyAssetsRootPath`
 
     ```
     jatos.studyAssetsRootPath="/path/to/my/jatos_study_assets_root"
+    ```
+
+  3. Via the environment variable `JATOS_STUDY_ASSETS_ROOT_PATH`, e.g. the following export adds it to the env variables: 
+
+    ```
+    export JATOS_STUDY_ASSETS_ROOT_PATH="/path/to/my/assets/root/folder"
     ```
 
 

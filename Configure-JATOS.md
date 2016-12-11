@@ -8,11 +8,14 @@ possibilities
 ## IP / domain and port
 By default the address is 127.0.0.1 and the port 9000. There are two ways to configure the host name or IP address and the port:
   1. In `loader.sh` change the values of 'address' and 'port' according to your IP address or domain name and port.
+
     ```
     address="172.16.0.1"
     port="8080"
     ```
+
   2. Via command-line arguments `-Dhttp.address` and `-Dhttp.port`, e.g. with 
+
     ```
     loader.sh start -Dhttp.address=10.0.0.1 -Dhttp.port=8080` you'd start JATOS with IP 172.0.0.1 and port 8080
     ```
@@ -20,10 +23,13 @@ By default the address is 127.0.0.1 and the port 9000. There are two ways to con
 ## Study assets root path
 By default the study assets root folder (where all your study's HTML, JavaScript files etc. are stored) is located within JATOS installation's folder in `path_to_my_JATOS/study_assets_root`. There are three ways to change this path:
   1. Via the command-line argument `-DJATOS_STUDY_ASSETS_ROOT_PATH`, e.g. 
+
     ```
     loader.sh start -DJATOS_STUDY_ASSETS_ROOT_PATH="/path/to/my/assets/root/folder"
     ```
+
   2. Via conf/production.conf: Change `jatos.studyAssetsRootPath` (remove the `#` in front)
+
     ```
     jatos.studyAssetsRootPath="/path/to/my/jatos_study_assets_root"
     ```

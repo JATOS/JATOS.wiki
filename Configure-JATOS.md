@@ -8,7 +8,7 @@ possibilities
 
 ## IP / domain and port
 
-By default the address is 127.0.0.1 and the port 9000. There are two ways to configure the host name or IP address and the port:
+By default JATOS uses the address 127.0.0.1 and port 9000. There are two ways to configure the host name or IP address and the port:
   1. In `loader.sh` change the values of 'address' and 'port' according to your IP address or domain name and port.
 
     ```
@@ -16,10 +16,10 @@ By default the address is 127.0.0.1 and the port 9000. There are two ways to con
     port="8080"
     ```
 
-  2. Via command-line arguments `-Dhttp.address` and `-Dhttp.port`, e.g. with the following command you'd start JATOS with IP 10.0.0.1 and port 8080
+  2. Via command-line arguments `-Dhttp.address` and `-Dhttp.port`, e.g. with the following command you'd start JATOS with IP 10.0.0.1 and port 80
 
     ```
-    loader.sh start -Dhttp.address=10.0.0.1 -Dhttp.port=8080
+    loader.sh start -Dhttp.address=10.0.0.1 -Dhttp.port=80
     ```
 
 ## Study assets root path

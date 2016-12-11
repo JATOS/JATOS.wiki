@@ -21,7 +21,7 @@ By default the address is 127.0.0.1 and the port 9000. There are two ways to con
     ```
 
 ## Study assets root path
-By default the study assets root folder (where all your study's HTML, JavaScript files etc. are stored) is located within JATOS installation's folder in `path_to_my_JATOS/study_assets_root`. There are three ways to change this path:
+By default the study assets root folder (where all your study's HTML, JavaScript files etc. are stored) is located within JATOS installation's folder in `study_assets_root`. There are three ways to change this path:
   1. Via the command-line argument `-DJATOS_STUDY_ASSETS_ROOT_PATH`, e.g. 
 
     ```

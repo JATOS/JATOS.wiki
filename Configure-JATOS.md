@@ -17,7 +17,7 @@ By default the address is 127.0.0.1 and the port 9000. There are two ways to con
   2. Via command-line arguments `-Dhttp.address` and `-Dhttp.port`, e.g. with the following command you'd start JATOS with IP 10.0.0.1 and port 8080
 
     ```
-    loader.sh start -Dhttp.address=10.0.0.1 -Dhttp.port=8080`
+    loader.sh start -Dhttp.address=10.0.0.1 -Dhttp.port=8080
     ```
 
 ## Study assets root path

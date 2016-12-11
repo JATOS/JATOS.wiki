@@ -78,11 +78,11 @@ There are three ways to set up the database.
     ```
 
   3. Via environment variables (description analog to 1.)
-    * JATOS_DB_URL
-    * JATOS_DB_USERNAME
-    * JATOS_DB_PASSWORD
-    * JATOS_DB_DRIVER
-    * JATOS_JPA
+    * `JATOS_DB_URL`
+    * `JATOS_DB_USERNAME`
+    * `JATOS_DB_PASSWORD`
+    * `JATOS_DB_DRIVER`
+    * `JATOS_JPA`
 
     E.g. to set all database environment variables for a MySQL database and table called 'jatos' you could use:
 

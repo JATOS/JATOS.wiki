@@ -51,6 +51,8 @@
 
 **[[JATOS on a server]]**
 
+**[[Configure JATOS on a Server]]**
+
 **[[JATOS with Nginx]]**
 
 **[[JATOS with Apache]]**
@@ -60,7 +62,3 @@
 **[[JATOS with Docker in Amazon's Cloud]]**
 
 **[[Updating a JATOS server installation]]**
-
-**[[Configure the assets root folder]]**
-
-**[[Configure the connection to a MySQL Database]]**

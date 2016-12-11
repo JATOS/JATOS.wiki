@@ -49,7 +49,7 @@ You can confirm that JATOS is accessing the correct database by looking in the l
 19:03:42.000 [info] - p.a.d.DefaultDBApi - Database [default] connected at jdbc:mysql://localhost/jatos?characterEncoding=UTF-8
 ```
 
-**JATOS requires MySQL >= 5.5 or H2 1.4.192 (prior version might work - I just never tested)**
+**JATOS requires MySQL >= 5.5 or H2 >= 1.4.192 (prior version might work - I just never tested)**
 
 Note: We tried JATOS extensively with the H2 database. It's reliable and doesn't have some issues that do exist with MySQL databases such as [this one](https://github.com/JATOS/JATOS/issues/111). 
 

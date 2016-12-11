@@ -6,6 +6,7 @@ possibilities
   loader.sh
 
 ## IP / domain and port
+
 By default the address is 127.0.0.1 and the port 9000. There are two ways to configure the host name or IP address and the port:
   1. In `loader.sh` change the values of 'address' and 'port' according to your IP address or domain name and port.
 
@@ -21,6 +22,7 @@ By default the address is 127.0.0.1 and the port 9000. There are two ways to con
     ```
 
 ## Study assets root path
+
 By default the study assets root folder (where all your study's HTML, JavaScript files etc. are stored) is located within JATOS installation's folder in `study_assets_root`. There are three ways to change this path:
   1. Via the command-line argument `-DJATOS_STUDY_ASSETS_ROOT_PATH`, e.g. 
 
@@ -40,16 +42,20 @@ By default the study assets root folder (where all your study's HTML, JavaScript
     export JATOS_STUDY_ASSETS_ROOT_PATH="/path/to/my/assets/root/folder"
     ```
 
+## Database
 
+By default JATOS uses an embedded H2 database, but it can be easily configured to work with an external H2 or a MySQL database.
+  1. Via command-line arguments:
+    * `-DJATOS_DB_URL` specifies the JDBC URL to the database
+    * `-DJATOS_DB_USERNAME` and `-DJATOS_DB_PASSWORD` set username and password
+    * `-DJATOS_DB_DRIVER` can be either `org.h2.Driver` or `com.mysql.jdbc.Driver`
+    * `-DJATOS_JPA` can be either `h2PersistenceUnit` or `mysqlPersistenceUnit`
+    E.g. to connect to a MySQL database running on 172.17.0.2 and a table named 'jatos' use:
 
-## configure DB
-  via command-line arguments
-  -DJATOS_DB_URL
-  -DJATOS_DB_USERNAME
-  -DJATOS_DB_PASSWORD
-  -DJATOS_DB_DRIVER
-  -DJATOS_JPA
-  e.g. loader.sh start -DJATOS_DB_URL=jdbc:h2:tcp://localhost:1521/home/madsen/Downloads/h2;MODE=MYSQL -DJATOS_DB_USERNAME=sa -DJATOS_DB_PASSWORD=sa -DJATOS_JPA=h2PersistenceUnit
+    ```
+    loader.sh start -DJATOS_DB_URL='jdbc:mysql://172.17.0.2/jatos?characterEncoding=UTF-8' -DJATOS_DB_USERNAME=sa -DJATOS_DB_PASSWORD=sa -DJATOS_JPA=mysqlPersistenceUnit -DJATOS_DB_DRIVER=com.mysql.jdbc.Driver
+    ```
+
   via production.conf
   via environment variables
   JATOS_DB_URL

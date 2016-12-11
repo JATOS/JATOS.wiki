@@ -48,9 +48,11 @@ By default JATOS uses an embedded H2 database, but it can be easily configured t
 
 You can confirm that JATOS is accessing the correct database by looking in the logs. One of the lines after JATOS starts should look like this (with your JDBC URL).
 
-    ```
-    19:03:42.000 [info] - p.a.d.DefaultDBApi - Database [default] connected at jdbc:mysql://localhost/jatos?characterEncoding=UTF-8
-    ```
+```
+19:03:42.000 [info] - p.a.d.DefaultDBApi - Database [default] connected at jdbc:mysql://localhost/jatos?characterEncoding=UTF-8
+```
+
+There are three ways to set up the database.
 
   1. Via command-line arguments:
     * `-DJATOS_DB_URL` specifies the JDBC URL to the database

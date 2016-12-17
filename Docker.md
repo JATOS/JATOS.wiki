@@ -16,7 +16,7 @@ JATOS has a Docker image https://hub.docker.com/r/jatos/jatos/
 
 ### Change port
 
-With Docker you can easily change JATOS' port (actually we change the port JATOS' docker container is mapped). Just use Docker `-p` argument and specify your port. E.g. to run JATOS on port 8080 use `docker run -d -p 8080:9000 jatos/jatos:2.2.4`.
+With Docker you can easily change JATOS' port (actually we change the port mapping of JATOS' docker container). Just use Docker `-p` argument and specify your port. E.g. to run JATOS on port 8080 use `docker run -d -p 8080:9000 jatos/jatos:2.2.4`.
 
 ### Configure the docker container with environment variables
 

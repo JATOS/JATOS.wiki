@@ -1,10 +1,15 @@
 Why using? If Docker already installed locally and just want to try it. Sometimes it's easier to install int the cloud. Easy to pair it with an external database in another docker without having to install the database locally in your computer.
 
 JATOS has a Docker image https://hub.docker.com/r/jatos/jatos/
+
 1. Have Docker installed locally (not covered here)
+
 2. Pull the JATOS image in your shell: use `docker pull jatos/jatos:x.x.x` and specify the release, e.g. to get version 2.2.4 use `docker pull jatos/jatos:2.2.4`
+
 3. Check that you actually downloaded the image: 'docker images'. It should show 'jatos/jatos' in one line. 
+
 4. Create a container and run it with `docker run -d -p 9000:9000 jatos/jatos:x.x.x`, e.g. to for version 2.2.4 use `docker run -d -p 9000:9000 jatos/jatos:2.2.4`
+
 5. Check that the container is running: Go to your browser: [localhost:9000](http://localhost:9000) or use `docker ps -a`: the status should say 'up'.
 
 ### Change port

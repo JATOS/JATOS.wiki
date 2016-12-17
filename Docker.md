@@ -1,6 +1,8 @@
-Why using? If Docker already installed locally and just want to try it. Sometimes it's easier to install int the cloud. Easy to pair it with an external database in another docker without having to install the database locally in your computer.
+JATOS has a Docker image: [hub.docker.com/r/jatos/jatos/](https://hub.docker.com/r/jatos/jatos/)
 
-JATOS has a Docker image https://hub.docker.com/r/jatos/jatos/
+Docker is a great technology but it's not necessary to use it if you want to install JATOS locally or on a server. Although if you have Docker already installed locally it might make installation of JATOS a little bit faster. Docker's strength is its easy setup without changing your operating system to much. So you can easily setup JATOS in a Docker container together with an external H2 or MySQL database in another Docker container.
+
+### Install JATOS locally with a Docker container
 
 1. Install Docker locally on your computer (not covered here)
 

@@ -20,7 +20,7 @@ Docker is a great technology but it's not necessary to use it if you want to ins
 
 With Docker you can easily change JATOS' port (actually we change the port mapping of JATOS' docker container). Just use Docker `-p` argument and specify your port. E.g. to run JATOS on port 8080 use `docker run -d -p 8080:9000 jatos/jatos:2.2.4`.
 
-### Configure the docker container with environment variables
+### Configure with environment variables
 
 All environment variables that can be used to [configure a normal JATOS server installation](Configure JATOS on a Server) can be used in a docker installation. Just use Docker's `-e` argument to set them.
 

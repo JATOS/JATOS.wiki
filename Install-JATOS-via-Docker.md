@@ -1,6 +1,6 @@
 JATOS has a Docker image: [hub.docker.com/r/jatos/jatos/](https://hub.docker.com/r/jatos/jatos/)
 
-Docker is a great technology but it's not necessary to use it if you want to install JATOS locally or on a server. Docker's strength is its easy setup without changing your operating system too much. So you can easily setup JATOS in a Docker container together with an external H2 or MySQL database in another Docker container.
+Docker is a great technology, but if you never heard of it you can safely ignore this page (it's not necessary to use it if you want to install JATOS, either locally or on a server). If you have heard of it, you might want to, for example, setup JATOS in a Docker container together with an external H2 or MySQL database in another Docker container. You can easily do that: 
 
 ### Install JATOS locally with a Docker container
 

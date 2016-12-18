@@ -10,9 +10,9 @@ If you have a question about JATOS, write us (and the user community) an email t
 
 ### Email
 
-Or, if you prefer email, write to either:
+If you have a question about JATOS or need help with your experiments, write to either:
 
-elisa [dot] filevich [at] gmail [dot] com 
+elisa.filevich@gmail.com 
 
-lange [dot] kristian [at] gmail [dot] com
+lange.kristian@gmail.com
 

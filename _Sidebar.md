@@ -57,6 +57,8 @@
 
 **[[JATOS with Apache]]**
 
+**[[Install JATOS via Docker]]**
+
 **[[JATOS in Amazon's Cloud (without Docker)]]**
 
 **[[JATOS with Docker in Amazon's Cloud]]**

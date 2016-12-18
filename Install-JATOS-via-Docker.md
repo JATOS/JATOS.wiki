@@ -16,7 +16,7 @@ Docker is a great technology but it's not necessary to use it if you want to ins
 
 1. Check that the new container is running: In your browser go to [localhost:9000](http://localhost:9000) - it should show the JATOS login screen. Or use `docker ps -a` - in the line with `jatos/jatos` the status should say `up`.
 
-**Troubleshooting**: By removing the `-d` argument you get JATOS' logs printed in your shell (`docker run -p 9000:9000 jatos/jatos:x.x.x`) although you don't run it as a daemon in the background anymore.  
+**Troubleshooting**: By removing the `-d` argument (e.g. `docker run -p 9000:9000 jatos/jatos:2.2.4`) you get JATOS' logs printed in your shell - although you don't run it as a daemon in the background anymore.  
 
 ### Change port
 

@@ -1,10 +1,10 @@
-This is the wiki for JATOS 2 - Are you looking for the Wiki of [JATOS 1.x](https://github.com/JATOS/JATOS_docs_v1/wiki/Home)?
-
 JATOS (Just Another Tool for Online Studies) helps you setup and run your online studies on your own server.
+
+We started a blog about JATOS and online experiments in general. There we'll try to post about topics that do not necessarily fit into this wiki. 
 
 JATOS 2 allows you to [run group studies](Example-Group-Studies), where multiple workers can interact with each other.
  
-You can read [open access paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130834) for the basics, but this wiki contains up-to-date information about the new group feature. 
+You can read [open access paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130834) for the basics, but this wiki contains up-to-date information about the new group feature.
 
 ![GUI Screenshot](https://github.com/JATOS/JATOS/wiki/images/Home screenshot.png)
 
@@ -19,5 +19,7 @@ You can read [open access paper](http://journals.plos.org/plosone/article?id=10.
 * **Export/Import** studies to facilitate exchange with other researchers.
 * It's open-source and free to use.
 * It's very easy to [Get started](Get-started)!
+
+This is the wiki for JATOS 2 - Are you looking for the Wiki of [JATOS 1.x](https://github.com/JATOS/JATOS_docs_v1/wiki/Home)?
 
 ### Download the [latest release](https://github.com/JATOS/JATOS/releases/)

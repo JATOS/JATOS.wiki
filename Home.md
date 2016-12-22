@@ -1,6 +1,6 @@
 JATOS (Just Another Tool for Online Studies) helps you setup and run your online studies on your own server.
 
-We also started a [blog about JATOS and online experiments in general](http://blog.jatos.org). There we'll try to post about topics that do not necessarily fit into this wiki. 
+We also started a [blog about JATOS and online experiments in general](http://blog.jatos.org). There we'll post about topics that do not necessarily fit into this wiki. 
 
 JATOS 2 allows you to [run group studies](Example-Group-Studies), where multiple workers can interact with each other.
  

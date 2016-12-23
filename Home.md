@@ -20,6 +20,8 @@ We also started a [blog about JATOS and online experiments in general](http://bl
 * It's open-source and free to use.
 * It's very easy to [Get started](Get-started)!
 
+Please [cite us](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130834) if you use JATOS for your research.
+
 This is the wiki for JATOS 2 - Are you looking for the Wiki of [JATOS 1.x](https://github.com/JATOS/JATOS_docs_v1/wiki/Home)?
 
 ### Download the [latest release](https://github.com/JATOS/JATOS/releases/)

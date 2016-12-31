@@ -1,1 +1,0 @@
-**JATOS' documentation moved to [www.jatos.org/Whats-JATOS.html](http://www.jatos.org/Whats-JATOS.html).**

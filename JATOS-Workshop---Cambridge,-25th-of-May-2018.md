@@ -18,3 +18,6 @@ JATOS docs, download, example studies at [www.jatos.org](http://www.jatos.org)
 * [LabintheWild](http://www.labinthewild.org)
 * [TurkPrime](https://www.turkprime.com)
 * [Testable Minds](https://minds.testable.org/)
+
+### Additional information
+* [JSON Patch / JSON Pointer](http://jsonpatch.com/)

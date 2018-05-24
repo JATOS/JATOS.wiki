@@ -5,6 +5,8 @@ JATOS docs, download, example studies at [www.jatos.org](http://www.jatos.org)
 * [Broken chat study](https://github.com/JATOS/JATOS_examples/raw/master/examples/batch_chat_(broken).zip)
 
 ### Slides
+* [Introduction and GUI Walkthrough](assets/jatos_workshop_slides_introduction_and_GUI.pdf)
+* [Programming Part](assets/JATOS_workshop_programming_part.pdf)
 
 ### Editors (e.g.)
 * Visual Studio Code - http://code.visualstudio.com
